@@ -1,0 +1,191 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "Megaminx",
+  "name": "Megaminx"
+ },
+ "category": {
+  "id": "MegaminxOLL",
+  "name": "MegaminxOLL"
+ },
+ "subset": {
+  "id": "MegaminxOLL4",
+  "name": "4 Corner CO"
+ },
+ "pageId": "MegaminxOLL4",
+ "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL4",
+ "name": "4 Corner CO",
+ "description": "Huge thanks to for sharing his algorithms and consulting this section and for added algorithms",
+ "scrapedAt": "2026-12-05T22:49:47.404Z",
+ "statistics": {
+  "cases": 6,
+  "subgroups": 1,
+  "algorithms": 10
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "4A",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL4/4A",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R' U R U' R' U R U2' R'",
+       "votes": 0,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      },
+      {
+       "alg": "y2 R' U' R U' R' U R U' R' U2 R",
+       "votes": 0,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "2GEN (R U)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL4/001_4A.png"
+     }
+    },
+    {
+     "index": 1,
+     "name": "4B",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL4/4B",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "y2' R U2 R' U' R U R' U' R U' R'",
+       "votes": 3,
+       "etm": 11,
+       "stm": 10,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      },
+      {
+       "alg": "R' U2' R U R' U' R U R' U R",
+       "votes": 0,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "2GEN (R U)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL4/002_4B.png"
+     }
+    },
+    {
+     "index": 2,
+     "name": "4C",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL4/4C",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R' U R U R' U' R U2' R'",
+       "votes": 1,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      },
+      {
+       "alg": "R' U' R U' R' U' R U R' U2 R",
+       "votes": 0,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "2GEN (R U)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL4/003_4C.png"
+     }
+    },
+    {
+     "index": 3,
+     "name": "4D",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL4/4D",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U2' R' U2' R U2 R' U2' R U' R'",
+       "votes": 0,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      },
+      {
+       "alg": "y2' R' U2 R U2 R' U2' R U2 R' U R",
+       "votes": 0,
+       "etm": 11,
+       "stm": 10,
+       "faceMoves": "2GEN (R U)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL4/004_4D.png"
+     }
+    },
+    {
+     "index": 4,
+     "name": "4E-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL4/4E-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' U2' R2 U R2' U R2 U2' R'",
+       "votes": 2,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL4/005_4E-.png"
+     }
+    },
+    {
+     "index": 5,
+     "name": "4E+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL4/4E+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U2 R2' U' R2 U' R2' U2 R",
+       "votes": 1,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL4/006_4E.png"
+     }
+    }
+   ]
+  }
+ ]
+}

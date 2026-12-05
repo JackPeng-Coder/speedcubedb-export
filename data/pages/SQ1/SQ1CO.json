@@ -1,0 +1,233 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "SQ1",
+  "name": "Square-1"
+ },
+ "category": {
+  "id": "SQ1CO",
+  "name": "Corner Orientation (CO)"
+ },
+ "subset": null,
+ "pageId": "SQ1CO",
+ "url": "https://www.speedcubedb.com/a/SQ1/SQ1CO",
+ "name": "Corner Orientation (CO)",
+ "description": "",
+ "scrapedAt": "2026-12-05T22:48:59.605Z",
+ "statistics": {
+  "cases": 7,
+  "subgroups": 1,
+  "algorithms": 14
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "2-2",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1CO/2-2",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / -1,0",
+       "votes": 5,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CO/001_2-2.svg"
+     }
+    },
+    {
+     "index": 1,
+     "name": "3-1",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1CO/3-1",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / 3,0 / -1,0",
+       "votes": 1,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      },
+      {
+       "alg": "1,0 / -3,0 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 1
+      },
+      {
+       "alg": "1,0 / 0,3 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 2
+      },
+      {
+       "alg": "1,0 / 0,-3 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 3
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CO/002_3-1.svg"
+     }
+    },
+    {
+     "index": 2,
+     "name": "Opp / Opp",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1CO/Opp / Opp",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / 3,3 / -1,0",
+       "votes": 1,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      },
+      {
+       "alg": "1,0 / -3,-3 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CO/003_Opp_Opp.svg"
+     }
+    },
+    {
+     "index": 3,
+     "name": "Adj / Opp",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1CO/Adj / Opp",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / 0,3 / 0,3 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      },
+      {
+       "alg": "1,0 / 0,-3 / 0,-3 / 1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CO/004_Adj_Opp.svg"
+     }
+    },
+    {
+     "index": 4,
+     "name": "Opp / Adj",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1CO/Opp / Adj",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / -3,0 / -3,0 / -1,0",
+       "votes": 1,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      },
+      {
+       "alg": "1,0 / 3,0 / 3,0 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CO/005_Opp_Adj.svg"
+     }
+    },
+    {
+     "index": 5,
+     "name": "1-3",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1CO/1-3",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / 3,6 / -1,0",
+       "votes": 1,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      },
+      {
+       "alg": "1,0 / -3,6 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CO/006_1-3.svg"
+     }
+    },
+    {
+     "index": 6,
+     "name": "0-4",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1CO/0-4",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/ 6,6 / -1,1",
+       "votes": 1,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CO/007_0-4.svg"
+     }
+    }
+   ]
+  }
+ ]
+}

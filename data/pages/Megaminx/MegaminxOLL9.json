@@ -1,0 +1,117 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "Megaminx",
+  "name": "Megaminx"
+ },
+ "category": {
+  "id": "MegaminxOLL",
+  "name": "MegaminxOLL"
+ },
+ "subset": {
+  "id": "MegaminxOLL9",
+  "name": "S Shapes"
+ },
+ "pageId": "MegaminxOLL9",
+ "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL9",
+ "name": "S Shapes",
+ "description": "Huge thanks to for sharing his algorithms and consulting this section and for added algorithms",
+ "scrapedAt": "2026-12-05T22:49:54.044Z",
+ "statistics": {
+  "cases": 4,
+  "subgroups": 1,
+  "algorithms": 4
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "9A-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL9/9A-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R' F' U' F U R U2' R'",
+       "votes": 0,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL9/001_9A-.png"
+     }
+    },
+    {
+     "index": 1,
+     "name": "9A+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL9/9A+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' F R U R' U' F' U R",
+       "votes": 0,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL9/002_9A.png"
+     }
+    },
+    {
+     "index": 2,
+     "name": "9B-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL9/9B-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "F U R U R' U2' F'",
+       "votes": 0,
+       "etm": 6,
+       "stm": 6,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL9/003_9B-.png"
+     }
+    },
+    {
+     "index": 3,
+     "name": "9B+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL9/9B+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' U' F' U' F U2 R",
+       "votes": 0,
+       "etm": 6,
+       "stm": 6,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL9/004_9B.png"
+     }
+    }
+   ]
+  }
+ ]
+}

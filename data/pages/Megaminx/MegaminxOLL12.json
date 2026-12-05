@@ -1,0 +1,83 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "Megaminx",
+  "name": "Megaminx"
+ },
+ "category": {
+  "id": "MegaminxOLL",
+  "name": "MegaminxOLL"
+ },
+ "subset": {
+  "id": "MegaminxOLL12",
+  "name": "Hammerhead Shapes"
+ },
+ "pageId": "MegaminxOLL12",
+ "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL12",
+ "name": "Hammerhead Shapes",
+ "description": "Huge thanks to for sharing his algorithms and consulting this section and for added algorithms",
+ "scrapedAt": "2026-12-05T22:49:59.788Z",
+ "statistics": {
+  "cases": 2,
+  "subgroups": 1,
+  "algorithms": 3
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "12-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL12/12-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' U2' R U' R' U F' U F U R",
+       "votes": 0,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL12/001_12-.png"
+     }
+    },
+    {
+     "index": 1,
+     "name": "12+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL12/12+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "F R U' R' U2 R U R' U R U' R' F'",
+       "votes": 0,
+       "etm": 12,
+       "stm": 12,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      },
+      {
+       "alg": "y2 R U R' U2' R' F' U' F U R2 U R'",
+       "votes": 0,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "3GEN (R U F)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL12/002_12.png"
+     }
+    }
+   ]
+  }
+ ]
+}

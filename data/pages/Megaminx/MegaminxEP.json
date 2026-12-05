@@ -1,0 +1,135 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "Megaminx",
+  "name": "Megaminx"
+ },
+ "category": {
+  "id": "MegaminxEP",
+  "name": "Megaminx Edge Permutation"
+ },
+ "subset": null,
+ "pageId": "MegaminxEP",
+ "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxEP",
+ "name": "Megaminx Edge Permutation",
+ "description": "",
+ "scrapedAt": "2026-12-05T22:49:33.748Z",
+ "statistics": {
+  "cases": 5,
+  "subgroups": 1,
+  "algorithms": 5
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "EP 1",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxEP/EP 1",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R2 U2' R2' U' R2 U2' R2'",
+       "votes": 8,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxEP/001_EP_1.png"
+     }
+    },
+    {
+     "index": 1,
+     "name": "EP 2",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxEP/EP 2",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R2 U2 R2' U R2 U2 R2'",
+       "votes": 1,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxEP/002_EP_2.png"
+     }
+    },
+    {
+     "index": 2,
+     "name": "EP 3",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxEP/EP 3",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R' F' R U R' U' R' F R2 U' R'",
+       "votes": 3,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxEP/003_EP_3.png"
+     }
+    },
+    {
+     "index": 3,
+     "name": "EP 4",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxEP/EP 4",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R' U R' U' R2 U' R' U R' U R U2'",
+       "votes": 3,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxEP/004_EP_4.png"
+     }
+    },
+    {
+     "index": 4,
+     "name": "EP 5",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxEP/EP 5",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "L R U2 L' U R' L U' R U2 L' U2 R'",
+       "votes": 5,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxEP/005_EP_5.png"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "speedcubedb-export",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static export of every algorithm set on SpeedCubeDB, with diagrams and PDFs.",
+  "type": "module",
+  "scripts": {
+    "scrape": "node scripts/scrape.mjs",
+    "normalize": "node scripts/normalize.mjs",
+    "build": "node scripts/build-pdf.mjs",
+    "build:all": "node scripts/build-pdf.mjs --puzzles all --categories all --mode both",
+    "export:csv": "node scripts/export-csv.mjs",
+    "readme": "node scripts/build-readme.mjs",
+    "verify": "node scripts/verify.mjs",
+    "all": "npm run scrape && npm run normalize && npm run export:csv && npm run build:all && npm run readme && npm run verify"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "pdf-lib": "^1.17.1",
+    "playwright": "1.65.2"
+  }
+}

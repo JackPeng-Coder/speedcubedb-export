@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "Megaminx",
+  "name": "Megaminx"
+ },
+ "category": {
+  "id": "MegaminxOLL",
+  "name": "MegaminxOLL"
+ },
+ "subset": {
+  "id": "MegaminxOLL14",
+  "name": "Duckhead Shapes"
+ },
+ "pageId": "MegaminxOLL14",
+ "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL14",
+ "name": "Duckhead Shapes",
+ "description": "Huge thanks to for sharing his algorithms and consulting this section and for added algorithms",
+ "scrapedAt": "2026-12-05T22:50:02.535Z",
+ "statistics": {
+  "cases": 4,
+  "subgroups": 1,
+  "algorithms": 5
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "14A-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL14/14A-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "BR' R' U2' R U2 BR",
+       "votes": 0,
+       "etm": 5,
+       "stm": 5,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      },
+      {
+       "alg": "y2 F U R U2' R' U' R U R' F'",
+       "votes": 0,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "3GEN (R U F)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL14/001_14A-.png"
+     }
+    },
+    {
+     "index": 1,
+     "name": "14A+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL14/14A+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "F R U2 R' U2' F'",
+       "votes": 0,
+       "etm": 5,
+       "stm": 5,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL14/002_14A.png"
+     }
+    },
+    {
+     "index": 2,
+     "name": "14B-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL14/14B-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' F' U' F R U2' R' U2' R",
+       "votes": 0,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL14/003_14B-.png"
+     }
+    },
+    {
+     "index": 3,
+     "name": "14B+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL14/14B+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' U2 R U2 R' F' U F R",
+       "votes": 0,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL14/004_14B.png"
+     }
+    }
+   ]
+  }
+ ]
+}

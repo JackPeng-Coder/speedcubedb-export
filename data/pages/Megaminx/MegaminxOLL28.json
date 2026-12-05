@@ -1,0 +1,75 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "Megaminx",
+  "name": "Megaminx"
+ },
+ "category": {
+  "id": "MegaminxOLL",
+  "name": "MegaminxOLL"
+ },
+ "subset": {
+  "id": "MegaminxOLL28",
+  "name": "Big Block"
+ },
+ "pageId": "MegaminxOLL28",
+ "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL28",
+ "name": "Big Block",
+ "description": "Huge thanks to for sharing his algorithms and consulting this section and for added algorithms",
+ "scrapedAt": "2026-12-05T22:50:37.828Z",
+ "statistics": {
+  "cases": 2,
+  "subgroups": 1,
+  "algorithms": 2
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "28-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL28/28-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "x' L' U2' R U R' U L",
+       "votes": 0,
+       "etm": 7,
+       "stm": 6,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL28/001_28-.png"
+     }
+    },
+    {
+     "index": 1,
+     "name": "28+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL28/28+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "x' D R2 U' R' U R' D'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 6,
+       "faceMoves": "3GEN (R U D)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL28/002_28.png"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2595 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "3x3",
+  "name": "3x3"
+ },
+ "category": {
+  "id": "ELL",
+  "name": "Edges of the Last Layer"
+ },
+ "subset": null,
+ "pageId": "ELL",
+ "url": "https://www.speedcubedb.com/a/3x3/ELL",
+ "name": "Edges of the Last Layer",
+ "description": "",
+ "scrapedAt": "2026-12-05T22:34:04.687Z",
+ "statistics": {
+  "cases": 25,
+  "subgroups": 1,
+  "algorithms": 280
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "4 Flip H",
+     "subgroup": "",
+     "href": "a/3x3/ELL/4 Flip H",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "r U R' U' M2 U R U' R' U' M'",
+       "votes": 7,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "4GEN (R U r M)",
+       "order": 0
+      },
+      {
+       "alg": "S' R U R' S U' M' U R U' r'",
+       "votes": 6,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "5GEN (R U r M S)",
+       "order": 1
+      },
+      {
+       "alg": "S R' U' R U R U R U' R' S'",
+       "votes": 5,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "3GEN (R U S)",
+       "order": 2
+      },
+      {
+       "alg": "S U' S R' F R S2 R' F' R",
+       "votes": 1,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "4GEN (R U F S)",
+       "order": 3
+      },
+      {
+       "alg": "M' U2 M' U2 M' U M U2 M U2 M",
+       "votes": 1,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "2GEN (U M)",
+       "order": 4
+      },
+      {
+       "alg": "M U R U R' U' M2 U R U' r'",
+       "votes": 1,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "4GEN (R U r M)",
+       "order": 5
+      },
+      {
+       "alg": "r U R' U' M2 U R U' R' U' M' U",
+       "votes": 0,
+       "etm": 12,
+       "stm": 12,
+       "faceMoves": "4GEN (R U r M)",
+       "order": 6
+      },
+      {
+       "alg": "S U' R U R' S2 R U' R' S",
+       "votes": 0,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "3GEN (R U S)",
+       "order": 7
+      },
+      {
+       "alg": "r U R' U' r' R U S' R U' R' S",
+       "votes": 0,
+       "etm": 12,
+       "stm": 12,
+       "faceMoves": "4GEN (R U r S)",
+       "order": 8
+      },
+      {
+       "alg": "M' U' R' U' R U M2 U' R' U r",
+       "votes": 0,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "4GEN (R U r M)",
+       "order": 9
+      },
+      {
+       "alg": "M' U' R' U' R U M2 U' R' U R M'",
+       "votes": 0,
+       "etm": 12,
+       "stm": 12,
+       "faceMoves": "3GEN (R U M)",
+       "order": 10
+      },
+      {
+       "alg": "U r U R' U' M2 U R U' R' U' M'",
+       "votes": 0,
+       "etm": 11,
+       "stm": 12,
+       "faceMoves": "4GEN (R U r M)",
+       "order": 11
+      },
+      {
+       "alg": "F' r U M2 U' r' F M' U M' U'",
+       "votes": 0,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "4GEN (U F r M)",
+       "order": 12
+      },
+      {
+       "alg": "U' F' r U M2 U' r' F M' U M'",
+       "votes": 0,
+       "etm": 10,
+       "stm": 11,
+       "faceMoves": "4GEN (U F r M)",
+       "order": 13
+      },
+      {
+       "alg": "R' U' F R' F' R U R F' r' F' r U F",
+       "votes": 0,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "4GEN (R U F r)",
+       "order": 14
+      },
+      {
+       "alg": "L2 R D' B D L2 R' F R U' R' F'",
+       "votes": 0,
+       "etm": 12,
+       "stm": 12,
+       "faceMoves": "6GEN (R U L F D B)",
+       "order": 15
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/ELL/001_4_Flip_H.svg"
+     }
+    },
+    {
+     "index": 1,
+     "name": "4 Flip Ua",
+     "subgroup": "",
+     "href": "a/3x3/ELL/4 Flip Ua",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "y2 R U R' U M' U' R U' r' U2 M' U' M",
+       "votes": 4,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "4GEN (R U r M)",
+       "order": 0
+      },
+      {
+       "alg": "R U R' S U' R' U' R' U R U2 S'",
+       "votes": 2,
+       "etm": 12,
+       "stm": 12,
+       "faceMoves": "3GEN (R U S)",
+       "order": 1
+      },
+      {
+       "alg": "y2 R' U' F R' F' R U R f U R U' R' f'",
+       "votes": 1,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "4GEN (R U F f)",
+       "order": 2
+      },
+      {
+       "alg": "y2 R' U R' S R U' R U S2 U' S",
+       "votes": 1,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "3GEN (R U S)",
+       "order": 3
+      },
+      {
+       "alg": "y M' U' M U2 M' U M U M' U M U M' U' M",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "2GEN (U M)",
+       "order": 4
+      },
+      {
+       "alg": "y M' U' M U2 M' U' R U R' U' M U R U' R'",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "3GEN (R U M)",
+       "order": 5
+      },
+      {
+       "alg": "U2 R U R' U M' U' R U' r' U2 M' U' M U",
+       "votes": 0,
+       "etm": 14,
+       "stm": 15,
+       "faceMoves": "4GEN (R U r M)",
+       "order": 6
+      },
+      {
+       "alg": "U M' U' M U2 M' U M U M' U M U M' U' M",
+       "votes": 0,
+       "etm": 15,
+       "stm": 16,
+       "faceMoves": "2GEN (U M)",
+       "order": 7
+      },
+      {
+       "alg": "y2 R' U' F R' F' R U R U2 F R U R' U' F'",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "3GEN (R U F)",
+       "order": 8
+      },
+      {
+       "alg": "y' L' U' L U M' U' L' U L U' M U2 M' U' M",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "3GEN (U L M)",
+       "order": 9
+      },
+      {
+       "alg": "y' M' U' M U M' U M U M' U M U2 M' U' M",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "2GEN (U M)",
+       "order": 10
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/ELL/002_4_Flip_Ua.svg"
+     }
+    },
+    {
+     "index": 2,
+     "name": "4 Flip Ub",
+     "subgroup": "",
+     "href": "a/3x3/ELL/4 Flip Ub",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "y2 R' U' R S U R U R U' R' U2 S'",
+       "votes": 5,
+       "etm": 12,
+       "stm": 12,
+       "faceMoves": "3GEN (R U S)",
+       "order": 0
+      },
+      {
+       "alg": "y S U2 R' U' R U R U S' R U' R'",
+       "votes": 3,
+       "etm": 12,
+       "stm": 12,
+       "faceMoves": "3GEN (R U S)",
+       "order": 1
+      },
+      {
+       "alg": "y R U R' U' M' U R U' R' U M U2 M' U M",
+       "votes": 2,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "3GEN (R U M)",
+       "order": 2
+      },
+      {
+       "alg": "y2 f R U R' U' f' R' U' R' F R F' U R",
+       "votes": 1,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "4GEN (R U F f)",
+       "order": 3
+      },
+      {
+       "alg": "y2 S' U S2 U' R' U R' S' R U' R",
+       "votes": 1,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "3GEN (R U S)",
+       "order": 4
+      },
+      {
+       "alg": "U' M' U M U2 r U R' U M U' R U' R'",
+       "votes": 1,
+       "etm": 13,
+       "stm": 14,
+       "faceMoves": "4GEN (R U r M)",
+       "order": 5
+      },
+      {
+       "alg": "R' U' R U' M U R' U r U2 M U M'",
+       "votes": 0,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "4GEN (R U r M)",
+       "order": 6
+      },
+      {
+       "alg": "y' M' U M U2 M' U' M U' M' U' M U' M' U M",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "2GEN (U M)",
+       "order": 7
+      },
+      {
+       "alg": "y M' U M U' M' U' M U' M' U' M U2 M' U M",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "2GEN (U M)",
+       "order": 8
+      },
+      {
+       "alg": "F U R U' R' F' U2 R' U' R' F R F' U R",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "3GEN (R U F)",
+       "order": 9
+      },
+      {
+       "alg": "U R U R' U' M' U R U' R' U M U2 M' U M",
+       "votes": 0,
+       "etm": 15,
+       "stm": 16,
+       "faceMoves": "3GEN (R U M)",
+       "order": 10
+      },
+      {
+       "alg": "M' U M U M' U2 M' U M' U M U M' U M'",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "2GEN (U M)",
+       "order": 11
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/ELL/003_4_Flip_Ub.svg"
+     }
+    },
+    {
+     "index": 3,
+     "name": "4 Flip Z",
+     "subgroup": "",
+     "href": "a/3x3/ELL/4 Flip Z",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "r' U M2 U' r U2 r' U M2 U' r",
+       "votes": 6,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "3GEN (U r M)",
+       "order": 0
+      },
+      {
+       "alg": "R2 S' R2 U' S2 U' R2 S' R2",
+       "votes": 4,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "3GEN (R U S)",
+       "order": 1
+      },
+      {
+       "alg": "y R2 S' R2 U S2 U R2 S' R2",
+       "votes": 3,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "3GEN (R U S)",
+       "order": 2
+      },
+      {
+       "alg": "y r U' M2 U r' U2 r U' M2 U r'",
+       "votes": 3,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "3GEN (U r M)",
+       "order": 3
+      },
+      {
+       "alg": "M' U' M' U2 M' U M2 U' M' U2 M' U M'",
+       "votes": 1,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "2GEN (U M)",
+       "order": 4
+      },
+      {
+       "alg": "y M' U M U2 M' U M2 U' M' U2 M U' M'",
+       "votes": 1,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "2GEN (U M)",
+       "order": 5
+      },
+      {
+       "alg": "y l U' M2 U R' F2 R U' M2 U l'",
+       "votes": 1,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "5GEN (R U F l M)",
+       "order": 6
+      },
+      {
+       "alg": "M' U' M U2 M' U' M2 U M' U2 M U M'",
+       "votes": 1,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "2GEN (U M)",
+       "order": 7
+      },
+      {
+       "alg": "M U' M' U2 M U' M2 U M U2 M' U M",
+       "votes": 1,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "2GEN (U M)",
+       "order": 8
+      },
+      {
+       "alg": "M' U' M U2 M' U' M U2 M' U M U2 M' U M",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "2GEN (U M)",
+       "order": 9
+      },
+      {
+       "alg": "y' M U M U2 M U' M2 U M U2 M U' M",
+       "votes": 0,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "2GEN (U M)",
+       "order": 10
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/ELL/004_4_Flip_Z.svg"
+     }
+    },
+    {
+     "index": 4,
+     "name": "BF H",
+     "subgroup": "",
+     "href": "a/3x3/ELL/BF H",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' U2 R U' R' U' R' F R2 U R' U' R' F' R2",
+       "votes": 5,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      },
+      {
+       "alg": "R2 S2 R F U' R' S2 R U F' R",
+       "votes": 4,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "4GEN (R U F S)",
+       "order": 1
+      },
+      {
+       "alg": "F' U R U2 R2 U' D' F2 U D R U' F",
+       "votes": 2,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "4GEN (R U F D)",
+       "order": 2
+      },
+      {
+       "alg": "r' U' M' U' R U r' U M' U' R U' R' U2 R",
+       "votes": 2,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "4GEN (R U r M)",
+       "order": 3
+      },
+      {
+       "alg": "R U2 R' U2 R' F R U R U' R2 F' R U R U' R'",
+       "votes": 2,
+       "etm": 17,
+       "stm": 17,
+       "faceMoves": "3GEN (R U F)",
+       "order": 4
+      },
+      {
+       "alg": "R U R' U' M' U2 R' U' R2 U' r' U R' U R",
+       "votes": 2,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "4GEN (R U r M)",
+       "order": 5
+      },
+      {
+       "alg": "R U R' U' R' F' r U2 R U' r' U' L' U L",
+       "votes": 1,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "5GEN (R U L F r)",
+       "order": 6
+      },
+      {
+       "alg": "R2 F R U R U' R2 F' R U R U R' U2 R",
+       "votes": 1,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "3GEN (R U F)",
+       "order": 7
+      },
+      {
+       "alg": "r U r' R U R' U' r U' r' R U R' U R U2 R'",
+       "votes": 0,
+       "etm": 17,
+       "stm": 17,
+       "faceMoves": "3GEN (R U r)",
+       "order": 8
+      },
+      {
+       "alg": "R U R' U' R' F R2 U R' U' R' F' R U2 R U2 R'",
+       "votes": 0,
+       "etm": 17,
+       "stm": 17,
+       "faceMoves": "3GEN (R U F)",
+       "order": 9
+      },
+      {
+       "alg": "r U R' U' M U R U' r' U M' U2 M U M'",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "4GEN (R U r M)",
+       "order": 10
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/ELL/005_BF_H.svg"
+     }
+    },
+    {
+     "index": 5,
+     "name": "BF Ua",
+     "subgroup": "",
+     "href": "a/3x3/ELL/BF Ua",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "y R U R' f' R' U2 R U f U' R2 U2 R",
+       "votes": 2,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "3GEN (R U f)",
+       "order": 0
+      },
+      {
+       "alg": "y r U r' R2 U R2 U R2 U2 R2 U2 r U' r'",
+       "votes": 2,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "3GEN (R U r)",
+       "order": 1
+      },
+      {
+       "alg": "y r U' r' U' r U2 r' U r U r' U M' U M",
+       "votes": 1,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "3GEN (U r M)",
+       "order": 2
+      },
+      {
+       "alg": "y2 L' U2 L U L' U L F' U' L F' L' F L' U L F",
+       "votes": 1,
+       "etm": 17,
+       "stm": 17,
+       "faceMoves": "3GEN (U L F)",
+       "order": 3
+      },
+      {
+       "alg": "R' U' R S U' R U R U' R2 U2 R U' S'",
+       "votes": 1,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "3GEN (R U S)",
+       "order": 4
+      },
+      {
+       "alg": "M' U M U2 M' U M R U R' U' M' U R U' r'",
+       "votes": 1,
+       "etm": 16,
+       "stm": 16,
+       "faceMoves": "4GEN (R U r M)",
+       "order": 5
+      },
+      {
+       "alg": "U2 M2 U' M U2 M' U M U' M' U2 M' U M'",
+       "votes": 0,
+       "etm": 13,
+       "stm": 14,
+       "faceMoves": "2GEN (U M)",
+       "order": 6
+      },
+      {
+       "alg": "y M U M' U2 M U' M' U M U M' U' M U M'",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "2GEN (U M)",
+       "order": 7
+      },
+      {
+       "alg": "y' M' U M U2 M' U' M U M' U M U' M' U M",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "2GEN (U M)",
+       "order": 8
+      },
+      {
+       "alg": "M2 U' M U M' U M' U' M' U' M' U M",
+       "votes": 0,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "2GEN (U M)",
+       "order": 9
+      },
+      {
+       "alg": "y R U R' B' D' R2 D R B U' R2 U2 R",
+       "votes": 0,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "4GEN (R U D B)",
+       "order": 10
+      },
+      {
+       "alg": "M2 U' M' U2 M U M' U' M U2 M U M",
+       "votes": 0,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "2GEN (U M)",
+       "order": 11
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/ELL/006_BF_Ua.svg"
+     }
+    },
+    {
+     "index": 6,
+     "name": "BF Ub",
+     "subgroup": "",
+     "href": "a/3x3/ELL/BF Ub",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "y R' U' R F D R2 D' R' F' U R2 U2 R'",
+       "votes": 2,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "4GEN (R U F D)",
+       "order": 0
+      },
+      {
+       "alg": "y2 R U2 R' U' R U' R' F U R' F R F' R U' R' F'",
+       "votes": 2,
+       "etm": 17,
+       "stm": 17,
+       "faceMoves": "3GEN (R U F)",
+       "order": 1
+      },
+      {
+       "alg": "y M' U M U2 M' U M S R' F R S' R' F' R",
+       "votes": 2,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "5GEN (R U F M S)",
+       "order": 2
+      },
+      {
+       "alg": "y r' U' r R2 U' R2 U' R2 U2 R2 U2 r' U r",
+       "votes": 2,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "3GEN (R U r)",
+       "order": 3
+      },
+      {
+       "alg": "y r' U r U r' U2 r U' r' U' r U' M U' M'",
+       "votes": 1,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "3GEN (U r M)",
+       "order": 4
+      },
+      {
+       "alg": "y M' U' M U2 M' U M U' M' U' M U M' U' M",
+       "votes": 1,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "2GEN (U M)",
+       "order": 5
+      },
+      {
+       "alg": "y2 R U R' S U R' U' R' U R2 U2 R' U S'",
+       "votes": 1,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "3GEN (R U S)",
+       "order": 6
+      },
+      {
+       "alg": "U2 M2 U M U2 M' U' M U M' U2 M' U' M'",
+       "votes": 0,
+       "etm": 13,
+       "stm": 14,
+       "faceMoves": "2GEN (U M)",
+       "order": 7
+      },
+      {
+       "alg": "y' M U' M' U2 M U M' U' M U' M' U M U' M'",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "2GEN (U M)",
+       "order": 8
+      },
+      {
+       "alg": "y' R' F R U R' F2 R U' R' F' R U' M' U' M",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "4GEN (R U F M)",
+       "order": 9
+      },
+      {
+       "alg": "y R U2 R' r' U' F R D R2 D' F' R' U r",
+       "votes": 0,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "5GEN (R U F D r)",
+       "order": 10
+      },
+      {
+       "alg": "y2 R U M' U2 r' U R U' M' U r' U' r U r'",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "4GEN (R U r M)",
+       "order": 11
+      },
+      {
+       "alg": "M' U' M U2 M' U' M L' U' L U M' U' L' U l",
+       "votes": 0,
+       "etm": 16,
+       "stm": 16,
+       "faceMoves": "4GEN (U L l M)",
+       "order": 12
+      },
+      {
+       "alg": "U R' U' R F D R2 D' R' F' U R2 U2 R'",
+       "votes": 0,
+       "etm": 13,
+       "stm": 14,
+       "faceMoves": "4GEN (R U F D)",
+       "order": 13
+      },
+      {
+       "alg": "M2 U M' U2 M U' M' U M U2 M U' M",
+       "votes": 0,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "2GEN (U M)",
+       "order": 14
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/ELL/007_BF_Ub.svg"
+     }
+    },
+    {
+     "index": 7,
+     "name": "BF Z",
+     "subgroup": "",
+     "href": "a/3x3/ELL/BF Z",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "M' U M U' M' U M U M' U2 M",
+       "votes": 5,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "2GEN (U M)",
+       "order": 0
+      },
+      {
+       "alg": "y' R2 U' F U R' U' R2 F' R' U R U' R2",
+       "votes": 2,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "3GEN (R U F)",
+       "order": 1
+      },
+      {
+       "alg": "M U M' U' M U M' U M U2 M'",
+       "votes": 2,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "2GEN (U M)",
+       "order": 2
+      },
+      {
+       "alg": "y' M' U M U M' U' M U M' U M",
+       "votes": 1,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "2GEN (U M)",
+       "order": 3
+      },
+      {
+       "alg": "y' M' U2 M U M' U M U' M' U M",
+       "votes": 1,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "2GEN (U M)",
+       "order": 4
+      },
+      {
+       "alg": "R' F2 U' R' F2 R F U R U2 R' F R",
+       "votes": 0,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "3GEN (R U F)",
+       "order": 5
+      },
+      {
+       "alg": "L2 U' L U L' F' L2 U' L' U F U' L2",
+       "votes": 0,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "3GEN (U L F)",
+       "order": 6
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/ELL/008_BF_Z.svg"
+     }
+    },
+    {
+     "index": 8,
+     "name": "BL Ua",
+     "subgroup": "",
+     "href": "a/3x3/ELL/BL Ua",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "M' U M U2 M' U M U M2 U M U2 M' U M2",
+       "votes": 3,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "2GEN (U M)",
+       "order": 0
+      },
+      {
+       "alg": "y R U2 R2 U' F R D R2 D' F' R' U R",
+       "votes": 2,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "4GEN (R U F D)",
+       "order": 1
+      },
+      {
+       "alg": "M' U M R U R' U' M' U R U' r' U2 M' U M",
+       "votes": 2,
+       "etm": 16,
+       "stm": 16,
+       "faceMoves": "4GEN (R U r M)",
+       "order": 2
+      },
+      {
+       "alg": "M' U M U2 M' U M U' M2 U M' U2 M U M2",
+       "votes": 1,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "2GEN (U M)",
+       "order": 3
+      },
+      {
+       "alg": "y2 r U R' U' r' R U R U' R S2 R2 U' R2 S2 R2",
+       "votes": 1,
+       "etm": 16,
+       "stm": 16,
+       "faceMoves": "4GEN (R U r S)",
+       "order": 4
+      },
+      {
+       "alg": "y' r' U' r U2 R2 U2 R2 U R2 U R2 r' U r",
+       "votes": 1,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "3GEN (R U r)",
+       "order": 5
+      },
+      {
+       "alg": "y M' U M U' M' U M U M' U' M U2 M' U M",
+       "votes": 1,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "2GEN (U M)",
+       "order": 6
+      },
+      {
+       "alg": "y2 S U' R U2 R2 U' R U R U' S' R U' R'",
+       "votes": 1,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "3GEN (R U S)",
+       "order": 7
+      },
+      {
+       "alg": "y2 M U M' U' M' U' M' U M' U M U' M2",
+       "votes": 1,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "2GEN (U M)",
+       "order": 8
+      },
+      {
+       "alg": "M' U M' U2 M' U' M U M' U2 M U' M2",
+       "votes": 1,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "2GEN (U M)",
+       "order": 9
+      },
+      {
+       "alg": "y' S' R U R' S R U' R' S R2 U' S' U2 S U' R2 S'",
+       "votes": 0,
+       "etm": 17,
+       "stm": 17,
+       "faceMoves": "3GEN (R U S)",
+       "order": 10
+      },
+      {
+       "alg": "l' U' L U M U' L' U L M' U M U2 M' U M",
+       "votes": 0,
+       "etm": 16,
+       "stm": 16,
+       "faceMoves": "4GEN (U L l M)",
+       "order": 11
+      },
+      {
+       "alg": "y' M U M' U' M U M' U M U' M' U2 M U M'",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "2GEN (U M)",
+       "order": 12
+      },
+      {
+       "alg": "y' M' U M U R' F R U R' F2 R U' R' F' R",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "4GEN (R U F M)",
+       "order": 13
+      },
+      {
+       "alg": "y2 F R U R' F R' F' R U' F' R U R' U R U2 R'",
+       "votes": 0,
+       "etm": 17,
+       "stm": 17,
+       "faceMoves": "3GEN (R U F)",
+       "order": 14
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/ELL/009_BL_Ua.svg"
+     }
+    },
+    {
+     "index": 9,
+     "name": "BL Ub",
+     "subgroup": "",
+     "href": "a/3x3/ELL/BL Ub",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "y2 M' U' M2 U' M U2 M' U' M'",
+       "votes": 3,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "2GEN (U M)",
+       "order": 0
+      },
+      {
+       "alg": "y2 R' U R2 U' R' F U R2 U' R' F' U R2",
+       "votes": 1,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "3GEN (R U F)",
+       "order": 1
+      },
+      {
+       "alg": "y M' U' M' U2 M U' M2 U' M'",
+       "votes": 1,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "2GEN (U M)",
+       "order": 2
+      },
+      {
+       "alg": "y L U L F' L' F U' L' f' L' U' L U f",
+       "votes": 0,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "4GEN (U L F f)",
+       "order": 3
+      },
+      {
+       "alg": "y' M U' M U2 M' U' M2 U' M",
+       "votes": 0,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "2GEN (U M)",
+       "order": 4
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/ELL/010_BL_Ub.svg"
+     }
+    },
+    {
+     "index": 10,
+     "name": "BR Ua",
+     "subgroup": "",
+     "href": "a/3x3/ELL/BR Ua",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "y' M' U M' U2 M U M2 U M'",
+       "votes": 3,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "2GEN (U M)",
+       "order": 0
+      },
+      {
+       "alg": "y2 M' U M2 U M U2 M' U M'",
+       "votes": 2,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "2GEN (U M)",
+       "order": 1
+      },
+      {
+       "alg": "y2 R2 U' F R U R2 U' F' R U R2 U' R",
+       "votes": 1,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "3GEN (R U F)",
+       "order": 2
+      },
+      {
+       "alg": "y' R' U' R' F R F' U R f R U R' U' f'",
+       "votes": 0,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "4GEN (R U F f)",
+       "order": 3
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/ELL/011_BR_Ua.svg"
+     }
+    },
+    {
+     "index": 11,
+     "name": "BR Ub",
+     "subgroup": "",
+     "href": "a/3x3/ELL/BR Ub",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "S U R' U2 R2 U R' U' R' U S' R' U R",
+       "votes": 3,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "3GEN (R U S)",
+       "order": 0
+      },
+      {
+       "alg": "r' U r U' r' U M' U' R U r' U2 M' U R",
+       "votes": 2,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "4GEN (R U r M)",
+       "order": 1
+      },
+      {
+       "alg": "y R' U2 R2 U B' R' D' R2 D B R U' R'",
+       "votes": 1,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "4GEN (R U D B)",
+       "order": 2
+      },
+      {
+       "alg": "y R' F R S R' F' R S' M2 U M2 U2 M2 U M2",
+       "votes": 1,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "5GEN (R U F M S)",
+       "order": 3
+      },
+      {
+       "alg": "y' M' U M U2 M' U M U' M2 U M U2 M' U M2",
+       "votes": 1,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "2GEN (U M)",
+       "order": 4
+      },
+      {
+       "alg": "y' M' U' M U M' U' M U' M' U M U2 M' U' M",
+       "votes": 1,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "2GEN (U M)",
+       "order": 5
+      },
+      {
+       "alg": "y2 M U' M' U M' U M' U' M' U' M U M2",
+       "votes": 1,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "2GEN (U M)",
+       "order": 6
+      },
+      {
+       "alg": "r U R' U' M U R U' R' M' U' M U2 M' U' M",
+       "votes": 0,
+       "etm": 16,
+       "stm": 16,
+       "faceMoves": "4GEN (R U r M)",
+       "order": 7
+      },
+      {
+       "alg": "U' S' U' R2 S2 U' S U R2 U S2",
+       "votes": 0,
+       "etm": 10,
+       "stm": 11,
+       "faceMoves": "3GEN (R U S)",
+       "order": 8
+      },
+      {
+       "alg": "y' r U r' U2 R2 U2 R2 U' R2 U' R2 r U' r'",
+       "votes": 0,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "3GEN (R U r)",
+       "order": 9
+      },
+      {
+       "alg": "y R' U2 R2 U f' U' R' U2 R f R U' R'",
+       "votes": 0,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "3GEN (R U f)",
+       "order": 10
+      },
+      {
+       "alg": "y M' U' M U' r U' r' U' r U2 r' U r U r'",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "3GEN (U r M)",
+       "order": 11
+      },
+      {
+       "alg": "y' M U' M' U' R U' r' U' R U2 R' U r U R'",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "4GEN (R U r M)",
+       "order": 12
+      },
+      {
+       "alg": "y' S' U S' U R2 U R2 S R2 U' S R2",
+       "votes": 0,
+       "etm": 12,
+       "stm": 12,
+       "faceMoves": "3GEN (R U S)",
+       "order": 13
+      },
+      {
+       "alg": "M' U' M' U2 M' U M U' M' U2 M U M2",
+       "votes": 0,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "2GEN (U M)",
+       "order": 14
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/ELL/012_BR_Ub.svg"
+     }
+    },
+    {
+     "index": 12,
+     "name": "FL Ua",
+     "subgroup": "",
+     "href": "a/3x3/ELL/FL Ua",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "y2 M' U' M U2 M' U' M",
+       "votes": 5,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (U M)",
+       "order": 0
+      },
+      {
+       "alg": "M U' M' U2 M U' M'",
+       "votes": 2,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (U M)",
+       "order": 1
+      },
+      {
+       "alg": "y' R u2 R2 F R2 u2 R2 F R",
+       "votes": 1,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "3GEN (R F u)",
+       "order": 2
+      },
+      {
+       "alg": "R' F R' S2 R F' R' S2 R2",
+       "votes": 1,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "3GEN (R F S)",
+       "order": 3
+      },
+      {
+       "alg": "y' S U' R2 S R2 S' U S'",
+       "votes": 0,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U S)",
+       "order": 4
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/ELL/013_FL_Ua.svg"
+     }
+    },
+    {
+     "index": 13,
+     "name": "FL Ub",
+     "subgroup": "",
+     "href": "a/3x3/ELL/FL Ub",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "y' r U R' U' M U R U' R'",
+       "votes": 6,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "4GEN (R U r M)",
+       "order": 0
+      },
+      {
+       "alg": "y2 S' R U' R' S R U R'",
+       "votes": 2,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U S)",
+       "order": 1
+      },
+      {
+       "alg": "L F' L' S' L F L' S",
+       "votes": 1,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (L F S)",
+       "order": 2
+      },
+      {
+       "alg": "M U' M' U2 M U' M U M U2 M' U M2",
+       "votes": 1,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "2GEN (U M)",
+       "order": 3
+      },
+      {
+       "alg": "y' r U R' U' r' R U R U' R'",
+       "votes": 1,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "3GEN (R U r)",
+       "order": 4
+      },
+      {
+       "alg": "y2 M' U' M U2 M' U' M' U M' U2 M U M2",
+       "votes": 0,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "2GEN (U M)",
+       "order": 5
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/ELL/014_FL_Ub.svg"
+     }
+    },
+    {
+     "index": 14,
+     "name": "FL Z",
+     "subgroup": "",
+     "href": "a/3x3/ELL/FL Z",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "y' F R U R' U' F2 L' U' L U F",
+       "votes": 4,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "4GEN (R U L F)",
+       "order": 0
+      },
+      {
+       "alg": "y2 R U' r' U' M U r U r' U' M' U M'",
+       "votes": 3,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "4GEN (R U r M)",
+       "order": 1
+      },
+      {
+       "alg": "F U R U' R' F2 U' L' U L F",
+       "votes": 2,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "4GEN (R U L F)",
+       "order": 2
+      },
+      {
+       "alg": "U2 R' U' F' U F R2 U B U' B' R'",
+       "votes": 2,
+       "etm": 11,
+       "stm": 12,
+       "faceMoves": "4GEN (R U F B)",
+       "order": 3
+      },
+      {
+       "alg": "y' R2 F R2 U R' U' R' F' R U2 R U' R' U' R",
+       "votes": 2,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "3GEN (R U F)",
+       "order": 4
+      },
+      {
+       "alg": "y' R' U R U R' U2 R' F R U R U' R2 F' R2",
+       "votes": 1,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "3GEN (R U F)",
+       "order": 5
+      },
+      {
+       "alg": "y' R U B U' B' R2 U' F' U F R",
+       "votes": 1,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "4GEN (R U F B)",
+       "order": 6
+      },
+      {
+       "alg": "y2 B' R' U' R U B f U R U' R' f'",
+       "votes": 1,
+       "etm": 12,
+       "stm": 12,
+       "faceMoves": "4GEN (R U B f)",
+       "order": 7
+      },
+      {
+       "alg": "y' R' F' U' F U R2 f R f' U' R'",
+       "votes": 1,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "4GEN (R U F f)",
+       "order": 8
+      },
+      {
+       "alg": "y2 r' U' R U r U R U R' U' R' U' R2 U R",
+       "votes": 1,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "3GEN (R U r)",
+       "order": 9
+      },
+      {
+       "alg": "U' R' F' U' F U R2 B U B' U' R'",
+       "votes": 1,
+       "etm": 11,
+       "stm": 12,
+       "faceMoves": "4GEN (R U F B)",
+       "order": 10
+      },
+      {
+       "alg": "y' R' F' U' F U R U F R U R' U' F'",
+       "votes": 1,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "3GEN (R U F)",
+       "order": 11
+      },
+      {
+       "alg": "y' r U R' U' r' U' R' U' R U R U R2 U' R'",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "3GEN (R U r)",
+       "order": 12
+      },
+      {
+       "alg": "y2 M' U' M U2 M' U' M' U' M U2 M' U' M2",
+       "votes": 0,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "2GEN (U M)",
+       "order": 13
+      },
+      {
+       "alg": "y2 f R U R' U' f2 z U' R' U R B",
+       "votes": 0,
+       "etm": 12,
+       "stm": 11,
+       "faceMoves": "4GEN (R U B f)",
+       "order": 14
+      },
+      {
+       "alg": "y' R' F R U R' F2 R U' R' F' R U M' U M",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "4GEN (R U F M)",
+       "order": 15
+      },
+      {
+       "alg": "F' L' U' L U F2 R U R' U' F'",
+       "votes": 0,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "4GEN (R U L F)",
+       "order": 16
+      },
+      {
+       "alg": "M U' M' U2 M U' M U' M' U2 M U' M2",
+       "votes": 0,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "2GEN (U M)",
+       "order": 17
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/ELL/015_FL_Z.svg"
+     }
+    },
+    {
+     "index": 15,
+     "name": "FR H",
+     "subgroup": "",
+     "href": "a/3x3/ELL/FR H",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "M' U' M U' M' U' M U' M' U' M",
+       "votes": 6,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "2GEN (U M)",
+       "order": 0
+      },
+      {
+       "alg": "y F U R U2 R' F' U' r' F2 r",
+       "votes": 5,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "4GEN (R U F r)",
+       "order": 1
+      },
+      {
+       "alg": "y' f R U R2 U' f' U' R' U2 R",
+       "votes": 3,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "3GEN (R U f)",
+       "order": 2
+      },
+      {
+       "alg": "y' r' F2 r U F R U2 R' U' F'",
+       "votes": 1,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "4GEN (R U F r)",
+       "order": 3
+      },
+      {
+       "alg": "y M' U M U M' U M U M' U M",
+       "votes": 1,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "2GEN (U M)",
+       "order": 4
+      },
+      {
+       "alg": "y2 R U2 R' U' F' r' F2 r U F",
+       "votes": 0,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "4GEN (R U F r)",
+       "order": 5
+      },
+      {
+       "alg": "y' L' U2 L U F R U2 R' U' F'",
+       "votes": 0,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "4GEN (R U L F)",
+       "order": 6
+      },
+      {
+       "alg": "y' U2 M' U M U M' U M U M' U M",
+       "votes": 0,
+       "etm": 11,
+       "stm": 12,
+       "faceMoves": "2GEN (U M)",
+       "order": 7
+      },
+      {
+       "alg": "y2 M U' M' U' M U' M' U' M U' M' U",
+       "votes": 0,
+       "etm": 12,
+       "stm": 12,
+       "faceMoves": "2GEN (U M)",
+       "order": 8
+      },
+      {
+       "alg": "M' U' M U R U' R' U M' U' R U r'",
+       "votes": 0,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "4GEN (R U r M)",
+       "order": 9
+      },
+      {
+       "alg": "F' U' r' F2 r F U R U2 R'",
+       "votes": 0,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "4GEN (R U F r)",
+       "order": 10
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/ELL/016_FR_H.svg"
+     }
+    },
+    {
+     "index": 16,
+     "name": "LB Z",
+     "subgroup": "",
+     "href": "a/3x3/ELL/LB Z",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "y M' U' M U' M' U2 M U M' U M",
+       "votes": 4,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "2GEN (U M)",
+       "order": 0
+      },
+      {
+       "alg": "y' R U' R' M' U' R U2 R' U r' R2 U R'",
+       "votes": 2,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "4GEN (R U r M)",
+       "order": 1
+      },
+      {
+       "alg": "F R U R' U' F' R' U' R' F R F' U R",
+       "votes": 1,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "3GEN (R U F)",
+       "order": 2
+      },
+      {
+       "alg": "y' M U' M' U' M U2 M' U M U M'",
+       "votes": 0,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "2GEN (U M)",
+       "order": 3
+      },
+      {
+       "alg": "U' R U R' U R U2 R' U' r' U' R U' R' U2 r",
+       "votes": 0,
+       "etm": 15,
+       "stm": 16,
+       "faceMoves": "3GEN (R U r)",
+       "order": 4
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/ELL/017_LB_Z.svg"
+     }
+    },
+    {
+     "index": 17,
+     "name": "LR Ua",
+     "subgroup": "",
+     "href": "a/3x3/ELL/LR Ua",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "y' R U R' U' M' U R U' r'",
+       "votes": 6,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "4GEN (R U r M)",
+       "order": 0
+      },
+      {
+       "alg": "S' L F' L' S L F L'",
+       "votes": 1,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (L F S)",
+       "order": 1
+      },
+      {
+       "alg": "y' R U R' U' R' r U R U' r'",
+       "votes": 0,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "3GEN (R U r)",
+       "order": 2
+      },
+      {
+       "alg": "y2 M2 U' M' U2 M U' M U M U2 M' U M",
+       "votes": 0,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "2GEN (U M)",
+       "order": 3
+      },
+      {
+       "alg": "y2 R U' R' S' R U R' S",
+       "votes": 0,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U S)",
+       "order": 4
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/ELL/018_LR_Ua.svg"
+     }
+    },
+    {
+     "index": 18,
+     "name": "LR Z",
+     "subgroup": "",
+     "href": "a/3x3/ELL/LR Z",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "y M' U' M U M' U' M U' M' U2 M",
+       "votes": 6,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "2GEN (U M)",
+       "order": 0
+      },
+      {
+       "alg": "M' U' M U' M' U M U' M' U' M",
+       "votes": 2,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "2GEN (U M)",
+       "order": 1
+      },
+      {
+       "alg": "y R2 U R' U' R F R2 U R U' F' U R2",
+       "votes": 2,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "3GEN (R U F)",
+       "order": 2
+      },
+      {
+       "alg": "R' B' R' S R F R S' R' S D z'",
+       "votes": 1,
+       "etm": 12,
+       "stm": 11,
+       "faceMoves": "5GEN (R F D B S)",
+       "order": 3
+      },
+      {
+       "alg": "M' U2 M U' M' U' M U M' U' M",
+       "votes": 0,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "2GEN (U M)",
+       "order": 4
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/ELL/019_LR_Z.svg"
+     }
+    },
+    {
+     "index": 19,
+     "name": "Pure 4 Flip",
+     "subgroup": "",
+     "href": "a/3x3/ELL/Pure 4 Flip",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "M' U2 M U2 M' U M U2 M' U2 M",
+       "votes": 8,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "2GEN (U M)",
+       "order": 0
+      },
+      {
+       "alg": "M' U2 M U2 M' U' M U2 M' U2 M",
+       "votes": 4,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "2GEN (U M)",
+       "order": 1
+      },
+      {
+       "alg": "M' U' M' U' M' U' M' U M' U' M' U' M' U' M'",
+       "votes": 3,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "2GEN (U M)",
+       "order": 2
+      },
+      {
+       "alg": "R2 S' R2 U2 S2 U' R2 S R2 S2",
+       "votes": 2,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "3GEN (R U S)",
+       "order": 3
+      },
+      {
+       "alg": "S2 R2 S' R2 U R2 S R2 S2",
+       "votes": 1,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "3GEN (R U S)",
+       "order": 4
+      },
+      {
+       "alg": "M' U M' U M' U M' U M U M U M U M",
+       "votes": 1,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "2GEN (U M)",
+       "order": 5
+      },
+      {
+       "alg": "y R2 S R2 S2 U' L2 S' L2 S2",
+       "votes": 0,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "4GEN (R U L S)",
+       "order": 6
+      },
+      {
+       "alg": "S2 r2 S' r2 U r2 S r2 S2",
+       "votes": 0,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "3GEN (U r S)",
+       "order": 7
+      },
+      {
+       "alg": "M' U M' U M' U M2 U' M' U' M' U' M'",
+       "votes": 0,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "2GEN (U M)",
+       "order": 8
+      },
+      {
+       "alg": "M' U' M' U' M' U' M2 U M' U M' U M'",
+       "votes": 0,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "2GEN (U M)",
+       "order": 9
+      },
+      {
+       "alg": "M' U M' U M' U M' U y2 M' U M' U M' U M' U",
+       "votes": 0,
+       "etm": 17,
+       "stm": 16,
+       "faceMoves": "2GEN (U M)",
+       "order": 10
+      },
+      {
+       "alg": "M U M U M U M U M' U M' U M' U M' U",
+       "votes": 0,
+       "etm": 16,
+       "stm": 16,
+       "faceMoves": "2GEN (U M)",
+       "order": 11
+      },
+      {
+       "alg": "M' U' M' U' M' U' M' U' M U M U M U M U y M' U' M' U' M' U' M' U' M U M U M U M U",
+       "votes": 0,
+       "etm": 33,
+       "stm": 32,
+       "faceMoves": "2GEN (U M)",
+       "order": 12
+      },
+      {
+       "alg": "R2 F2 R2 U2 M' U' M U2 R2 F2 R2",
+       "votes": 0,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "4GEN (R U F M)",
+       "order": 13
+      },
+      {
+       "alg": "S R' U' R U R U R U R2 U2 R2 U2 R S'",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "3GEN (R U S)",
+       "order": 14
+      },
+      {
+       "alg": "M' U M' U M' U M' U' M' U M' U M' U M'",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "2GEN (U M)",
+       "order": 15
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/ELL/020_Pure_4_Flip.svg"
+     }
+    },
+    {
+     "index": 20,
+     "name": "Pure Adj",
+     "subgroup": "",
+     "href": "a/3x3/ELL/Pure Adj ",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "r U R' U' r' U2 R U R U' R2 U2 R",
+       "votes": 9,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "3GEN (R U r)",
+       "order": 0
+      },
+      {
+       "alg": "R' F R U' M' U2 M U' S R' F' R S'",
+       "votes": 6,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "5GEN (R U F M S)",
+       "order": 1
+      },
+      {
+       "alg": "y' R U R' U' r' U2 R U R U' R2 U2 r",
+       "votes": 4,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "3GEN (R U r)",
+       "order": 2
+      },
+      {
+       "alg": "U2 R S R2 S2 R U' R' S2 R2 S' R'",
+       "votes": 2,
+       "etm": 11,
+       "stm": 12,
+       "faceMoves": "3GEN (R U S)",
+       "order": 3
+      },
+      {
+       "alg": "R' E2 R2 E' R' U' R E R2 E2 R",
+       "votes": 2,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "3GEN (R U E)",
+       "order": 4
+      },
+      {
+       "alg": "y' M' U' M U2 M' U' M' U' M' U2 M U' M2",
+       "votes": 2,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "2GEN (U M)",
+       "order": 5
+      },
+      {
+       "alg": "R' U' F' R U R U' R' U' R' U R F R U R'",
+       "votes": 1,
+       "etm": 16,
+       "stm": 16,
+       "faceMoves": "3GEN (R U F)",
+       "order": 6
+      },
+      {
+       "alg": "y' M2 U M' U2 M U M U M U2 M' U M",
+       "votes": 1,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "2GEN (U M)",
+       "order": 7
+      },
+      {
+       "alg": "S R' F R S' U M' U2 M U R' F' R",
+       "votes": 1,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "5GEN (R U F M S)",
+       "order": 8
+      },
+      {
+       "alg": "R' U2 R2 U D B U' B' D' R2 U R",
+       "votes": 1,
+       "etm": 12,
+       "stm": 12,
+       "faceMoves": "4GEN (R U D B)",
+       "order": 9
+      },
+      {
+       "alg": "r U R' U' M U R U' R U' S' U2 S U' R2",
+       "votes": 1,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "5GEN (R U r M S)",
+       "order": 10
+      },
+      {
+       "alg": "y2 M' U' M U' M' U' M' U' M' U' M U' M' U' M' U'",
+       "votes": 0,
+       "etm": 16,
+       "stm": 16,
+       "faceMoves": "2GEN (U M)",
+       "order": 11
+      },
+      {
+       "alg": "R B M' U' M' U' M' U2 M U' M U' M U2 B' R'",
+       "votes": 0,
+       "etm": 16,
+       "stm": 16,
+       "faceMoves": "4GEN (R U B M)",
+       "order": 12
+      },
+      {
+       "alg": "M2 U' M U2 M' U' M' U' M' U2 M U' M'",
+       "votes": 0,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "2GEN (U M)",
+       "order": 13
+      },
+      {
+       "alg": "R U R' S R U' R' U R' F R S' R' F' R",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "4GEN (R U F S)",
+       "order": 14
+      },
+      {
+       "alg": "S R' F R S' R' F' R S' r U' r' S r U r'",
+       "votes": 0,
+       "etm": 16,
+       "stm": 16,
+       "faceMoves": "5GEN (R U F r S)",
+       "order": 15
+      },
+      {
+       "alg": "r U R' U' r' R U R U' R' U' R U R' U R' U' R2 U' R' U R' U R U'",
+       "votes": 0,
+       "etm": 25,
+       "stm": 25,
+       "faceMoves": "3GEN (R U r)",
+       "order": 16
+      },
+      {
+       "alg": "R' U' R U R U R' U' R' F U R2 U' R' F'",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "3GEN (R U F)",
+       "order": 17
+      },
+      {
+       "alg": "R U R2 D' F' U' F U D R2 U2 R'",
+       "votes": 0,
+       "etm": 12,
+       "stm": 12,
+       "faceMoves": "4GEN (R U F D)",
+       "order": 18
+      },
+      {
+       "alg": "y' R U2 R2 U' R U R U2 r' U' R' U r",
+       "votes": 0,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "3GEN (R U r)",
+       "order": 19
+      },
+      {
+       "alg": "R B M' U M' U M' U2 M U M U M U2 B' R'",
+       "votes": 0,
+       "etm": 16,
+       "stm": 16,
+       "faceMoves": "4GEN (R U B M)",
+       "order": 20
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/ELL/021_Pure_Adj.svg"
+     }
+    },
+    {
+     "index": 21,
+     "name": "Pure Opp",
+     "subgroup": "",
+     "href": "a/3x3/ELL/Pure Opp ",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "M' U2 M U R' F' R S R' F R S'",
+       "votes": 5,
+       "etm": 12,
+       "stm": 12,
+       "faceMoves": "5GEN (R U F M S)",
+       "order": 0
+      },
+      {
+       "alg": "M' U M' U M' U2 M U M U M",
+       "votes": 5,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "2GEN (U M)",
+       "order": 1
+      },
+      {
+       "alg": "y S R' F' R S' R' F R U' M' U2 M",
+       "votes": 5,
+       "etm": 12,
+       "stm": 12,
+       "faceMoves": "5GEN (R U F M S)",
+       "order": 2
+      },
+      {
+       "alg": "M' U' M' U' M' U' M' U2 M' U' M' U' M' U' M'",
+       "votes": 4,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "2GEN (U M)",
+       "order": 3
+      },
+      {
+       "alg": "M' U' M' U' M' U2 M U' M U' M",
+       "votes": 3,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "2GEN (U M)",
+       "order": 4
+      },
+      {
+       "alg": "y M' U M' U M' U M2 U M' U M' U M'",
+       "votes": 3,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "2GEN (U M)",
+       "order": 5
+      },
+      {
+       "alg": "R' F U' R S R' U F' R U' S'",
+       "votes": 2,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "4GEN (R U F S)",
+       "order": 6
+      },
+      {
+       "alg": "M' U M' U M' U M' U2 M' U M' U M' U M'",
+       "votes": 2,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "2GEN (U M)",
+       "order": 7
+      },
+      {
+       "alg": "R U R' U' M' U R U' r' U' R' U R' U' R' U' R' U R U R2",
+       "votes": 1,
+       "etm": 21,
+       "stm": 21,
+       "faceMoves": "4GEN (R U r M)",
+       "order": 8
+      },
+      {
+       "alg": "r U R' U' r' U2 R U R U' R2 U2 R U r U R' U' r' U2 R U R U' R2 U2 R",
+       "votes": 1,
+       "etm": 27,
+       "stm": 27,
+       "faceMoves": "3GEN (R U r)",
+       "order": 9
+      },
+      {
+       "alg": "y R' S' R S' U2 R2 S R S R",
+       "votes": 1,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "3GEN (R U S)",
+       "order": 10
+      },
+      {
+       "alg": "y R' U R' U2 r U R U' r' R' U2 R2 U R' U2 R",
+       "votes": 1,
+       "etm": 16,
+       "stm": 16,
+       "faceMoves": "3GEN (R U r)",
+       "order": 11
+      },
+      {
+       "alg": "y R U' R' F U R2 U' R' F' R' U' R U R U R2",
+       "votes": 1,
+       "etm": 16,
+       "stm": 16,
+       "faceMoves": "3GEN (R U F)",
+       "order": 12
+      },
+      {
+       "alg": "U2 M F' M F' M F' M F' U2 M F' M F' M F' M F'",
+       "votes": 0,
+       "etm": 17,
+       "stm": 18,
+       "faceMoves": "3GEN (U F M)",
+       "order": 13
+      },
+      {
+       "alg": "M3 U3 M3 U3 M3 U3 M3 U2 M3 U3 M3 U3 M3 U3 M3",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "2GEN (U M)",
+       "order": 14
+      },
+      {
+       "alg": "y r U' M' U' R' U R U r' U M U R U' R'",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "4GEN (R U r M)",
+       "order": 15
+      },
+      {
+       "alg": "M' U2 M U' r U r' S' r U' r' S U'",
+       "votes": 0,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "4GEN (U r M S)",
+       "order": 16
+      },
+      {
+       "alg": "M U M U M U M U M' U' M' U' M' U' M' U'",
+       "votes": 0,
+       "etm": 16,
+       "stm": 16,
+       "faceMoves": "2GEN (U M)",
+       "order": 17
+      },
+      {
+       "alg": "y R' U' R r U R' U' r' U2 R U R U' R2 U' R",
+       "votes": 0,
+       "etm": 16,
+       "stm": 16,
+       "faceMoves": "3GEN (R U r)",
+       "order": 18
+      },
+      {
+       "alg": "y R U' M' U R' U' r' U2 R U R U' R2 U2 R2 U R'",
+       "votes": 0,
+       "etm": 17,
+       "stm": 17,
+       "faceMoves": "4GEN (R U r M)",
+       "order": 19
+      },
+      {
+       "alg": "y R' U' F R U' M' U2 M U' S R' F' R S' R' U R",
+       "votes": 0,
+       "etm": 17,
+       "stm": 17,
+       "faceMoves": "5GEN (R U F M S)",
+       "order": 20
+      },
+      {
+       "alg": "M' U M' U M' U M' U' M' U' M' U' M' U' M'",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "2GEN (U M)",
+       "order": 21
+      },
+      {
+       "alg": "M' U M' U M' U M' U y2 M' U' M' U' M' U' M' U'",
+       "votes": 0,
+       "etm": 17,
+       "stm": 16,
+       "faceMoves": "2GEN (U M)",
+       "order": 22
+      },
+      {
+       "alg": "U2 M' U' M' U' F2 U M U' M F2",
+       "votes": 0,
+       "etm": 10,
+       "stm": 11,
+       "faceMoves": "3GEN (U F M)",
+       "order": 23
+      },
+      {
+       "alg": "M' U M' U M' U2 M U M U M U2",
+       "votes": 0,
+       "etm": 12,
+       "stm": 12,
+       "faceMoves": "2GEN (U M)",
+       "order": 24
+      },
+      {
+       "alg": "M' U' M' U' M' U' M' U' M U M U M U M U",
+       "votes": 0,
+       "etm": 16,
+       "stm": 16,
+       "faceMoves": "2GEN (U M)",
+       "order": 25
+      },
+      {
+       "alg": "y R' D' F' U' F U D R2 U2 R' U R U R'",
+       "votes": 0,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "4GEN (R U F D)",
+       "order": 26
+      },
+      {
+       "alg": "y F' U2 F R U R' U F' r' U' F2 U r U' F",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "4GEN (R U F r)",
+       "order": 27
+      },
+      {
+       "alg": "y R2 S2 R2 U' R' F U' R' S2 R U F' R",
+       "votes": 0,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "4GEN (R U F S)",
+       "order": 28
+      },
+      {
+       "alg": "y R U' R' U' R U2 R2 U' D' F' U F D R",
+       "votes": 0,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "4GEN (R U F D)",
+       "order": 29
+      },
+      {
+       "alg": "y R U R' U F' r' U' R' F' R F' U r F",
+       "votes": 0,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "4GEN (R U F r)",
+       "order": 30
+      },
+      {
+       "alg": "R B' U R' S R U' B R' U S'",
+       "votes": 0,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "4GEN (R U B S)",
+       "order": 31
+      },
+      {
+       "alg": "y S U R' F U' R S' R' U F' R",
+       "votes": 0,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "4GEN (R U F S)",
+       "order": 32
+      },
+      {
+       "alg": "y R u R U R' U' u' R2 U2 R U' R' U' R",
+       "votes": 0,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "3GEN (R U u)",
+       "order": 33
+      },
+      {
+       "alg": "y M' U' M' U' M' U' M2 U' M' U' M' U' M'",
+       "votes": 0,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "2GEN (U M)",
+       "order": 34
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/ELL/022_Pure_Opp.svg"
+     }
+    },
+    {
+     "index": 22,
+     "name": "RF Ua",
+     "subgroup": "",
+     "href": "a/3x3/ELL/RF Ua",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' F R S R' F' R S'",
+       "votes": 5,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R F S)",
+       "order": 0
+      },
+      {
+       "alg": "y' r' U' R U M' U' R' U R",
+       "votes": 3,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "4GEN (R U r M)",
+       "order": 1
+      },
+      {
+       "alg": "y l' U' L U l L' U' L' U L",
+       "votes": 1,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "3GEN (U L l)",
+       "order": 2
+      },
+      {
+       "alg": "S' R U R' S R U' R'",
+       "votes": 1,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U S)",
+       "order": 3
+      },
+      {
+       "alg": "y' M R' U' R U M' U' R' U R",
+       "votes": 0,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "3GEN (R U M)",
+       "order": 4
+      },
+      {
+       "alg": "y' M' U' M U2 M' U' M' U M U2 M' U M2",
+       "votes": 0,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "2GEN (U M)",
+       "order": 5
+      },
+      {
+       "alg": "y l' U' L U M U' L' U L",
+       "votes": 0,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "4GEN (U L l M)",
+       "order": 6
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/ELL/023_RF_Ua.svg"
+     }
+    },
+    {
+     "index": 23,
+     "name": "RF Ub",
+     "subgroup": "",
+     "href": "a/3x3/ELL/RF Ub",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "y2 M' U M U2 M' U M",
+       "votes": 4,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (U M)",
+       "order": 0
+      },
+      {
+       "alg": "M U M' U2 M U M'",
+       "votes": 2,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (U M)",
+       "order": 1
+      },
+      {
+       "alg": "r U R' U' M U2 R' U' R2 U' R' U R' U R",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "4GEN (R U r M)",
+       "order": 2
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/ELL/024_RF_Ub.svg"
+     }
+    },
+    {
+     "index": 24,
+     "name": "RL Ub",
+     "subgroup": "",
+     "href": "a/3x3/ELL/RL Ub",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R' S' R U' R' S",
+       "votes": 4,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U S)",
+       "order": 0
+      },
+      {
+       "alg": "S R' F R S' R' F' R",
+       "votes": 3,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R F S)",
+       "order": 1
+      },
+      {
+       "alg": "y' R' U' R U M U' R' U r",
+       "votes": 2,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "4GEN (R U r M)",
+       "order": 2
+      },
+      {
+       "alg": "y M2 U' M' U2 M U' M' U M' U2 M U M'",
+       "votes": 1,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "2GEN (U M)",
+       "order": 3
+      },
+      {
+       "alg": "y L' U' L U M' U' L' U l",
+       "votes": 1,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "4GEN (U L l M)",
+       "order": 4
+      },
+      {
+       "alg": "y M' U' M U M' U M U M' U2 M",
+       "votes": 0,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "2GEN (U M)",
+       "order": 5
+      },
+      {
+       "alg": "y' M2 U' M U2 M' U' M U M U2 M' U M",
+       "votes": 0,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "2GEN (U M)",
+       "order": 6
+      },
+      {
+       "alg": "y L' U' L U L l' U' L' U l",
+       "votes": 0,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "3GEN (U L l)",
+       "order": 7
+      },
+      {
+       "alg": "y' R' U' R U r' R U' R' U r",
+       "votes": 0,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "3GEN (R U r)",
+       "order": 8
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/ELL/025_RL_Ub.svg"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "Megaminx",
+  "name": "Megaminx"
+ },
+ "category": {
+  "id": "MegaminxOLL",
+  "name": "MegaminxOLL"
+ },
+ "subset": {
+  "id": "MegaminxOLL32",
+  "name": "Hand Shapes"
+ },
+ "pageId": "MegaminxOLL32",
+ "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL32",
+ "name": "Hand Shapes",
+ "description": "Huge thanks to for sharing his algorithms and consulting this section and for added algorithms",
+ "scrapedAt": "2026-12-05T22:50:46.212Z",
+ "statistics": {
+  "cases": 4,
+  "subgroups": 1,
+  "algorithms": 5
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "32A-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL32/32A-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R' U F' U F U' R U2' R'",
+       "votes": 0,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL32/001_32A-.png"
+     }
+    },
+    {
+     "index": 1,
+     "name": "32A+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL32/32A+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R' U' R' F R2 U R' U' F'",
+       "votes": 0,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL32/002_32A.png"
+     }
+    },
+    {
+     "index": 2,
+     "name": "32B-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL32/32B-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R' U R' F R F' R U2' R'",
+       "votes": 1,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      },
+      {
+       "alg": "y F U F' R' F R U' R' F' R",
+       "votes": 0,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "3GEN (R U F)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL32/003_32B-.png"
+     }
+    },
+    {
+     "index": 3,
+     "name": "32B+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL32/32B+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U2' R2' F R F' R U2 R'",
+       "votes": 0,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL32/004_32B.png"
+     }
+    }
+   ]
+  }
+ ]
+}

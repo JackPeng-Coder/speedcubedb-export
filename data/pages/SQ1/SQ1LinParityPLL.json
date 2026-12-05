@@ -1,0 +1,495 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "SQ1",
+  "name": "Square-1"
+ },
+ "category": {
+  "id": "Lin",
+  "name": "Lin"
+ },
+ "subset": {
+  "id": "SQ1LinParityPLL",
+  "name": "Lin Parity PLL"
+ },
+ "pageId": "SQ1LinParityPLL",
+ "url": "https://www.speedcubedb.com/a/SQ1/SQ1LinParityPLL",
+ "name": "Lin Parity PLL",
+ "description": "",
+ "scrapedAt": "2026-12-05T22:49:13.235Z",
+ "statistics": {
+  "cases": 22,
+  "subgroups": 1,
+  "algorithms": 22
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "Adj",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1LinParityPLL/Adj",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-3,0/0,3/0,-3/0,3/2,0/0,2/-2,0/4,0/0,-2/0,2/-1,4/0,-3/",
+       "votes": 1,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1LinParityPLL/001_Adj.svg"
+     }
+    },
+    {
+     "index": 1,
+     "name": "Opp",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1LinParityPLL/Opp",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/3,3/-1,0/2,-4/4,-2/0,-2/-4,2/1,-5/3,0/3,3/3,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1LinParityPLL/002_Opp.svg"
+     }
+    },
+    {
+     "index": 2,
+     "name": "Oa",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1LinParityPLL/Oa",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/3,3/1,0/-2,-2/-2,0/2,2/-1,0/-3,-3/1,0/2,2/0,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1LinParityPLL/003_Oa.svg"
+     }
+    },
+    {
+     "index": 3,
+     "name": "Ob",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1LinParityPLL/Ob",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/3,3/1,0/-2,-2/2,0/2,2/-1,0/-3,-3/0,2/-2,-2/-1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1LinParityPLL/004_Ob.svg"
+     }
+    },
+    {
+     "index": 4,
+     "name": "W",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1LinParityPLL/W",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "0,-1/1,-2/-4,0/0,3/1,0/3,-2/-4,0/-4,0/-2,2/-1,0/0,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1LinParityPLL/005_W.svg"
+     }
+    },
+    {
+     "index": 5,
+     "name": "M",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1LinParityPLL/M",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/3,0/1,2/2,0/-4,0/4,0/2,0/-1,-2/-3,0/-2,0/-4,2/4,-2/-1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1LinParityPLL/006_M.svg"
+     }
+    },
+    {
+     "index": 6,
+     "name": "pN",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1LinParityPLL/pN",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-3,0/0,-3/2,0/0,2/-2,0/4,0/0,-2/0,2/-4,1/3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1LinParityPLL/007_pN.svg"
+     }
+    },
+    {
+     "index": 7,
+     "name": "PJ",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1LinParityPLL/PJ",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-3,0/-3,0/-1,0/0,2/-2,0/4,0/0,-2/0,2/-1,4/0,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1LinParityPLL/008_PJ.svg"
+     }
+    },
+    {
+     "index": 8,
+     "name": "X",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1LinParityPLL/X",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/3,0/1,0/4,5/0,4/0,4/2,3/0,-1/-3,0/-4,0/1,-2/0,3/-1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1LinParityPLL/009_X.svg"
+     }
+    },
+    {
+     "index": 9,
+     "name": "Q",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1LinParityPLL/Q",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0/5,0/3,3/1,-4/4,0/2,2/0,4/4,-1/3,3/-5,0/-1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1LinParityPLL/010_Q.svg"
+     }
+    },
+    {
+     "index": 10,
+     "name": "Ka",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1LinParityPLL/Ka",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/3,3/5,0/0,2/-2,0/4,0/0,-2/0,2/-1,1/3,0/3,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1LinParityPLL/011_Ka.svg"
+     }
+    },
+    {
+     "index": 11,
+     "name": "Kb",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1LinParityPLL/Kb",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0/5,0/-3,-3/0,3/4,0/-2,0/4,0/-4,0/-2,0/-1,0/-3,-3/-2,3/-1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1LinParityPLL/012_Kb.svg"
+     }
+    },
+    {
+     "index": 12,
+     "name": "Sa",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1LinParityPLL/Sa",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-3,0/0,-1/-4,0/0,4/0,4/4,0/-4,0/1,-4/3,0/3,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1LinParityPLL/013_Sa.svg"
+     }
+    },
+    {
+     "index": 13,
+     "name": "Sb",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1LinParityPLL/Sb",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/3,0/1,0/0,2/4,0/0,4/2,-2/0,4/1,-1/3,0/-3,0/-3,1/-1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1LinParityPLL/014_Sb.svg"
+     }
+    },
+    {
+     "index": 14,
+     "name": "Ba",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1LinParityPLL/Ba",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,3/-3,3/2,1/0,-2/2,0/-4,0/0,2/0,-2/0,1/0,-3/0,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1LinParityPLL/015_Ba.svg"
+     }
+    },
+    {
+     "index": 15,
+     "name": "Bb",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1LinParityPLL/Bb",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0/2,-4/1,4/-4,0/0,3/1,0/-1,4/0,4/4,0/2,0/-1,0/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1LinParityPLL/016_Bb.svg"
+     }
+    },
+    {
+     "index": 16,
+     "name": "Ca",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1LinParityPLL/Ca",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "0,-1/-3,0/3,0/0,1/3,0/1,0/-2,0/2,-1/0,1/-4,0/-5,0/-4,0/-1,0/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1LinParityPLL/017_Ca.svg"
+     }
+    },
+    {
+     "index": 17,
+     "name": "Cb",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1LinParityPLL/Cb",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/3,0/1,0/4,0/5,0/4,0/0,-1/-2,1/2,0/-1,0/-3,0/0,-1/-3,0/3,0/0,-1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1LinParityPLL/018_Cb.svg"
+     }
+    },
+    {
+     "index": 18,
+     "name": "Da",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1LinParityPLL/Da",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/3,0/1,0/-2,0/-4,0/0,-4/1,-4/-1,0/0,-3/4,0/-1,-4/-2,4/-1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1LinParityPLL/019_Da.svg"
+     }
+    },
+    {
+     "index": 19,
+     "name": "Db",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1LinParityPLL/Db",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,3/0,3/0,-1/0,2/0,-2/4,0/-2,0/0,2/-2,-1/3,-3/0,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1LinParityPLL/020_Db.svg"
+     }
+    },
+    {
+     "index": 20,
+     "name": "Pa",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1LinParityPLL/Pa",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-3,0/3,-3/3,0/-1,0/0,2/-2,0/4,0/0,-2/0,2/-4,1/3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1LinParityPLL/021_Pa.svg"
+     }
+    },
+    {
+     "index": 21,
+     "name": "Pb",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1LinParityPLL/Pb",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-3,0/4,-1/0,-2/0,2/-4,0/2,0/0,-2/1,0/-3,0/-3,3/3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1LinParityPLL/022_Pb.svg"
+     }
+    }
+   ]
+  }
+ ]
+}

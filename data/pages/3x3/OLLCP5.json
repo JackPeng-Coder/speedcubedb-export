@@ -1,0 +1,279 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "3x3",
+  "name": "3x3"
+ },
+ "category": {
+  "id": "OLLCP",
+  "name": "OLLCP"
+ },
+ "subset": {
+  "id": "OLLCP5",
+  "name": "OLLCP 5"
+ },
+ "pageId": "OLLCP5",
+ "url": "https://www.speedcubedb.com/a/3x3/OLLCP5",
+ "name": "OLLCP 5",
+ "description": "OLLCP or Orientation of the Last Layer and Corner Permutation is a large set that solves both OLL and the corner permutation. Following an OLLCP, you will only have EPLL. COLL is a subset of OLLCP, and is most commonly learnt as a primer to learning ZBLL",
+ "scrapedAt": "2026-12-05T22:40:32.133Z",
+ "statistics": {
+  "cases": 6,
+  "subgroups": 1,
+  "algorithms": 21
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "OLLCP5 1",
+     "subgroup": "",
+     "href": "a/3x3/OLLCP5/OLLCP5 1",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "y' r D' R2 U' R U R' U R2 D r'",
+       "votes": 2,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "4GEN (R U D r)",
+       "order": 0
+      },
+      {
+       "alg": "y' R U R' U R U2 R' U' F R U' R' U R U R' F'",
+       "votes": 0,
+       "etm": 17,
+       "stm": 17,
+       "faceMoves": "3GEN (R U F)",
+       "order": 1
+      },
+      {
+       "alg": "y R U R' U' R U R' F' U' F U2 R U' R'",
+       "votes": 0,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "3GEN (R U F)",
+       "order": 2
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/OLLCP5/001_OLLCP5_1.svg"
+     }
+    },
+    {
+     "index": 1,
+     "name": "OLLCP5 2",
+     "subgroup": "",
+     "href": "a/3x3/OLLCP5/OLLCP5 2",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "y2 l' U2 L F' L F L' U L' U l",
+       "votes": 1,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "4GEN (U L F l)",
+       "order": 0
+      },
+      {
+       "alg": "r' U2 l U' R U l' U R' U r",
+       "votes": 1,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "4GEN (R U r l)",
+       "order": 1
+      },
+      {
+       "alg": "r' U2 R U R' U F' U' F U r",
+       "votes": 1,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "4GEN (R U F r)",
+       "order": 2
+      },
+      {
+       "alg": "y R U R' U R U2 R' U2 F R U R' U' F'",
+       "votes": 0,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "3GEN (R U F)",
+       "order": 3
+      },
+      {
+       "alg": "r' U2 R B' R B R' U R' U r",
+       "votes": 0,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "4GEN (R U B r)",
+       "order": 4
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/OLLCP5/002_OLLCP5_2.svg"
+     }
+    },
+    {
+     "index": 2,
+     "name": "OLLCP5 3",
+     "subgroup": "",
+     "href": "a/3x3/OLLCP5/OLLCP5 3",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "y F U' R2 D R' U R D' R2 U F'",
+       "votes": 1,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "4GEN (R U F D)",
+       "order": 0
+      },
+      {
+       "alg": "y' R U R' U R U2 R' U' R U R' U' R' F R F'",
+       "votes": 0,
+       "etm": 16,
+       "stm": 16,
+       "faceMoves": "3GEN (R U F)",
+       "order": 1
+      },
+      {
+       "alg": "y R' F R U R' F' R U F U' R U' R' F'",
+       "votes": 0,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "3GEN (R U F)",
+       "order": 2
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/OLLCP5/003_OLLCP5_3.svg"
+     }
+    },
+    {
+     "index": 3,
+     "name": "OLLCP5 4",
+     "subgroup": "",
+     "href": "a/3x3/OLLCP5/OLLCP5 4",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "y2 R U' R' U' F' U R U R' U' R' F R",
+       "votes": 0,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      },
+      {
+       "alg": "L F' L' F l' U' l U2 M' U' M",
+       "votes": 0,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "5GEN (U L F l M)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/OLLCP5/004_OLLCP5_4.svg"
+     }
+    },
+    {
+     "index": 4,
+     "name": "OLLCP5 5",
+     "subgroup": "",
+     "href": "a/3x3/OLLCP5/OLLCP5 5",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "y l' U2 L U L' U l",
+       "votes": 2,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (U L l)",
+       "order": 0
+      },
+      {
+       "alg": "x D' R2 U R U' R D x'",
+       "votes": 1,
+       "etm": 9,
+       "stm": 7,
+       "faceMoves": "3GEN (R U D)",
+       "order": 1
+      },
+      {
+       "alg": "y' r' U2 R U R' U r",
+       "votes": 1,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U r)",
+       "order": 2
+      },
+      {
+       "alg": "y R' F2 r U r' F R",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "4GEN (R U F r)",
+       "order": 3
+      },
+      {
+       "alg": "y' L' U' L2 F' L' F2 U' F'",
+       "votes": 0,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (U L F)",
+       "order": 4
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/OLLCP5/005_OLLCP5_5.svg"
+     }
+    },
+    {
+     "index": 5,
+     "name": "OLLCP5 6",
+     "subgroup": "",
+     "href": "a/3x3/OLLCP5/OLLCP5 6",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "y' R U R' U' R' F R F' U' F R U R' U' F'",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      },
+      {
+       "alg": "r' D R2 U R' U R U' R2 D' r",
+       "votes": 0,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "4GEN (R U D r)",
+       "order": 1
+      },
+      {
+       "alg": "y F' L' U L U' L' U2 L U F",
+       "votes": 0,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "3GEN (U L F)",
+       "order": 2
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/OLLCP5/006_OLLCP5_6.svg"
+     }
+    }
+   ]
+  }
+ ]
+}

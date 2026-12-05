@@ -1,0 +1,494 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "Megaminx",
+  "name": "Megaminx"
+ },
+ "category": {
+  "id": "MegaminxCO",
+  "name": "Megaminx Corner Orientation"
+ },
+ "subset": null,
+ "pageId": "MegaminxCO",
+ "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxCO",
+ "name": "Megaminx Corner Orientation",
+ "description": "",
+ "scrapedAt": "2026-12-05T22:49:31.279Z",
+ "statistics": {
+  "cases": 16,
+  "subgroups": 1,
+  "algorithms": 32
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "CO 1",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxCO/CO 1",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R' U R U R' U2' R U' R'",
+       "votes": 9,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      },
+      {
+       "alg": "y2' R2' DR' R U2 R' DR R U2' R",
+       "votes": 0,
+       "etm": 10,
+       "stm": 9,
+       "faceMoves": "2GEN (R U)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxCO/001_CO_1.png"
+     }
+    },
+    {
+     "index": 1,
+     "name": "CO 2",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxCO/CO 2",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "F R U2 R' U' R U' R' F'",
+       "votes": 5,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      },
+      {
+       "alg": "y2' R BR R' F R BR' R' F'",
+       "votes": 3,
+       "etm": 9,
+       "stm": 8,
+       "faceMoves": "2GEN (R F)",
+       "order": 1
+      },
+      {
+       "alg": "y' R U R U2 R' U' R U' R' U' R'",
+       "votes": 1,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "2GEN (R U)",
+       "order": 2
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxCO/002_CO_2.png"
+     }
+    },
+    {
+     "index": 2,
+     "name": "CO 3",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxCO/CO 3",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U2 R' U R U2 R'",
+       "votes": 8,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      },
+      {
+       "alg": "y' R U2' R' U' R U2' R'",
+       "votes": 4,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (R U)",
+       "order": 1
+      },
+      {
+       "alg": "L' U2' L U' L' U2' L",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (U L)",
+       "order": 2
+      },
+      {
+       "alg": "y L' U2 L U L' U2 L",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (U L)",
+       "order": 3
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxCO/003_CO_3.png"
+     }
+    },
+    {
+     "index": 3,
+     "name": "CO 4",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxCO/CO 4",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R' U' R' F R U R U' R' F'",
+       "votes": 2,
+       "etm": 12,
+       "stm": 12,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      },
+      {
+       "alg": "y F R U R' U R U2' R' F'",
+       "votes": 2,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "3GEN (R U F)",
+       "order": 1
+      },
+      {
+       "alg": "F R' F' L F R F' L'",
+       "votes": 1,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R L F)",
+       "order": 2
+      },
+      {
+       "alg": "R' F R BR' R' F' R BR",
+       "votes": 1,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "2GEN (R F)",
+       "order": 3
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxCO/004_CO_4.png"
+     }
+    },
+    {
+     "index": 4,
+     "name": "CO 5",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxCO/CO 5",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R' U R U2' R'",
+       "votes": 7,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      },
+      {
+       "alg": "y2 L U' R' U L' U' R U",
+       "votes": 0,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxCO/005_CO_5.png"
+     }
+    },
+    {
+     "index": 5,
+     "name": "CO 6",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxCO/CO 6",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' U' R U' R' U2 R",
+       "votes": 5,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      },
+      {
+       "alg": "y2 L' U' L U' L' U2 L",
+       "votes": 3,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (U L)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxCO/006_CO_6.png"
+     }
+    },
+    {
+     "index": 6,
+     "name": "CO 7",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxCO/CO 7",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U2 R' U' R U' R'",
+       "votes": 6,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      },
+      {
+       "alg": "y' R' F R F' L F R' F' R L'",
+       "votes": 0,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "3GEN (R L F)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxCO/007_CO_7.png"
+     }
+    },
+    {
+     "index": 7,
+     "name": "CO 8",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxCO/CO 8",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R' U2 R U2 R'",
+       "votes": 2,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      },
+      {
+       "alg": "y L' U2' L U L' U L",
+       "votes": 2,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (U L)",
+       "order": 1
+      },
+      {
+       "alg": "y' R' L F R F' L' F R' F' R",
+       "votes": 0,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "3GEN (R L F)",
+       "order": 2
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxCO/008_CO_8.png"
+     }
+    },
+    {
+     "index": 8,
+     "name": "CO 9",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxCO/CO 9",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U2 R' U' R U R' U' R U' R'",
+       "votes": 6,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      },
+      {
+       "alg": "y F R U R' U' R U R' U' R U R' U' F'",
+       "votes": 0,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "3GEN (R U F)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxCO/009_CO_9.png"
+     }
+    },
+    {
+     "index": 9,
+     "name": "CO 10",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxCO/CO 10",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R' U R U' R' U R U2' R'",
+       "votes": 4,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxCO/010_CO_10.png"
+     }
+    },
+    {
+     "index": 10,
+     "name": "CO 11",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxCO/CO 11",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R' U R U R' U' R U2' R'",
+       "votes": 5,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxCO/011_CO_11.png"
+     }
+    },
+    {
+     "index": 11,
+     "name": "CO 12",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxCO/CO 12",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U2 R' U' R U' R2' U' R U' R' U2 R",
+       "votes": 2,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      },
+      {
+       "alg": "R U2' R' U2' R U2 R' U2' R U' R'",
+       "votes": 2,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "2GEN (R U)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxCO/012_CO_12.png"
+     }
+    },
+    {
+     "index": 12,
+     "name": "CO 13",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxCO/CO 13",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U2 R2' U' R2 U' R2' U2 R",
+       "votes": 2,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxCO/013_CO_13.png"
+     }
+    },
+    {
+     "index": 13,
+     "name": "CO 14",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxCO/CO 14",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' U2' R2 U R2' U R2 U2' R'",
+       "votes": 6,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxCO/014_CO_14.png"
+     }
+    },
+    {
+     "index": 14,
+     "name": "CO 15",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxCO/CO 15",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R' U2 R U2' R' U R U2' R'",
+       "votes": 2,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxCO/015_CO_15.png"
+     }
+    },
+    {
+     "index": 15,
+     "name": "CO 16",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxCO/CO 16",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U2 R' U' R U2 R' U2' R U' R'",
+       "votes": 2,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxCO/016_CO_16.png"
+     }
+    }
+   ]
+  }
+ ]
+}

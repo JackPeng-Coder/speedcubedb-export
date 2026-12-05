@@ -1,0 +1,201 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "Megaminx",
+  "name": "Megaminx"
+ },
+ "category": {
+  "id": "MegaminxPLL",
+  "name": "MegaminxPLL"
+ },
+ "subset": {
+  "id": "MegaminxPLLR",
+  "name": "R block and 2x1"
+ },
+ "pageId": "MegaminxPLLR",
+ "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLR",
+ "name": "R block and 2x1",
+ "description": "Huge thanks to for sharing his algorithms and consulting this section and for added algorithms",
+ "scrapedAt": "2026-12-05T22:52:35.401Z",
+ "statistics": {
+  "cases": 8,
+  "subgroups": 1,
+  "algorithms": 8
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "R1-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLR/R1-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U2' R' U R2 U2' R2' U' R U R U2 R' U R'",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLR/001_R1-.png"
+     }
+    },
+    {
+     "index": 1,
+     "name": "R1+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLR/R1+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' U2 R U' R2' U2 R2 U R' U' R' U2' R U' R",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLR/002_R1.png"
+     }
+    },
+    {
+     "index": 2,
+     "name": "R2-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLR/R2-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U' R U2' R' U' R' U R2 U2 R2' U' R U2 R'",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLR/003_R2-.png"
+     }
+    },
+    {
+     "index": 3,
+     "name": "R2+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLR/R2+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' U R' U2 R U R U' R2' U2' R2 U R' U2' R",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLR/004_R2.png"
+     }
+    },
+    {
+     "index": 4,
+     "name": "R3-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLR/R3-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' U' R2 U' R' U' R' U R U R' U R2 U R' U R U' R'",
+       "votes": 0,
+       "etm": 19,
+       "stm": 19,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLR/005_R3-.png"
+     }
+    },
+    {
+     "index": 5,
+     "name": "R3+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLR/R3+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R2' U R U R U' R' U' R U' R2' U' R U' R' U R",
+       "votes": 0,
+       "etm": 19,
+       "stm": 19,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLR/006_R3.png"
+     }
+    },
+    {
+     "index": 6,
+     "name": "R4-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLR/R4-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R' U' R U' R2' U' R U' R' U' R U R U R2' U R",
+       "votes": 0,
+       "etm": 19,
+       "stm": 19,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLR/007_R4-.png"
+     }
+    },
+    {
+     "index": 7,
+     "name": "R4+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLR/R4+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' U' R U R' U R2 U R' U R U R' U' R' U' R2 U' R'",
+       "votes": 0,
+       "etm": 19,
+       "stm": 19,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLR/008_R4.png"
+     }
+    }
+   ]
+  }
+ ]
+}

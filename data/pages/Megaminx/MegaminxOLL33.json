@@ -1,0 +1,117 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "Megaminx",
+  "name": "Megaminx"
+ },
+ "category": {
+  "id": "MegaminxOLL",
+  "name": "MegaminxOLL"
+ },
+ "subset": {
+  "id": "MegaminxOLL33",
+  "name": "Magic Lamp Shapes"
+ },
+ "pageId": "MegaminxOLL33",
+ "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL33",
+ "name": "Magic Lamp Shapes",
+ "description": "Huge thanks to for sharing his algorithms and consulting this section and for added algorithms",
+ "scrapedAt": "2026-12-05T22:50:48.856Z",
+ "statistics": {
+  "cases": 4,
+  "subgroups": 1,
+  "algorithms": 4
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "33A-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL33/33A-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' U' R U' R' U F' U' F R U R' U R",
+       "votes": 0,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL33/001_33A-.png"
+     }
+    },
+    {
+     "index": 1,
+     "name": "33A+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL33/33A+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "F U R U' R' F' R' U2' R U R' U R",
+       "votes": 0,
+       "etm": 12,
+       "stm": 12,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL33/002_33A.png"
+     }
+    },
+    {
+     "index": 2,
+     "name": "33B-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL33/33B-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "BR' U' R' U' R U R' U' R U R' U R BR",
+       "votes": 0,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL33/003_33B-.png"
+     }
+    },
+    {
+     "index": 3,
+     "name": "33B+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL33/33B+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "F U R U R' U' R U R' U' R U' R' F'",
+       "votes": 0,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL33/004_33B.png"
+     }
+    }
+   ]
+  }
+ ]
+}

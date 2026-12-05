@@ -1,0 +1,311 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "3x3",
+  "name": "3x3"
+ },
+ "category": {
+  "id": "OLLCP",
+  "name": "OLLCP"
+ },
+ "subset": {
+  "id": "OLLCP52",
+  "name": "OLLCP 52"
+ },
+ "pageId": "OLLCP52",
+ "url": "https://www.speedcubedb.com/a/3x3/OLLCP52",
+ "name": "OLLCP 52",
+ "description": "OLLCP or Orientation of the Last Layer and Corner Permutation is a large set that solves both OLL and the corner permutation. Following an OLLCP, you will only have EPLL. COLL is a subset of OLLCP, and is most commonly learnt as a primer to learning ZBLL",
+ "scrapedAt": "2026-12-05T22:47:06.855Z",
+ "statistics": {
+  "cases": 6,
+  "subgroups": 1,
+  "algorithms": 25
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "OLLCP52 1",
+     "subgroup": "",
+     "href": "a/3x3/OLLCP52/OLLCP52 1",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "y F U R U' R2 F' R U2 R U2 R'",
+       "votes": 2,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/OLLCP52/001_OLLCP52_1.svg"
+     }
+    },
+    {
+     "index": 1,
+     "name": "OLLCP52 2",
+     "subgroup": "",
+     "href": "a/3x3/OLLCP52/OLLCP52 2",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' F' U' F U' R U R' U R",
+       "votes": 3,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      },
+      {
+       "alg": "y2 R U R' U R d' R U' R' F'",
+       "votes": 2,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "4GEN (R U F d)",
+       "order": 1
+      },
+      {
+       "alg": "L U L' U L U' y L U' L' B'",
+       "votes": 0,
+       "etm": 11,
+       "stm": 10,
+       "faceMoves": "3GEN (U L B)",
+       "order": 2
+      },
+      {
+       "alg": "y2 R U R' U R U' B U' B' R'",
+       "votes": 0,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "3GEN (R U B)",
+       "order": 3
+      },
+      {
+       "alg": "y2 R U R' U R U' f R' f' R'",
+       "votes": 0,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "3GEN (R U f)",
+       "order": 4
+      },
+      {
+       "alg": "y' F U R U2 R' U2 R U2 R' U' F'",
+       "votes": 0,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "3GEN (R U F)",
+       "order": 5
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/OLLCP52/002_OLLCP52_2.svg"
+     }
+    },
+    {
+     "index": 2,
+     "name": "OLLCP52 3",
+     "subgroup": "",
+     "href": "a/3x3/OLLCP52/OLLCP52 3",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "y F' U' r' F r2 U r' U2 r' F2 r",
+       "votes": 2,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "3GEN (U F r)",
+       "order": 0
+      },
+      {
+       "alg": "y F' U' L' U L2 F L' U2 L' U2 L",
+       "votes": 1,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "3GEN (U L F)",
+       "order": 1
+      },
+      {
+       "alg": "R U R' U' R' F R2 U R' U' S R U R' U' f'",
+       "votes": 0,
+       "etm": 16,
+       "stm": 16,
+       "faceMoves": "5GEN (R U F f S)",
+       "order": 2
+      },
+      {
+       "alg": "y z F' R' U' R U2 F U' R2 U' R2 U",
+       "votes": 0,
+       "etm": 12,
+       "stm": 11,
+       "faceMoves": "3GEN (R U F)",
+       "order": 3
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/OLLCP52/003_OLLCP52_3.svg"
+     }
+    },
+    {
+     "index": 3,
+     "name": "OLLCP52 4",
+     "subgroup": "",
+     "href": "a/3x3/OLLCP52/OLLCP52 4",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "y' R U' R' F' U' F U2 R U R' U' R U R'",
+       "votes": 2,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      },
+      {
+       "alg": "y' F' U' F r U' r' U r U' R' U' R U' r'",
+       "votes": 1,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "4GEN (R U F r)",
+       "order": 1
+      },
+      {
+       "alg": "y' R U R' U' R' F R F' U2 R U R' U R U2 R'",
+       "votes": 0,
+       "etm": 16,
+       "stm": 16,
+       "faceMoves": "3GEN (R U F)",
+       "order": 2
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/OLLCP52/004_OLLCP52_4.svg"
+     }
+    },
+    {
+     "index": 4,
+     "name": "OLLCP52 5",
+     "subgroup": "",
+     "href": "a/3x3/OLLCP52/OLLCP52 5",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' U2 R2 u R' U R U' R u' R'",
+       "votes": 4,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "3GEN (R U u)",
+       "order": 0
+      },
+      {
+       "alg": "R U2 R2 u' R U' R' U R' u R",
+       "votes": 3,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "3GEN (R U u)",
+       "order": 1
+      },
+      {
+       "alg": "R' U' F R' F' R F R' F' R U R",
+       "votes": 3,
+       "etm": 12,
+       "stm": 12,
+       "faceMoves": "3GEN (R U F)",
+       "order": 2
+      },
+      {
+       "alg": "y2 r' U' R' F R F' R' F R F' U r",
+       "votes": 2,
+       "etm": 12,
+       "stm": 12,
+       "faceMoves": "4GEN (R U F r)",
+       "order": 3
+      },
+      {
+       "alg": "R U x' U' R U R' U' R U R' x U' R'",
+       "votes": 1,
+       "etm": 14,
+       "stm": 12,
+       "faceMoves": "2GEN (R U)",
+       "order": 4
+      },
+      {
+       "alg": "R U2 R2 U' R U' R' U2 r U R U' r'",
+       "votes": 1,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "3GEN (R U r)",
+       "order": 5
+      },
+      {
+       "alg": "l' B' U R' U' R U R' U' R B l",
+       "votes": 0,
+       "etm": 12,
+       "stm": 12,
+       "faceMoves": "4GEN (R U B l)",
+       "order": 6
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/OLLCP52/005_OLLCP52_5.svg"
+     }
+    },
+    {
+     "index": 5,
+     "name": "OLLCP52 6",
+     "subgroup": "",
+     "href": "a/3x3/OLLCP52/OLLCP52 6",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "y R U R' F' U' F U R' U' R2 U' R2 U2 R",
+       "votes": 1,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      },
+      {
+       "alg": "y F U R' U' R F' R2 F R F' U R",
+       "votes": 1,
+       "etm": 12,
+       "stm": 12,
+       "faceMoves": "3GEN (R U F)",
+       "order": 1
+      },
+      {
+       "alg": "y F U R U' R' F' L' U2 L U2 L F' L' F",
+       "votes": 0,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "4GEN (R U L F)",
+       "order": 2
+      },
+      {
+       "alg": "y2 R U R' U2 R U2 R' U R U R' U R U' R2 F R F'",
+       "votes": 0,
+       "etm": 18,
+       "stm": 18,
+       "faceMoves": "3GEN (R U F)",
+       "order": 3
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/3x3/OLLCP52/006_OLLCP52_6.svg"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "Megaminx",
+  "name": "Megaminx"
+ },
+ "category": {
+  "id": "MegaminxPLL",
+  "name": "MegaminxPLL"
+ },
+ "subset": {
+  "id": "MegaminxPLLJ",
+  "name": "J Block"
+ },
+ "pageId": "MegaminxPLLJ",
+ "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLJ",
+ "name": "J Block",
+ "description": "Huge thanks to for sharing his algorithms and consulting this section and for added algorithms",
+ "scrapedAt": "2026-12-05T22:52:07.233Z",
+ "statistics": {
+  "cases": 6,
+  "subgroups": 1,
+  "algorithms": 9
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "J1-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLJ/J1-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "F U' R' F R2 U' R' U' R U R' F' R U R' F'",
+       "votes": 0,
+       "etm": 16,
+       "stm": 16,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLJ/001_J1-.png"
+     }
+    },
+    {
+     "index": 1,
+     "name": "J1+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLJ/J1+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R' F' R U R' U' R' F R2 U' R'",
+       "votes": 1,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      },
+      {
+       "alg": "y2' R U R2' F' R U R U' R' F R U' R'",
+       "votes": 0,
+       "etm": 14,
+       "stm": 13,
+       "faceMoves": "3GEN (R U F)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLJ/002_J1.png"
+     }
+    },
+    {
+     "index": 2,
+     "name": "J2-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLJ/J2-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U2 R' U2' R U' R' U' R' U2' R U R' U R2 U R'",
+       "votes": 0,
+       "etm": 17,
+       "stm": 17,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      },
+      {
+       "alg": "y2' R U2 R' U R2' U' R U' R U R' U R2 U2 R' U R' U' R' U R2",
+       "votes": 0,
+       "etm": 22,
+       "stm": 21,
+       "faceMoves": "2GEN (R U)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLJ/003_J2-.png"
+     }
+    },
+    {
+     "index": 3,
+     "name": "J2+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLJ/J2+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' U2' R U2 R' U R U R U2 R' U' R U' R2' U' R",
+       "votes": 0,
+       "etm": 17,
+       "stm": 17,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLJ/004_J2.png"
+     }
+    },
+    {
+     "index": 4,
+     "name": "J3-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLJ/J3-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "F U F' R2' F U' F U' R2 U R2' U F2' R2",
+       "votes": 0,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      },
+      {
+       "alg": "y2' R U' R2' U' R U' R' U2 R U R U R' U2 R U2' R'",
+       "votes": 0,
+       "etm": 18,
+       "stm": 17,
+       "faceMoves": "2GEN (R U)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLJ/005_J3-.png"
+     }
+    },
+    {
+     "index": 5,
+     "name": "J3+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLJ/J3+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R' U' R' U2' R U R U R2' U R2 U2 R2' U2' R",
+       "votes": 0,
+       "etm": 17,
+       "stm": 17,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLJ/006_J3.png"
+     }
+    }
+   ]
+  }
+ ]
+}

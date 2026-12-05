@@ -1,0 +1,91 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "Megaminx",
+  "name": "Megaminx"
+ },
+ "category": {
+  "id": "MegaminxOLL",
+  "name": "MegaminxOLL"
+ },
+ "subset": {
+  "id": "MegaminxOLL5",
+  "name": "5 Corner CO"
+ },
+ "pageId": "MegaminxOLL5",
+ "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL5",
+ "name": "5 Corner CO",
+ "description": "Huge thanks to for sharing his algorithms and consulting this section and for added algorithms",
+ "scrapedAt": "2026-12-05T22:49:47.965Z",
+ "statistics": {
+  "cases": 2,
+  "subgroups": 1,
+  "algorithms": 4
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "5-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL5/5-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U2 R' U' R U2 R' U2' R U' R'",
+       "votes": 0,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      },
+      {
+       "alg": "y2' R' U' R U2' R' U2 R U' R' U2 R",
+       "votes": 0,
+       "etm": 11,
+       "stm": 10,
+       "faceMoves": "2GEN (R U)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL5/001_5-.png"
+     }
+    },
+    {
+     "index": 1,
+     "name": "5+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL5/5+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R' U2 R U2' R' U R U2' R'",
+       "votes": 0,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      },
+      {
+       "alg": "y2' R' U2' R U R' U2' R U2 R' U R",
+       "votes": 0,
+       "etm": 11,
+       "stm": 10,
+       "faceMoves": "2GEN (R U)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL5/002_5.png"
+     }
+    }
+   ]
+  }
+ ]
+}

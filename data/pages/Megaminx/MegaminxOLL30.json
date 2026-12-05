@@ -1,0 +1,117 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "Megaminx",
+  "name": "Megaminx"
+ },
+ "category": {
+  "id": "MegaminxOLL",
+  "name": "MegaminxOLL"
+ },
+ "subset": {
+  "id": "MegaminxOLL30",
+  "name": "Lightning Shapes"
+ },
+ "pageId": "MegaminxOLL30",
+ "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL30",
+ "name": "Lightning Shapes",
+ "description": "Huge thanks to for sharing his algorithms and consulting this section and for added algorithms",
+ "scrapedAt": "2026-12-05T22:50:41.699Z",
+ "statistics": {
+  "cases": 4,
+  "subgroups": 1,
+  "algorithms": 4
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "30A-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL30/30A-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "BR' U2' R' U2 R BR",
+       "votes": 2,
+       "etm": 5,
+       "stm": 5,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL30/001_30A-.png"
+     }
+    },
+    {
+     "index": 1,
+     "name": "30A+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL30/30A+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "F U2 R U2' R' F'",
+       "votes": 0,
+       "etm": 5,
+       "stm": 5,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL30/002_30A.png"
+     }
+    },
+    {
+     "index": 2,
+     "name": "30B-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL30/30B-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U' R' U R U' R' U' F R' F' R2 U R'",
+       "votes": 0,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL30/003_30B-.png"
+     }
+    },
+    {
+     "index": 3,
+     "name": "30B+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL30/30B+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "BR' L R' F R' F' R2 L' BR",
+       "votes": 0,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R L F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL30/004_30B.png"
+     }
+    }
+   ]
+  }
+ ]
+}

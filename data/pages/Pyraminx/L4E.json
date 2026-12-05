@@ -1,0 +1,2029 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "Pyraminx",
+  "name": "Pyraminx"
+ },
+ "category": {
+  "id": "L4E",
+  "name": "Last 4 Edges"
+ },
+ "subset": null,
+ "pageId": "L4E",
+ "url": "https://www.speedcubedb.com/a/Pyraminx/L4E",
+ "name": "Last 4 Edges",
+ "description": "",
+ "scrapedAt": "2026-12-05T14:54:22.178Z",
+ "statistics": {
+  "cases": 37,
+  "subgroups": 7,
+  "algorithms": 186
+ },
+ "subgroups": [
+  {
+   "name": "Last Layer",
+   "cases": [
+    {
+     "index": 0,
+     "name": "Sune",
+     "subgroup": "Last Layer",
+     "href": "a/Pyraminx/L4E/Sune",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R' U R U R'",
+       "votes": 2,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      },
+      {
+       "alg": "L U L' U L U L'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (U L)",
+       "order": 1
+      },
+      {
+       "alg": "L' U L U L' U L",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (U L)",
+       "order": 2
+      },
+      {
+       "alg": "R' U R U R' U R",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (R U)",
+       "order": 3
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/001_Sune.png"
+     }
+    },
+    {
+     "index": 1,
+     "name": "AntiSune",
+     "subgroup": "Last Layer",
+     "href": "a/Pyraminx/L4E/AntiSune",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U' R' U' R U' R'",
+       "votes": 2,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      },
+      {
+       "alg": "L' U' L U' L' U' L",
+       "votes": 1,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (U L)",
+       "order": 1
+      },
+      {
+       "alg": "L U' L' U' L U' L'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (U L)",
+       "order": 2
+      },
+      {
+       "alg": "R' U' R U' R' U' R",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (R U)",
+       "order": 3
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/002_AntiSune.png"
+     }
+    },
+    {
+     "index": 2,
+     "name": "Lefty Bars",
+     "subgroup": "Last Layer",
+     "href": "a/Pyraminx/L4E/Lefty Bars",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' U' L' U L R",
+       "votes": 8,
+       "etm": 6,
+       "stm": 6,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "U L R U R' U' L'",
+       "votes": 0,
+       "etm": 6,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/003_Lefty_Bars.png"
+     }
+    },
+    {
+     "index": 3,
+     "name": "Righty Bars",
+     "subgroup": "Last Layer",
+     "href": "a/Pyraminx/L4E/Righty Bars",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "L U R U' R' L'",
+       "votes": 8,
+       "etm": 6,
+       "stm": 6,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "U' R' L' U' L U R",
+       "votes": 1,
+       "etm": 6,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/004_Righty_Bars.png"
+     }
+    }
+   ]
+  },
+  {
+   "name": "L3E",
+   "cases": [
+    {
+     "index": 4,
+     "name": "Sledge",
+     "subgroup": "L3E",
+     "href": "a/Pyraminx/L4E/Sledge",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' L R L'",
+       "votes": 6,
+       "etm": 4,
+       "stm": 4,
+       "faceMoves": "2GEN (R L)",
+       "order": 0
+      },
+      {
+       "alg": "L U' R' L R L2'",
+       "votes": 0,
+       "etm": 6,
+       "stm": 6,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      },
+      {
+       "alg": "U' L R U' R' U L'",
+       "votes": 0,
+       "etm": 6,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 2
+      },
+      {
+       "alg": "U R' U L' U' L R",
+       "votes": 0,
+       "etm": 6,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 3
+      },
+      {
+       "alg": "U R2' L R L' U' R",
+       "votes": 0,
+       "etm": 6,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 4
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/005_Sledge.png"
+     }
+    },
+    {
+     "index": 5,
+     "name": "Hedge",
+     "subgroup": "L3E",
+     "href": "a/Pyraminx/L4E/Hedge",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "L R' L' R",
+       "votes": 5,
+       "etm": 4,
+       "stm": 4,
+       "faceMoves": "2GEN (R L)",
+       "order": 0
+      },
+      {
+       "alg": "U' L U' R U R' L'",
+       "votes": 0,
+       "etm": 6,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      },
+      {
+       "alg": "U' L2 R' L' R U L'",
+       "votes": 0,
+       "etm": 6,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 2
+      },
+      {
+       "alg": "R' U L R' L' R2",
+       "votes": 0,
+       "etm": 6,
+       "stm": 6,
+       "faceMoves": "3GEN (R U L)",
+       "order": 3
+      },
+      {
+       "alg": "U R' L' U L U' R",
+       "votes": 0,
+       "etm": 6,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 4
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/006_Hedge.png"
+     }
+    },
+    {
+     "index": 6,
+     "name": "Clockwise",
+     "subgroup": "L3E",
+     "href": "a/Pyraminx/L4E/Clockwise",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "L R' L' R2 U' R'",
+       "votes": 5,
+       "etm": 6,
+       "stm": 6,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "R U' R' U' L' U' L",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      },
+      {
+       "alg": "U' R U' R' L R' L' R",
+       "votes": 0,
+       "etm": 7,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 2
+      },
+      {
+       "alg": "U L' U' L2 R' L' R",
+       "votes": 0,
+       "etm": 6,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 3
+      },
+      {
+       "alg": "U' L2 R' L' R L'",
+       "votes": 0,
+       "etm": 5,
+       "stm": 6,
+       "faceMoves": "3GEN (R U L)",
+       "order": 4
+      },
+      {
+       "alg": "L U' R U' R' U' L'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 5
+      },
+      {
+       "alg": "U R' L R' L' R2",
+       "votes": 0,
+       "etm": 5,
+       "stm": 6,
+       "faceMoves": "3GEN (R U L)",
+       "order": 6
+      },
+      {
+       "alg": "R' U' L' U' L U' R",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 7
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/007_Clockwise.png"
+     }
+    },
+    {
+     "index": 7,
+     "name": "Counterclockwise",
+     "subgroup": "L3E",
+     "href": "a/Pyraminx/L4E/Counterclockwise",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' L R L2' U L",
+       "votes": 2,
+       "etm": 6,
+       "stm": 6,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "U L' U L R' L R L'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      },
+      {
+       "alg": "U' R U R' L R' L' R",
+       "votes": 0,
+       "etm": 7,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 2
+      },
+      {
+       "alg": "U R' L R L' R U R'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 3
+      },
+      {
+       "alg": "U' L R' L R L2'",
+       "votes": 0,
+       "etm": 5,
+       "stm": 6,
+       "faceMoves": "3GEN (R U L)",
+       "order": 4
+      },
+      {
+       "alg": "L U R U R' U L'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 5
+      },
+      {
+       "alg": "U R2' L R L' R",
+       "votes": 0,
+       "etm": 5,
+       "stm": 6,
+       "faceMoves": "3GEN (R U L)",
+       "order": 6
+      },
+      {
+       "alg": "R' U L' U L U R",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 7
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/008_Counterclockwise.png"
+     }
+    },
+    {
+     "index": 8,
+     "name": "Righty",
+     "subgroup": "L3E",
+     "href": "a/Pyraminx/L4E/Righty",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U' R'",
+       "votes": 0,
+       "etm": 3,
+       "stm": 3,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      },
+      {
+       "alg": "L U' L'",
+       "votes": 0,
+       "etm": 3,
+       "stm": 3,
+       "faceMoves": "2GEN (U L)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/009_Righty.png"
+     }
+    },
+    {
+     "index": 9,
+     "name": "Lefty",
+     "subgroup": "L3E",
+     "href": "a/Pyraminx/L4E/Lefty",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "L' U L",
+       "votes": 0,
+       "etm": 3,
+       "stm": 3,
+       "faceMoves": "2GEN (U L)",
+       "order": 0
+      },
+      {
+       "alg": "R' U R",
+       "votes": 2,
+       "etm": 3,
+       "stm": 3,
+       "faceMoves": "2GEN (R U)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/010_Lefty.png"
+     }
+    },
+    {
+     "index": 10,
+     "name": "Sexy",
+     "subgroup": "L3E",
+     "href": "a/Pyraminx/L4E/Sexy",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "U' R U R'",
+       "votes": 0,
+       "etm": 3,
+       "stm": 4,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      },
+      {
+       "alg": "U' L U L'",
+       "votes": 0,
+       "etm": 3,
+       "stm": 4,
+       "faceMoves": "2GEN (U L)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/011_Sexy.png"
+     }
+    },
+    {
+     "index": 11,
+     "name": "Left Sexy",
+     "subgroup": "L3E",
+     "href": "a/Pyraminx/L4E/Left Sexy",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "U L' U' L",
+       "votes": 0,
+       "etm": 3,
+       "stm": 4,
+       "faceMoves": "2GEN (U L)",
+       "order": 0
+      },
+      {
+       "alg": "U R' U' R",
+       "votes": 0,
+       "etm": 3,
+       "stm": 4,
+       "faceMoves": "2GEN (R U)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/012_Left_Sexy.png"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Flipped Edges",
+   "cases": [
+    {
+     "index": 12,
+     "name": "2 Flip",
+     "subgroup": "Flipped Edges",
+     "href": "a/Pyraminx/L4E/2 Flip",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' L R L' U L' U' L",
+       "votes": 0,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "R' U L' U' L U' R",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      },
+      {
+       "alg": "L U' R U R' U L'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 2
+      },
+      {
+       "alg": "U' R' U L' U L U' R",
+       "votes": 0,
+       "etm": 7,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 3
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/013_2_Flip.png"
+     }
+    },
+    {
+     "index": 13,
+     "name": "DR Flip",
+     "subgroup": "Flipped Edges",
+     "href": "a/Pyraminx/L4E/DR Flip",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "L' U L U' R U' R'",
+       "votes": 2,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "L R' L' R L' U L",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      },
+      {
+       "alg": "R U R' L R' L' R",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 2
+      },
+      {
+       "alg": "L U' L R' L' R L'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 3
+      },
+      {
+       "alg": "L2 R' L' R2 U' R' U' L'",
+       "votes": 0,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 4
+      },
+      {
+       "alg": "R' U' L' U' L2 R' L' R2",
+       "votes": 0,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 5
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/014_DR_Flip.png"
+     }
+    },
+    {
+     "index": 14,
+     "name": "DL Flip",
+     "subgroup": "Flipped Edges",
+     "href": "a/Pyraminx/L4E/DL Flip",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' L R L' R U' R'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "R U' R' U L' U L",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      },
+      {
+       "alg": "L' U' L R' L R L'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 2
+      },
+      {
+       "alg": "L U R U R2' L R L2'",
+       "votes": 0,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 3
+      },
+      {
+       "alg": "R' U R' L R L' R",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 4
+      },
+      {
+       "alg": "R2' L R L2' U L U R",
+       "votes": 0,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 5
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/015_DL_Flip.png"
+     }
+    },
+    {
+     "index": 15,
+     "name": "DB Flip",
+     "subgroup": "Flipped Edges",
+     "href": "a/Pyraminx/L4E/DB Flip",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R' U L' U' L",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "L' U' L U' R U R'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      },
+      {
+       "alg": "L R' L R L' U L'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 2
+      },
+      {
+       "alg": "R' L R' L' R U' R",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 3
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/016_DB_Flip.png"
+     }
+    },
+    {
+     "index": 16,
+     "name": "4 Flip",
+     "subgroup": "Flipped Edges",
+     "href": "a/Pyraminx/L4E/4 Flip",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "L' U L R U' R' L' U L R U' R'",
+       "votes": 2,
+       "etm": 12,
+       "stm": 12,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "R U' R' L' U L R U' R' L' U L",
+       "votes": 0,
+       "etm": 12,
+       "stm": 12,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      },
+      {
+       "alg": "L R U' R' L' U L R U' R' L'",
+       "votes": 0,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "3GEN (R U L)",
+       "order": 2
+      },
+      {
+       "alg": "R' L' U L R U' R' L' U L R",
+       "votes": 0,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "3GEN (R U L)",
+       "order": 3
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/017_4_Flip.png"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Polish Flip",
+   "cases": [
+    {
+     "index": 17,
+     "name": "Right Polish Flip",
+     "subgroup": "Polish Flip",
+     "href": "a/Pyraminx/L4E/Right Polish Flip",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U' R' L' U' L",
+       "votes": 0,
+       "etm": 6,
+       "stm": 6,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "U L' U' L U R U' R'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      },
+      {
+       "alg": "U R U' R' U' L R' L' R",
+       "votes": 0,
+       "etm": 8,
+       "stm": 9,
+       "faceMoves": "3GEN (R U L)",
+       "order": 2
+      },
+      {
+       "alg": "U' L R' L' R U' L' U' L",
+       "votes": 0,
+       "etm": 8,
+       "stm": 9,
+       "faceMoves": "3GEN (R U L)",
+       "order": 3
+      },
+      {
+       "alg": "U' L R U' R' L' U' L U L'",
+       "votes": 0,
+       "etm": 9,
+       "stm": 10,
+       "faceMoves": "3GEN (R U L)",
+       "order": 4
+      },
+      {
+       "alg": "R' L' U L R U' R' U R",
+       "votes": 0,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "3GEN (R U L)",
+       "order": 5
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/018_Right_Polish_Flip.png"
+     }
+    },
+    {
+     "index": 18,
+     "name": "Left Polish Flip",
+     "subgroup": "Polish Flip",
+     "href": "a/Pyraminx/L4E/Left Polish Flip",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "L' U L R U R'",
+       "votes": 0,
+       "etm": 6,
+       "stm": 6,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "U' R U R' U' L' U L",
+       "votes": 0,
+       "etm": 7,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      },
+      {
+       "alg": "U' L' U L U R' L R L'",
+       "votes": 0,
+       "etm": 8,
+       "stm": 9,
+       "faceMoves": "3GEN (R U L)",
+       "order": 2
+      },
+      {
+       "alg": "U R' L R L' U R U R'",
+       "votes": 0,
+       "etm": 8,
+       "stm": 9,
+       "faceMoves": "3GEN (R U L)",
+       "order": 3
+      },
+      {
+       "alg": "L R U' R' L' U L U' L'",
+       "votes": 0,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "3GEN (R U L)",
+       "order": 4
+      },
+      {
+       "alg": "U R' L' U L R U R' U' R",
+       "votes": 0,
+       "etm": 9,
+       "stm": 10,
+       "faceMoves": "3GEN (R U L)",
+       "order": 5
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/019_Left_Polish_Flip.png"
+     }
+    },
+    {
+     "index": 19,
+     "name": "SUS",
+     "subgroup": "Polish Flip",
+     "href": "a/Pyraminx/L4E/SUS",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' L R L' U' R' L R L'",
+       "votes": 0,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "R U' R2' L R L2' U' L",
+       "votes": 0,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      },
+      {
+       "alg": "L' U' L R U' R2' L R L'",
+       "votes": 0,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "3GEN (R U L)",
+       "order": 2
+      },
+      {
+       "alg": "L R U' R2' L R L2'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 3
+      },
+      {
+       "alg": "R2' L R L2' U' L R",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 4
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/020_SUS.png"
+     }
+    },
+    {
+     "index": 20,
+     "name": "Anti SUS",
+     "subgroup": "Polish Flip",
+     "href": "a/Pyraminx/L4E/Anti SUS",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "L R' L' R U L R' L' R",
+       "votes": 0,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "L' U L2 R' L' R2 U R'",
+       "votes": 0,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      },
+      {
+       "alg": "R U R' L' U L2 R' L' R",
+       "votes": 0,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "3GEN (R U L)",
+       "order": 2
+      },
+      {
+       "alg": "L2 R' L' R2 U R' L'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 3
+      },
+      {
+       "alg": "R' L' U L2 R' L' R2",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 4
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/021_Anti_SUS.png"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Separated Bar",
+   "cases": [
+    {
+     "index": 21,
+     "name": "Good Niky",
+     "subgroup": "Separated Bar",
+     "href": "a/Pyraminx/L4E/Good Niky",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U' R' L' U L",
+       "votes": 0,
+       "etm": 6,
+       "stm": 6,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "U R U R' L' U' L",
+       "votes": 0,
+       "etm": 6,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      },
+      {
+       "alg": "L' B' U B L",
+       "votes": 0,
+       "etm": 5,
+       "stm": 5,
+       "faceMoves": "3GEN (U L B)",
+       "order": 2
+      },
+      {
+       "alg": "R B U B' R'",
+       "votes": 0,
+       "etm": 5,
+       "stm": 5,
+       "faceMoves": "3GEN (R U B)",
+       "order": 3
+      },
+      {
+       "alg": "L R U R' L'",
+       "votes": 0,
+       "etm": 5,
+       "stm": 5,
+       "faceMoves": "3GEN (R U L)",
+       "order": 4
+      },
+      {
+       "alg": "R' L' U L R",
+       "votes": 0,
+       "etm": 5,
+       "stm": 5,
+       "faceMoves": "3GEN (R U L)",
+       "order": 5
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/022_Good_Niky.png"
+     }
+    },
+    {
+     "index": 22,
+     "name": "Good Sochi",
+     "subgroup": "Separated Bar",
+     "href": "a/Pyraminx/L4E/Good Sochi",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "L' U L R U' R'",
+       "votes": 0,
+       "etm": 6,
+       "stm": 6,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "U' L' U' L R U R'",
+       "votes": 0,
+       "etm": 6,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      },
+      {
+       "alg": "L' B' U' B L",
+       "votes": 0,
+       "etm": 5,
+       "stm": 5,
+       "faceMoves": "3GEN (U L B)",
+       "order": 2
+      },
+      {
+       "alg": "R B U' B' R'",
+       "votes": 0,
+       "etm": 5,
+       "stm": 5,
+       "faceMoves": "3GEN (R U B)",
+       "order": 3
+      },
+      {
+       "alg": "L R U' R' L'",
+       "votes": 0,
+       "etm": 5,
+       "stm": 5,
+       "faceMoves": "3GEN (R U L)",
+       "order": 4
+      },
+      {
+       "alg": "R' L' U' L R",
+       "votes": 0,
+       "etm": 5,
+       "stm": 5,
+       "faceMoves": "3GEN (R U L)",
+       "order": 5
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/023_Good_Sochi.png"
+     }
+    },
+    {
+     "index": 23,
+     "name": "Super Sledge",
+     "subgroup": "Separated Bar",
+     "href": "a/Pyraminx/L4E/Super Sledge",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U' R2' L R L'",
+       "votes": 0,
+       "etm": 6,
+       "stm": 6,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "U' L R' L' R2 U R'",
+       "votes": 0,
+       "etm": 6,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      },
+      {
+       "alg": "R' L R2 U R' U' L'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 2
+      },
+      {
+       "alg": "L U R U' R2' L' R",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 3
+      },
+      {
+       "alg": "L U R' L R L2'",
+       "votes": 0,
+       "etm": 6,
+       "stm": 6,
+       "faceMoves": "3GEN (R U L)",
+       "order": 4
+      },
+      {
+       "alg": "U L2 R' L' R U' L'",
+       "votes": 0,
+       "etm": 6,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 5
+      },
+      {
+       "alg": "R' L' U L2 R' L' R U' R",
+       "votes": 0,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "3GEN (R U L)",
+       "order": 6
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/024_Super_Sledge.png"
+     }
+    },
+    {
+     "index": 24,
+     "name": "Super Hedge",
+     "subgroup": "Separated Bar",
+     "href": "a/Pyraminx/L4E/Super Hedge",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "L' U L2' R' L' R",
+       "votes": 0,
+       "etm": 6,
+       "stm": 6,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "U R' L R L2' U' L",
+       "votes": 0,
+       "etm": 6,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      },
+      {
+       "alg": "R' U' L' U L2 R L'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 2
+      },
+      {
+       "alg": "L R' L2' U' L U R",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 3
+      },
+      {
+       "alg": "L R U R2' L R L' U L'",
+       "votes": 0,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "3GEN (R U L)",
+       "order": 4
+      },
+      {
+       "alg": "R' U' L R' L' R2",
+       "votes": 0,
+       "etm": 6,
+       "stm": 6,
+       "faceMoves": "3GEN (R U L)",
+       "order": 5
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/025_Super_Hedge.png"
+     }
+    },
+    {
+     "index": 25,
+     "name": "Bad Niky",
+     "subgroup": "Separated Bar",
+     "href": "a/Pyraminx/L4E/Bad Niky",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U' R' U' L' U L",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "U R U R' U' L' U' L",
+       "votes": 0,
+       "etm": 7,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      },
+      {
+       "alg": "U L U R U' R' U' L'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 2
+      },
+      {
+       "alg": "R' U' L' U' L U R",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 3
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/026_Bad_Niky.png"
+     }
+    },
+    {
+     "index": 26,
+     "name": "Bad Sochi",
+     "subgroup": "Separated Bar",
+     "href": "a/Pyraminx/L4E/Bad Sochi",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "L' U L U R U' R'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "U' L' U' L U R U R'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      },
+      {
+       "alg": "L U R U R' U' L'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 2
+      },
+      {
+       "alg": "U' R' U' L' U L U R",
+       "votes": 0,
+       "etm": 7,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 3
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/027_Bad_Sochi.png"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Connected Bar",
+   "cases": [
+    {
+     "index": 27,
+     "name": "Right Spam",
+     "subgroup": "Connected Bar",
+     "href": "a/Pyraminx/L4E/Right Spam",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R' U R' L R L'",
+       "votes": 5,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "U R U' R' L' U L R U' R'",
+       "votes": 1,
+       "etm": 9,
+       "stm": 10,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      },
+      {
+       "alg": "U' L' U' L2 R' L' R2 U R'",
+       "votes": 0,
+       "etm": 8,
+       "stm": 9,
+       "faceMoves": "3GEN (R U L)",
+       "order": 2
+      },
+      {
+       "alg": "U' L R' L' R2 U R' L' U' L",
+       "votes": 0,
+       "etm": 9,
+       "stm": 10,
+       "faceMoves": "3GEN (R U L)",
+       "order": 3
+      },
+      {
+       "alg": "L U R U' R' U L'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 4
+      },
+      {
+       "alg": "U L U' R U' R' L'",
+       "votes": 0,
+       "etm": 6,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 5
+      },
+      {
+       "alg": "R' L' U L2 R' L' R U R",
+       "votes": 0,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "3GEN (R U L)",
+       "order": 6
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/028_Right_Spam.png"
+     }
+    },
+    {
+     "index": 28,
+     "name": "Left Spam",
+     "subgroup": "Connected Bar",
+     "href": "a/Pyraminx/L4E/Left Spam",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "L' U' L U' L R' L' R",
+       "votes": 0,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "U' L' U L R U' R' L' U L",
+       "votes": 0,
+       "etm": 9,
+       "stm": 10,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      },
+      {
+       "alg": "U R U R2' L R L2' U' L",
+       "votes": 0,
+       "etm": 8,
+       "stm": 9,
+       "faceMoves": "3GEN (R U L)",
+       "order": 2
+      },
+      {
+       "alg": "U R' L R L2' U' L R U R'",
+       "votes": 0,
+       "etm": 9,
+       "stm": 10,
+       "faceMoves": "3GEN (R U L)",
+       "order": 3
+      },
+      {
+       "alg": "L R U' R2' L R L' U' L'",
+       "votes": 0,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "3GEN (R U L)",
+       "order": 4
+      },
+      {
+       "alg": "R' U' L' U L U' R",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 5
+      },
+      {
+       "alg": "U' R' U L' U L R",
+       "votes": 0,
+       "etm": 6,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 6
+      },
+      {
+       "alg": "U' R' U' L R L' U' L' U L",
+       "votes": 0,
+       "etm": 9,
+       "stm": 10,
+       "faceMoves": "3GEN (R U L)",
+       "order": 7
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/029_Left_Spam.png"
+     }
+    },
+    {
+     "index": 29,
+     "name": "Bad Sledge",
+     "subgroup": "Connected Bar",
+     "href": "a/Pyraminx/L4E/Bad Sledge",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "L R' L' R U' R U' R'",
+       "votes": 0,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "U R U R' L' U' L R U R'",
+       "votes": 0,
+       "etm": 9,
+       "stm": 10,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      },
+      {
+       "alg": "R U' R2' L R L2' U L",
+       "votes": 0,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 2
+      },
+      {
+       "alg": "U' L R' L' R2 U R' U' L' U L",
+       "votes": 0,
+       "etm": 10,
+       "stm": 11,
+       "faceMoves": "3GEN (R U L)",
+       "order": 3
+      },
+      {
+       "alg": "L R U R' U L'",
+       "votes": 0,
+       "etm": 6,
+       "stm": 6,
+       "faceMoves": "3GEN (R U L)",
+       "order": 4
+      },
+      {
+       "alg": "U' L U' R U R' U' L'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 5
+      },
+      {
+       "alg": "R' U' R' L R L2' U' L R",
+       "votes": 0,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "3GEN (R U L)",
+       "order": 6
+      },
+      {
+       "alg": "U' R2' L R L2' U' L U' R",
+       "votes": 0,
+       "etm": 8,
+       "stm": 9,
+       "faceMoves": "3GEN (R U L)",
+       "order": 7
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/030_Bad_Sledge.png"
+     }
+    },
+    {
+     "index": 30,
+     "name": "Bad Hedge",
+     "subgroup": "Connected Bar",
+     "href": "a/Pyraminx/L4E/Bad Hedge",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' L R L' U L' U L",
+       "votes": 2,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "U' L' U' L R U' R' L' U' L",
+       "votes": 0,
+       "etm": 9,
+       "stm": 10,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      },
+      {
+       "alg": "L' U L2 R' L' R2 U' R'",
+       "votes": 0,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 2
+      },
+      {
+       "alg": "U R' L R L2' U' L U R U' R'",
+       "votes": 0,
+       "etm": 10,
+       "stm": 11,
+       "faceMoves": "3GEN (R U L)",
+       "order": 3
+      },
+      {
+       "alg": "L U L R' L' R2 U R' L'",
+       "votes": 0,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "3GEN (R U L)",
+       "order": 4
+      },
+      {
+       "alg": "U L2 R' L' R2 U R' U L'",
+       "votes": 0,
+       "etm": 8,
+       "stm": 9,
+       "faceMoves": "3GEN (R U L)",
+       "order": 5
+      },
+      {
+       "alg": "R' L' U' L U' R",
+       "votes": 0,
+       "etm": 6,
+       "stm": 6,
+       "faceMoves": "3GEN (R U L)",
+       "order": 6
+      },
+      {
+       "alg": "U R' U L' U' L U R",
+       "votes": 0,
+       "etm": 7,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 7
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/031_Bad_Hedge.png"
+     }
+    }
+   ]
+  },
+  {
+   "name": "No Bar",
+   "cases": [
+    {
+     "index": 31,
+     "name": "Bad Sexy",
+     "subgroup": "No Bar",
+     "href": "a/Pyraminx/L4E/Bad Sexy",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "L' U' L U' R U' R'",
+       "votes": 1,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "U L2 R' L' R2 U' R' L'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      },
+      {
+       "alg": "R' L' U' L2 R' L' R2",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 2
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/032_Bad_Sexy.png"
+     }
+    },
+    {
+     "index": 32,
+     "name": "Bad Ugly",
+     "subgroup": "No Bar",
+     "href": "a/Pyraminx/L4E/Bad Ugly",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R' U L' U L",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "L R U R2' L R L2'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      },
+      {
+       "alg": "U' R2' L R L2' U L R",
+       "votes": 0,
+       "etm": 7,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 2
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/033_Bad_Ugly.png"
+     }
+    },
+    {
+     "index": 33,
+     "name": "Bad Righty",
+     "subgroup": "No Bar",
+     "href": "a/Pyraminx/L4E/Bad Righty",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "L' U L U' R U R'",
+       "votes": 4,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "R' L R L' U R' L R L'",
+       "votes": 0,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      },
+      {
+       "alg": "L U' L R' L' R U' L'",
+       "votes": 0,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 2
+      },
+      {
+       "alg": "U L U' L' U L R U' R' L'",
+       "votes": 0,
+       "etm": 9,
+       "stm": 10,
+       "faceMoves": "3GEN (R U L)",
+       "order": 3
+      },
+      {
+       "alg": "R' U' L R' L' R U' R",
+       "votes": 0,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 4
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/034_Bad_Righty.png"
+     }
+    },
+    {
+     "index": 34,
+     "name": "Bad Lefty",
+     "subgroup": "No Bar",
+     "href": "a/Pyraminx/L4E/Bad Lefty",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U' R' U L' U' L",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "L R' L' R U' L R' L' R",
+       "votes": 0,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      },
+      {
+       "alg": "L U R' L R L' U L'",
+       "votes": 0,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 2
+      },
+      {
+       "alg": "R' U R' L R L' U R",
+       "votes": 0,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 3
+      },
+      {
+       "alg": "U' R' U R U' R' L' U L R",
+       "votes": 0,
+       "etm": 9,
+       "stm": 10,
+       "faceMoves": "3GEN (R U L)",
+       "order": 4
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/035_Bad_Lefty.png"
+     }
+    },
+    {
+     "index": 35,
+     "name": "Double Sexy",
+     "subgroup": "No Bar",
+     "href": "a/Pyraminx/L4E/Double Sexy",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U' R' U' R U R'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      },
+      {
+       "alg": "L' U' L U R' L R L'",
+       "votes": 0,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      },
+      {
+       "alg": "U' R U' R' U R U R'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 8,
+       "faceMoves": "2GEN (R U)",
+       "order": 2
+      },
+      {
+       "alg": "U R U R' U' R U' R'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 8,
+       "faceMoves": "2GEN (R U)",
+       "order": 3
+      },
+      {
+       "alg": "L U' L' U' L U L'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (U L)",
+       "order": 4
+      },
+      {
+       "alg": "U L U L' U' L U' L'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 8,
+       "faceMoves": "2GEN (U L)",
+       "order": 5
+      },
+      {
+       "alg": "U' L U' L' U L U L'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 8,
+       "faceMoves": "2GEN (U L)",
+       "order": 6
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/036_Double_Sexy.png"
+     }
+    },
+    {
+     "index": 36,
+     "name": "Double Ugly",
+     "subgroup": "No Bar",
+     "href": "a/Pyraminx/L4E/Double Ugly",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "L' U L U L' U' L",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (U L)",
+       "order": 0
+      },
+      {
+       "alg": "R U R' U' L R' L' R",
+       "votes": 0,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      },
+      {
+       "alg": "U L' U L U' L' U' L",
+       "votes": 0,
+       "etm": 7,
+       "stm": 8,
+       "faceMoves": "2GEN (U L)",
+       "order": 2
+      },
+      {
+       "alg": "U' L' U' L U L' U L",
+       "votes": 0,
+       "etm": 7,
+       "stm": 8,
+       "faceMoves": "2GEN (U L)",
+       "order": 3
+      },
+      {
+       "alg": "R' U R U R' U' R",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (R U)",
+       "order": 4
+      },
+      {
+       "alg": "U R' U R U' R' U' R",
+       "votes": 0,
+       "etm": 7,
+       "stm": 8,
+       "faceMoves": "2GEN (R U)",
+       "order": 5
+      },
+      {
+       "alg": "U' R' U' R U R' U R",
+       "votes": 0,
+       "etm": 7,
+       "stm": 8,
+       "faceMoves": "2GEN (R U)",
+       "order": 6
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L4E/037_Double_Ugly.png"
+     }
+    }
+   ]
+  }
+ ]
+}

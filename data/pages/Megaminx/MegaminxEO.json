@@ -1,0 +1,93 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "Megaminx",
+  "name": "Megaminx"
+ },
+ "category": {
+  "id": "MegaminxEO",
+  "name": "Megaminx Edge Orientation"
+ },
+ "subset": null,
+ "pageId": "MegaminxEO",
+ "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxEO",
+ "name": "Megaminx Edge Orientation",
+ "description": "",
+ "scrapedAt": "2026-12-05T22:49:21.978Z",
+ "statistics": {
+  "cases": 3,
+  "subgroups": 1,
+  "algorithms": 3
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "EO1",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxEO/EO1",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "F R U R' U' F'",
+       "votes": 11,
+       "etm": 6,
+       "stm": 6,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxEO/001_EO1.png"
+     }
+    },
+    {
+     "index": 1,
+     "name": "EO2",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxEO/EO2",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "F U R U' R' F'",
+       "votes": 8,
+       "etm": 6,
+       "stm": 6,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxEO/002_EO2.png"
+     }
+    },
+    {
+     "index": 2,
+     "name": "EO3",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxEO/EO3",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "F R U2 R2' F R F' U2' F'",
+       "votes": 15,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxEO/003_EO3.png"
+     }
+    }
+   ]
+  }
+ ]
+}

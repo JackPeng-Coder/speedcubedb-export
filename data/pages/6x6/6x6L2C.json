@@ -1,0 +1,739 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "6x6",
+  "name": "6x6"
+ },
+ "category": {
+  "id": "6x6L2C",
+  "name": "6x6 Last Two Centers"
+ },
+ "subset": null,
+ "pageId": "6x6L2C",
+ "url": "https://www.speedcubedb.com/a/6x6/6x6L2C",
+ "name": "6x6 Last Two Centers",
+ "description": "",
+ "scrapedAt": "2026-12-05T14:54:17.849Z",
+ "statistics": {
+  "cases": 33,
+  "subgroups": 1,
+  "algorithms": 35
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "Inner Center",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Inner Center",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "3L' U 3R U' 3L U 3R'",
+       "votes": 3,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (U 3R 3L)",
+       "order": 0
+      },
+      {
+       "alg": "3L' U 3R U' 3L U 3R' U'",
+       "votes": 0,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (U 3R 3L)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/001_Inner_Center.svg"
+     }
+    },
+    {
+     "index": 1,
+     "name": "Outer center",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Outer center",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "U F Rw U' 3L' U Rw' U' 3L",
+       "votes": 4,
+       "etm": 8,
+       "stm": 9,
+       "faceMoves": "4GEN (U F Rw 3L)",
+       "order": 0
+      },
+      {
+       "alg": "3L' U 2R U' 3L U 2R'",
+       "votes": 2,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (U 2R 3L)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/002_Outer_center.svg"
+     }
+    },
+    {
+     "index": 2,
+     "name": "Front 3 Bar",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Front 3 Bar",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "U Rw U 3R U Rw' U' 3R'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 8,
+       "faceMoves": "3GEN (U Rw 3R)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/003_Front_3_Bar.svg"
+     }
+    },
+    {
+     "index": 3,
+     "name": "Back 3 Bar",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Back 3 Bar",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "U' Rw U' 3R U' Rw' U 3R'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 8,
+       "faceMoves": "3GEN (U Rw 3R)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/004_Back_3_Bar.svg"
+     }
+    },
+    {
+     "index": 4,
+     "name": "Pair and Split",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Pair and Split",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "U' Rw U' Rw' U' 3R U Rw U' Rw' U Rw U' 3Rw'",
+       "votes": 0,
+       "etm": 13,
+       "stm": 14,
+       "faceMoves": "4GEN (U Rw 3Rw 3R)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/005_Pair_and_Split.svg"
+     }
+    },
+    {
+     "index": 5,
+     "name": "Pair And Split",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Pair And Split",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "U Rw U Rw' U 3R U' Rw U Rw' U' Rw U 3Rw'",
+       "votes": 0,
+       "etm": 13,
+       "stm": 14,
+       "faceMoves": "4GEN (U Rw 3Rw 3R)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/006_Pair_And_Split.svg"
+     }
+    },
+    {
+     "index": 6,
+     "name": "Two Splits",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Two Splits",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "U Rw U Lw' 3R U Rw' U' Lw 3R'",
+       "votes": 0,
+       "etm": 9,
+       "stm": 10,
+       "faceMoves": "4GEN (U Rw Lw 3R)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/007_Two_Splits.svg"
+     }
+    },
+    {
+     "index": 7,
+     "name": "Two Pairs",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Two Pairs",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "U' Rw U 3Lw' U Rw' U' 3Lw",
+       "votes": 0,
+       "etm": 7,
+       "stm": 8,
+       "faceMoves": "3GEN (U Rw 3Lw)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/008_Two_Pairs.svg"
+     }
+    },
+    {
+     "index": 8,
+     "name": "Split and a Pair",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Split and a Pair",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "Rw U Rw' U2 Rw U' 3Lw' U Rw' U' 3Lw",
+       "votes": 0,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "3GEN (U Rw 3Lw)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/009_Split_and_a_Pair.svg"
+     }
+    },
+    {
+     "index": 9,
+     "name": "Split and a bar",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Split and a bar",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "Rw U Rw' U2 Rw U 3R U' Rw' U 3R'",
+       "votes": 0,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "3GEN (U Rw 3R)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/010_Split_and_a_bar.svg"
+     }
+    },
+    {
+     "index": 10,
+     "name": "Split and a bar",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Split and a bar",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "Rw U' Rw' U2 Rw U' 3R U Rw' U' 3R'",
+       "votes": 0,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "3GEN (U Rw 3R)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/011_Split_and_a_bar.svg"
+     }
+    },
+    {
+     "index": 11,
+     "name": "Pair and a Bar",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Pair and a Bar",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "U2 Rw U Rw' U2 Rw U' 3R U Rw' U' 3R'",
+       "votes": 0,
+       "etm": 11,
+       "stm": 12,
+       "faceMoves": "3GEN (U Rw 3R)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/012_Pair_and_a_Bar.svg"
+     }
+    },
+    {
+     "index": 12,
+     "name": "Pair and a Bar",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Pair and a Bar",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "U2 Rw U' Rw' U2 Rw U 3R U' Rw' U 3R'",
+       "votes": 0,
+       "etm": 11,
+       "stm": 12,
+       "faceMoves": "3GEN (U Rw 3R)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/013_Pair_and_a_Bar.svg"
+     }
+    },
+    {
+     "index": 13,
+     "name": "Split and a bad Bar",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Split and a bad Bar",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "U' Rw U Rw' U Rw 3L' U' Rw' U 3L",
+       "votes": 0,
+       "etm": 10,
+       "stm": 11,
+       "faceMoves": "3GEN (U Rw 3L)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/014_Split_and_a_bad_Bar.svg"
+     }
+    },
+    {
+     "index": 14,
+     "name": "Split and a bad Bar",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Split and a bad Bar",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "U Rw U' Rw' U' Rw 3L' U Rw' U' 3L",
+       "votes": 0,
+       "etm": 10,
+       "stm": 11,
+       "faceMoves": "3GEN (U Rw 3L)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/015_Split_and_a_bad_Bar.svg"
+     }
+    },
+    {
+     "index": 15,
+     "name": "Pair and a bad Bar",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Pair and a bad Bar",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "U Rw U Rw' U 3Rw U' Rw' U 3R'",
+       "votes": 0,
+       "etm": 9,
+       "stm": 10,
+       "faceMoves": "4GEN (U Rw 3Rw 3R)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/016_Pair_and_a_bad_Bar.svg"
+     }
+    },
+    {
+     "index": 16,
+     "name": "Pair and a bad Bar",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Pair and a bad Bar",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "U' Rw U' Rw' U' 3Rw U Rw' U' 3R'",
+       "votes": 1,
+       "etm": 9,
+       "stm": 10,
+       "faceMoves": "4GEN (U Rw 3Rw 3R)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/017_Pair_and_a_bad_Bar.svg"
+     }
+    },
+    {
+     "index": 17,
+     "name": "Stray Obliques",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Stray Obliques",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "3Rw U' Rw' U' Rw U2 3Rw' U Rw U Rw'",
+       "votes": 0,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "3GEN (U Rw 3Rw)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/018_Stray_Obliques.svg"
+     }
+    },
+    {
+     "index": 18,
+     "name": "Pair and a Nice 3 Ba",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Pair and a Nice 3 Ba",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "3R U' Rw U 3Rw'",
+       "votes": 0,
+       "etm": 5,
+       "stm": 5,
+       "faceMoves": "4GEN (U Rw 3Rw 3R)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/019_Pair_and_a_Nice_3_Ba.svg"
+     }
+    },
+    {
+     "index": 19,
+     "name": "L and a Bar",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/L and a Bar",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "3R U' Rw U 3Rw'",
+       "votes": 0,
+       "etm": 5,
+       "stm": 5,
+       "faceMoves": "4GEN (U Rw 3Rw 3R)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/020_L_and_a_Bar.svg"
+     }
+    },
+    {
+     "index": 20,
+     "name": "L and a Bar",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/L and a Bar",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "U' 3Rw U Rw' U' 3R'",
+       "votes": 0,
+       "etm": 5,
+       "stm": 6,
+       "faceMoves": "4GEN (U Rw 3Rw 3R)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/021_L_and_a_Bar.svg"
+     }
+    },
+    {
+     "index": 21,
+     "name": "Pair and a bad Bar",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Pair and a bad Bar",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "U2 3Lw' U' Lw U 3L U Rw U Rw'",
+       "votes": 0,
+       "etm": 9,
+       "stm": 10,
+       "faceMoves": "5GEN (U Rw 3Lw Lw 3L)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/022_Pair_and_a_bad_Bar.svg"
+     }
+    },
+    {
+     "index": 22,
+     "name": "Pair and a bad Bar",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Pair and a bad Bar",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "U 3Lw' U Lw U' 3L U' Rw U' Rw'",
+       "votes": 0,
+       "etm": 9,
+       "stm": 10,
+       "faceMoves": "5GEN (U Rw 3Lw Lw 3L)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/023_Pair_and_a_bad_Bar.svg"
+     }
+    },
+    {
+     "index": 23,
+     "name": "Bar and Scatter",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Bar and Scatter",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "Rw' 3L F' Rw F 3L'",
+       "votes": 0,
+       "etm": 6,
+       "stm": 6,
+       "faceMoves": "3GEN (F Rw 3L)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/024_Bar_and_Scatter.svg"
+     }
+    },
+    {
+     "index": 24,
+     "name": "Bar and Scatter",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Bar and Scatter",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "U' 3L F Rw' F' 3L' Rw",
+       "votes": 0,
+       "etm": 6,
+       "stm": 7,
+       "faceMoves": "4GEN (U F Rw 3L)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/025_Bar_and_Scatter.svg"
+     }
+    },
+    {
+     "index": 25,
+     "name": "Front 3 Bar",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Front 3 Bar",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "U' 3R U Rw U' Rw' U Rw U' 3Rw'",
+       "votes": 0,
+       "etm": 9,
+       "stm": 10,
+       "faceMoves": "4GEN (U Rw 3Rw 3R)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/026_Front_3_Bar.svg"
+     }
+    },
+    {
+     "index": 26,
+     "name": "Right 3 Bar",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Right 3 Bar",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "3R U' Rw U Rw' U' Rw U 3Rw'",
+       "votes": 0,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "4GEN (U Rw 3Rw 3R)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/027_Right_3_Bar.svg"
+     }
+    },
+    {
+     "index": 27,
+     "name": "Two Pairs",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Two Pairs",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "Rw U2 3Lw' U Rw' U' 3Lw",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (U Rw 3Lw)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/028_Two_Pairs.svg"
+     }
+    },
+    {
+     "index": 28,
+     "name": "Kite",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Kite",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "Rw U2 Rw' U Rw 3L' U' Rw' U 3L",
+       "votes": 0,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "3GEN (U Rw 3L)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/029_Kite.svg"
+     }
+    },
+    {
+     "index": 29,
+     "name": "Triangle",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Triangle",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "U2 Rw U' Rw' U2 3Rw U Rw' U' 3R'",
+       "votes": 0,
+       "etm": 9,
+       "stm": 10,
+       "faceMoves": "4GEN (U Rw 3Rw 3R)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/030_Triangle.svg"
+     }
+    },
+    {
+     "index": 30,
+     "name": "Triangle",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Triangle",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "U Rw U Rw' U2 3Rw U' Rw' U 3R'",
+       "votes": 0,
+       "etm": 9,
+       "stm": 10,
+       "faceMoves": "4GEN (U Rw 3Rw 3R)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/031_Triangle.svg"
+     }
+    },
+    {
+     "index": 31,
+     "name": "Pair and Shape",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Pair and Shape",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "U' Rw U2 Rw' U' 3R' F Rw' F' 3Rw",
+       "votes": 1,
+       "etm": 9,
+       "stm": 10,
+       "faceMoves": "5GEN (U F Rw 3Rw 3R)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/032_Pair_and_Shape.svg"
+     }
+    },
+    {
+     "index": 32,
+     "name": "Pair and Shape",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2C/Pair and Shape",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "Rw U2 Rw' U 3R' F' Rw' F 3Rw",
+       "votes": 0,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "5GEN (U F Rw 3Rw 3R)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2C/033_Pair_and_Shape.svg"
+     }
+    }
+   ]
+  }
+ ]
+}

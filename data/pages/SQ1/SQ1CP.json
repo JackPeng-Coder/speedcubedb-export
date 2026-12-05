@@ -1,0 +1,286 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "SQ1",
+  "name": "Square-1"
+ },
+ "category": {
+  "id": "SQ1CP",
+  "name": "Corner Permutation (CP)"
+ },
+ "subset": null,
+ "pageId": "SQ1CP",
+ "url": "https://www.speedcubedb.com/a/SQ1/SQ1CP",
+ "name": "Corner Permutation (CP)",
+ "description": "",
+ "scrapedAt": "2026-12-05T22:49:02.873Z",
+ "statistics": {
+  "cases": 8,
+  "subgroups": 1,
+  "algorithms": 19
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "Adj / Solved",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1CP/Adj / Solved",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/ -3,3 / 3,0 / 0,-3 / 0,3 / 0,-3 /",
+       "votes": 6,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      },
+      {
+       "alg": "/ 3,-3 / -3,0 / 0,3 / 0,-3 / 0,3 /",
+       "votes": 3,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CP/001_Adj_Solved.svg"
+     }
+    },
+    {
+     "index": 1,
+     "name": "Opp / Solved",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1CP/Opp / Solved",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/ 3,3 / -3,0 / 3,3 / -3,0 / 3,3 /",
+       "votes": 1,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      },
+      {
+       "alg": "/ -3,-3 / 3,0 / -3,-3 / 3,0 / -3,-3 /",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 1
+      },
+      {
+       "alg": "/ -3,-3 / -3,0 / -3,-3 / -3,0 / -3,-3 /",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 2
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CP/002_Opp_Solved.svg"
+     }
+    },
+    {
+     "index": 2,
+     "name": "Solved / Adj",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1CP/Solved / Adj",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/ -3,3 / 0,-3 / 3,0 / -3,0 / 3,0 /",
+       "votes": 1,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      },
+      {
+       "alg": "/ 3,-3 / 0,3 / -3,0 / 3,0 / -3,0 /",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CP/003_Solved_Adj.svg"
+     }
+    },
+    {
+     "index": 3,
+     "name": "Solved / Opp",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1CP/Solved / Opp",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/ 3,3 / 0,3 / 3,3 / 0,3 / 3,3 /",
+       "votes": 2,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      },
+      {
+       "alg": "/ -3,-3 / 0,-3 / -3,-3 / 0,-3 / -3,-3 /",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 1
+      },
+      {
+       "alg": "/ 3,3 / 0,-3 / 3,3 / 0,-3 / 3,3 /",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 2
+      },
+      {
+       "alg": "/ -3,-3 / 0,3 / -3,-3 / 0,3 / -3,-3 /",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 3
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CP/004_Solved_Opp.svg"
+     }
+    },
+    {
+     "index": 4,
+     "name": "Adj / Adj",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1CP/Adj / Adj",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/ -3,0 / 3,3 / 0,-3 /",
+       "votes": 3,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      },
+      {
+       "alg": "/ 0,-3 / 3,3 / -3,0 /",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CP/005_Adj_Adj.svg"
+     }
+    },
+    {
+     "index": 5,
+     "name": "Opp / Adj",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1CP/Opp / Adj",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/ 3,0 / -3,0 / 3,0 / -3,0 /",
+       "votes": 1,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      },
+      {
+       "alg": "/ -3,0 / 3,0 / -3,0 / 3,0 /",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CP/006_Opp_Adj.svg"
+     }
+    },
+    {
+     "index": 6,
+     "name": "Adj / Opp",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1CP/Adj / Opp",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/ 0,-3 / 0,3 / 0,-3 / 0,3 /",
+       "votes": 2,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      },
+      {
+       "alg": "/ 0,3 / 0,-3 / 0,3 / 0,-3 /",
+       "votes": 1,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CP/007_Adj_Opp.svg"
+     }
+    },
+    {
+     "index": 7,
+     "name": "Opp / Opp",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1CP/Opp / Opp",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/ -3,3 / 3,-3 /",
+       "votes": 2,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      },
+      {
+       "alg": "/ 3,-3 / -3,3 /",
+       "votes": 1,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CP/008_Opp_Opp.svg"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "Megaminx",
+  "name": "Megaminx"
+ },
+ "category": {
+  "id": "MegaminxOLL",
+  "name": "MegaminxOLL"
+ },
+ "subset": {
+  "id": "MegaminxOLL7",
+  "name": "T Shapes"
+ },
+ "pageId": "MegaminxOLL7",
+ "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL7",
+ "name": "T Shapes",
+ "description": "Huge thanks to for sharing his algorithms and consulting this section and for added algorithms",
+ "scrapedAt": "2026-12-05T22:49:50.124Z",
+ "statistics": {
+  "cases": 2,
+  "subgroups": 1,
+  "algorithms": 3
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "7A",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL7/7A",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R' U' R' F R F'",
+       "votes": 1,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL7/001_7A.png"
+     }
+    },
+    {
+     "index": 1,
+     "name": "7B",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL7/7B",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "F R U R' U' F'",
+       "votes": 1,
+       "etm": 5,
+       "stm": 5,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      },
+      {
+       "alg": "y R' F' U' F U R",
+       "votes": 0,
+       "etm": 5,
+       "stm": 5,
+       "faceMoves": "3GEN (R U F)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL7/002_7B.png"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1083 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "SQ1",
+  "name": "Square-1"
+ },
+ "category": {
+  "id": "SQ1EP",
+  "name": "Edge Permutation (EP)"
+ },
+ "subset": null,
+ "pageId": "SQ1EP",
+ "url": "https://www.speedcubedb.com/a/SQ1/SQ1EP",
+ "name": "Edge Permutation (EP)",
+ "description": "",
+ "scrapedAt": "2026-12-05T14:54:18.478Z",
+ "statistics": {
+  "cases": 49,
+  "subgroups": 1,
+  "algorithms": 52
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "Adj / Adj",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/Adj / Adj",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "-2,0 / 0,3 / -1,-1 / 1,-2 / 2,0",
+       "votes": 2,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      },
+      {
+       "alg": "1,0 / 3,0 / -1,-1 / -2,1 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/001_Adj_Adj.svg"
+     }
+    },
+    {
+     "index": 1,
+     "name": "Adj / O+",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/Adj / O+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "0,-1 / 3,0 / -3,0 / 1,-2 / -4,-1 / 1,-2 / -1,2 / 3,3 / 0,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/002_Adj_O.svg"
+     }
+    },
+    {
+     "index": 2,
+     "name": "Adj / O-",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/Adj / O-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / -3,0 / 3,0 / -1,2 / 4,1 / -1,2 / 1,-2 / -3,-3 / -1,0",
+       "votes": 1,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/003_Adj_O-.svg"
+     }
+    },
+    {
+     "index": 3,
+     "name": "Adj / Opp",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/Adj / Opp",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / -1,0 / -3,0 / 0,-1 / 6,0 / 1,0 / 3,0 / 0,1 / 5,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/004_Adj_Opp.svg"
+     }
+    },
+    {
+     "index": 4,
+     "name": "Adj / W",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/Adj / W",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / 0,3 / -1,-1 / 0,3 / 0,-3 / 1,1 / 0,-3/ -1,0",
+       "votes": 1,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/005_Adj_W.svg"
+     }
+    },
+    {
+     "index": 5,
+     "name": "H / H",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/H / H",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / 5,-1 / -2,-2 / -1,-1 / -2,4 / -1,0",
+       "votes": 1,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      },
+      {
+       "alg": "/ 3,-3 / -3,3 / 1,-1 / 3,-3 / -3,3 / -1,1",
+       "votes": 1,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/006_H_H.svg"
+     }
+    },
+    {
+     "index": 6,
+     "name": "H / Solved",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/H / Solved",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/ 3,-3 / 3,-3 / 0,1 / -3,3 / -3,3 / -1,0",
+       "votes": 4,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/007_H_Solved.svg"
+     }
+    },
+    {
+     "index": 7,
+     "name": "H / Ua",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/H / Ua",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "0,-1 / 0,-3 / 4,1 / -1,-4 / -5,1 / -1,-4 / 4,1 / 0,-3 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/008_H_Ua.svg"
+     }
+    },
+    {
+     "index": 8,
+     "name": "H / Ub",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/H / Ub",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / 0,3 / -4,-1 / 1,4 / 5,-1 / 1,4 / -4,-1 / 0,3 / 0,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/009_H_Ub.svg"
+     }
+    },
+    {
+     "index": 9,
+     "name": "H / Z",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/H / Z",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / -1,-1 / 0,3 / 1,1 / 0,3 / 3,-3 / -1,-1 / -3,3 / 0,1",
+       "votes": 1,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/010_H_Z.svg"
+     }
+    },
+    {
+     "index": 10,
+     "name": "O+ / Adj",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/O+ / Adj",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "0,-1/-3,0/1,1/2,-1/1,4/5,-1/-2,1/-1,-1/-2,1/-1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/011_O_Adj.svg"
+     }
+    },
+    {
+     "index": 11,
+     "name": "O+ / O+",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/O+ / O+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0/5,-1/-3,0/1,1/-4,2/1,1/0,-3/-1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/012_O_O.svg"
+     }
+    },
+    {
+     "index": 12,
+     "name": "O+ / O-",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/O+ / O-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0/-1,-1/-3,0/1,1/-3,-3/-1,-1/1,4/-1,-1/0,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/013_O_O-.svg"
+     }
+    },
+    {
+     "index": 13,
+     "name": "O+ / Opp",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/O+ / Opp",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0/-1,-1/-3,0/1,1/-3,0/-1,-1/0,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/014_O_Opp.svg"
+     }
+    },
+    {
+     "index": 14,
+     "name": "O+ / W",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/O+ / W",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / 2,-4 / 0,3 / 1,4 / 0,3 / 3,-3 / -4,-1 / -2,1 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/015_O_W.svg"
+     }
+    },
+    {
+     "index": 15,
+     "name": "O- / Adj",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/O- / Adj",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0/0,3/-1,-1/1,-2/0,3/2,-1/1,1/2,-1/-5,1/-1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/016_O-_Adj.svg"
+     }
+    },
+    {
+     "index": 16,
+     "name": "O- / O+",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/O- / O+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0/-1,-1/3,0/1,1/3,3/-1,-1/1,-2/-1,-1/0,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/017_O-_O.svg"
+     }
+    },
+    {
+     "index": 17,
+     "name": "O- / O-",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/O- / O-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0/0,3/-1,-1/4,-2/-1,-1/3,0/-5,1/-1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/018_O-_O-.svg"
+     }
+    },
+    {
+     "index": 18,
+     "name": "O- / Opp",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/O- / Opp",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0/-1,-1/3,0/1,1/3,0/-1,-1/0,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/019_O-_Opp.svg"
+     }
+    },
+    {
+     "index": 19,
+     "name": "O- / W",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/O- / W",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,-3 / 0,3 / -1,-1 / 1,-2 / 3,0 / 5,-1 / -2,1 / -1,-1 / -2,1 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/020_O-_W.svg"
+     }
+    },
+    {
+     "index": 20,
+     "name": "Opp / Adj",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/Opp / Adj",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "0,-1 / 0,-3 / 0,3 / 1,-2 / -1,-1 / 0,3 / 0,-3 / 0,3 / 0,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/021_Opp_Adj.svg"
+     }
+    },
+    {
+     "index": 21,
+     "name": "Opp / O+",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/Opp / O+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / -1,-1 / 1,-2 / -1,-1 / 1,-2 / -1,-1 / 0,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/022_Opp_O.svg"
+     }
+    },
+    {
+     "index": 22,
+     "name": "Opp / O-",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/Opp / O-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / -1,-1 / 1,4 / -1,-1 / 1,4 / -1,-1 / 0,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/023_Opp_O-.svg"
+     }
+    },
+    {
+     "index": 23,
+     "name": "Opp / Opp",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/Opp / Opp",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / -1,-1 / -5,1 / -1,-1 / 0,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      },
+      {
+       "alg": "1,0 / 5,-1 / -5,1 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/024_Opp_Opp.svg"
+     }
+    },
+    {
+     "index": 24,
+     "name": "Opp / W",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/Opp / W",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0/-1,2/-5,1/3,0/0,-3/-4,-1/0,3/-5,1/-1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/025_Opp_W.svg"
+     }
+    },
+    {
+     "index": 25,
+     "name": "Solved / H",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/Solved / H",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/ 3,-3 / 3,-3 / -1,0 / -3,3 / -3,3 / 0,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/026_Solved_H.svg"
+     }
+    },
+    {
+     "index": 26,
+     "name": "Solved / Ua",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/Solved / Ua",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "0,-1 / 3,0 / 0,1 / 0,-3 / 0,-1 / -3,0 / 0,1 / 0,3 /",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/027_Solved_Ua.svg"
+     }
+    },
+    {
+     "index": 27,
+     "name": "Solved / Ub",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/Solved / Ub",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/ 0,-3 / 0,-1 / 3,0 / 0,1 / 0,3 / 0,-1 / -3,0 / 0,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/028_Solved_Ub.svg"
+     }
+    },
+    {
+     "index": 28,
+     "name": "Solved / Z",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/Solved / Z",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "0,-1 / 1,1 / 0,3 / -1,-1 / 0,-3 / 1,1 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/029_Solved_Z.svg"
+     }
+    },
+    {
+     "index": 29,
+     "name": "Ua / H",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/Ua / H",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / 0,3 / -1,-4 / 1,4 / 5,-1 / 4,1 / -1,-4 / 3,0 / 0,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/030_Ua_H.svg"
+     }
+    },
+    {
+     "index": 30,
+     "name": "Ua / Solved",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/Ua / Solved",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / -3,0 / -1,0 / 0,3 / 1,0 / 3,0 / -1,0 / 0,-3 /",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/031_Ua_Solved.svg"
+     }
+    },
+    {
+     "index": 31,
+     "name": "Ua / Ua",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/Ua / Ua",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / 3,0 / -1,-1 / 3,0 / -5,1 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/032_Ua_Ua.svg"
+     }
+    },
+    {
+     "index": 32,
+     "name": "Ua / Ub",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/Ua / Ub",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / 5,-1 / -5,1 / 3,0 / 0,3 / -1,-1 / 1,-2 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/033_Ua_Ub.svg"
+     }
+    },
+    {
+     "index": 33,
+     "name": "Ua / Z",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/Ua / Z",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / 0,3 / -1,-1 / 1,-2 / 3,0 / 3,0 / -1,-1 / -2,1 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/034_Ua_Z.svg"
+     }
+    },
+    {
+     "index": 34,
+     "name": "Ub / H",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/Ub / H",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "0,-1 / -3,0 / 1,4 / -4,-1 / -5,1 / -1,-4 / 1,4 / 0,-3 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/035_Ub_H.svg"
+     }
+    },
+    {
+     "index": 35,
+     "name": "Ub / Solved",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/Ub / Solved",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/ 0,3 / 1,0 / -3,0 / -1,0 / 0,-3 / 1,0 / 3,0 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/036_Ub_Solved.svg"
+     }
+    },
+    {
+     "index": 36,
+     "name": "Ub / Ua",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/Ub / Ua",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "-2,0 / 3,0 / -1,-1 / 3,0 / -2,1 / -1,-1 / 3,0 / -5,1 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/037_Ub_Ua.svg"
+     }
+    },
+    {
+     "index": 37,
+     "name": "Ub / Ub",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/Ub / Ub",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / 5,-1 / -2,1 / -1,-1 / -2,1 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/038_Ub_Ub.svg"
+     }
+    },
+    {
+     "index": 38,
+     "name": "Ub / Z",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/Ub / Z",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / 0,3 / -1,-1 / 1,-2 / -3,0 / 3,0 / -1,-1 / -2,1 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/039_Ub_Z.svg"
+     }
+    },
+    {
+     "index": 39,
+     "name": "W / Adj",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/W / Adj",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / 2,-1 / 1,1 / 2,-1 / -2,1 / -1,-1 / -2,1 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/040_W_Adj.svg"
+     }
+    },
+    {
+     "index": 40,
+     "name": "W / O+",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/W / O+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / 2,-4 / 0,3 / 4,1 / 0,3 / 3,-3 / -1,-4 / 1,-2 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/041_W_O.svg"
+     }
+    },
+    {
+     "index": 41,
+     "name": "W / O-",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/W / O-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "0,-1 / -2,4 / 0,-3 / -4,-1 / 0,-3 / -3,3 / 1,4 / -1,2 / 0,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/042_W_O-.svg"
+     }
+    },
+    {
+     "index": 42,
+     "name": "W / Opp",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/W / Opp",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / 5,-1 / -3,0 / 4,1 / 3,0 / -3,0 / 5,-1 / -2,1 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/043_W_Opp.svg"
+     }
+    },
+    {
+     "index": 43,
+     "name": "W / W",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/W / W",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / 5,-1 / -3,0 / 1,1 / 0,-3 / -1,-1 / -2,4 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/044_W_W.svg"
+     }
+    },
+    {
+     "index": 44,
+     "name": "Z / H",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/Z / H",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / 3,3 / 2,-1 / -3,3 / 4,-2 / 3,0 / -3,-3 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/045_Z_H.svg"
+     }
+    },
+    {
+     "index": 45,
+     "name": "Z / Solved",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/Z / Solved",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / -1,-1 / -3,0 / 1,1 / 3,0 / -1,-1 / 0,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/046_Z_Solved.svg"
+     }
+    },
+    {
+     "index": 46,
+     "name": "Z / Ua",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/Z / Ua",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / 0,3 / -1,-1 / 1,-2 / 0,3 / 3,0 / -1,-1 / -2,1 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/047_Z_Ua.svg"
+     }
+    },
+    {
+     "index": 47,
+     "name": "Z / Ub",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/Z / Ub",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / 0,3 / -1,-1 / 1,-2 / 0,-3 / 3,0 / -1,-1 / -2,1 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/048_Z_Ub.svg"
+     }
+    },
+    {
+     "index": 48,
+     "name": "Z / Z",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EP/Z / Z",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "-2,0 / 0,3 / -1,-1 / 4,-2 / -1,-1 / -2,1 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EP/049_Z_Z.svg"
+     }
+    }
+   ]
+  }
+ ]
+}

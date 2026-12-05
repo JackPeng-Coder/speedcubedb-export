@@ -1,0 +1,96 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "Megaminx",
+  "name": "Megaminx"
+ },
+ "category": {
+  "id": "MegaminxPLL",
+  "name": "MegaminxPLL"
+ },
+ "subset": {
+  "id": "MegaminxPLLZ",
+  "name": "4 edge EP"
+ },
+ "pageId": "MegaminxPLLZ",
+ "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLZ",
+ "name": "4 edge EP",
+ "description": "Huge thanks to for sharing his algorithms and consulting this section and for added algorithms",
+ "scrapedAt": "2026-12-05T22:53:52.272Z",
+ "statistics": {
+  "cases": 3,
+  "subgroups": 1,
+  "algorithms": 3
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "Z1",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLZ/Z1",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' U' F R U' R' U' R U2 R' F' R F U' F' R' U2 R",
+       "votes": 4,
+       "etm": 18,
+       "stm": 18,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLZ/001_Z1.png"
+     }
+    },
+    {
+     "index": 1,
+     "name": "Z2",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLZ/Z2",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' U2' R' U' R F R' F' U R F' U' F U2' R",
+       "votes": 3,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLZ/002_Z2.png"
+     }
+    },
+    {
+     "index": 2,
+     "name": "Z3",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLZ/Z3",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' L' U2 L U R BR F U2' BR' U' F'",
+       "votes": 2,
+       "etm": 12,
+       "stm": 12,
+       "faceMoves": "4GEN (R U L F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLZ/003_Z3.png"
+     }
+    }
+   ]
+  }
+ ]
+}

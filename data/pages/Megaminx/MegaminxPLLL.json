@@ -1,0 +1,275 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "Megaminx",
+  "name": "Megaminx"
+ },
+ "category": {
+  "id": "MegaminxPLL",
+  "name": "MegaminxPLL"
+ },
+ "subset": {
+  "id": "MegaminxPLLL",
+  "name": "Double headlights, no blocks"
+ },
+ "pageId": "MegaminxPLLL",
+ "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLL",
+ "name": "Double headlights, no blocks",
+ "description": "Huge thanks to for sharing his algorithms and consulting this section and for added algorithms",
+ "scrapedAt": "2026-12-05T22:52:16.754Z",
+ "statistics": {
+  "cases": 10,
+  "subgroups": 1,
+  "algorithms": 14
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "L1",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLL/L1",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' U2 R U R' U R U' R' U2 R U' R U R' U R U2' R'",
+       "votes": 0,
+       "etm": 19,
+       "stm": 19,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLL/001_L1.png"
+     }
+    },
+    {
+     "index": 1,
+     "name": "L2",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLL/L2",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U2 R' U R U' R' U' R U' R2' U' R U' R' U' R U R' U2 R",
+       "votes": 0,
+       "etm": 21,
+       "stm": 21,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      },
+      {
+       "alg": "y2 R' U2' R U' R' U R U R' U R2 U R' U R U R' U' R U2' R'",
+       "votes": 0,
+       "etm": 21,
+       "stm": 21,
+       "faceMoves": "2GEN (R U)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLL/002_L2.png"
+     }
+    },
+    {
+     "index": 2,
+     "name": "L3-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLL/L3-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R' U' R' U2 R U R U R2' U R U' R U R' U' R U2' R'",
+       "votes": 0,
+       "etm": 21,
+       "stm": 21,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      },
+      {
+       "alg": "y2' R' U2 R U2 F' R' y' R U R' BR U2 R U R' U2 R",
+       "votes": 0,
+       "etm": 18,
+       "stm": 16,
+       "faceMoves": "3GEN (R U F)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLL/003_L3-.png"
+     }
+    },
+    {
+     "index": 3,
+     "name": "L3+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLL/L3+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "F U2' F' U2' R F R' U' R F' U2' R' U' R U2' R'",
+       "votes": 0,
+       "etm": 16,
+       "stm": 16,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLL/004_L3.png"
+     }
+    },
+    {
+     "index": 4,
+     "name": "L4-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLL/L4-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U2' R' U R U2 R U2 R' U R' U' R U' R U' R' U' R'",
+       "votes": 0,
+       "etm": 19,
+       "stm": 19,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      },
+      {
+       "alg": "y2 R' U' R' U' R U' R U' R' U R' U2 R U2 R U R' U2' R",
+       "votes": 0,
+       "etm": 19,
+       "stm": 19,
+       "faceMoves": "2GEN (R U)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLL/005_L4-.png"
+     }
+    },
+    {
+     "index": 5,
+     "name": "L4+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLL/L4+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R U R' U R' U R U' R U2' R' U2' R' U' R U2 R'",
+       "votes": 0,
+       "etm": 19,
+       "stm": 19,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      },
+      {
+       "alg": "y2 R' U2 R U' R' U2' R' U2' R U' R U R' U R' U R U R",
+       "votes": 0,
+       "etm": 19,
+       "stm": 19,
+       "faceMoves": "2GEN (R U)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLL/006_L4.png"
+     }
+    },
+    {
+     "index": 6,
+     "name": "L5-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLL/L5-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U2 R' U' R U' R2' U2 R U R' U' R U2 R' U R",
+       "votes": 0,
+       "etm": 17,
+       "stm": 17,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLL/007_L5-.png"
+     }
+    },
+    {
+     "index": 7,
+     "name": "L5+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLL/L5+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' U2' R U R' U R2 U2' R' U' R U R' U2' R U' R'",
+       "votes": 0,
+       "etm": 17,
+       "stm": 17,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLL/008_L5.png"
+     }
+    },
+    {
+     "index": 8,
+     "name": "L6-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLL/L6-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' U' R U2' R' U R U' R' U2' R2 U R' U R U2' R'",
+       "votes": 0,
+       "etm": 17,
+       "stm": 17,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLL/009_L6-.png"
+     }
+    },
+    {
+     "index": 9,
+     "name": "L6+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLL/L6+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R' U2 R U' R' U R U2 R2' U' R U' R' U2 R",
+       "votes": 0,
+       "etm": 17,
+       "stm": 17,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLL/010_L6.png"
+     }
+    }
+   ]
+  }
+ ]
+}

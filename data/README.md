@@ -1,0 +1,64 @@
+# data/ 数据说明
+
+本目录是 SpeedCubeDB 的完整算法数据导出，生成日期 2026-12-05。
+
+## 层级
+
+`data/index.json` 保存完整层级：
+
+```text
+puzzle（魔方）
+└─ category（套系，如 OLL/ZBLL）
+   └─ subset（子集，如 ZBLL U/1LLL 12；没有子集的套系直接是页面）
+      └─ subgroups（子分组，如 Sune/Dot Case）
+         └─ cases（case，如 OLL 1）
+            └─ algorithms（标准 + 备选）
+```
+
+## 页面 JSON
+
+每个可导出的套系/子集对应一个文件：`data/pages/{puzzle}/{pageId}.json`。
+
+```jsonc
+{
+  "puzzle": { "slug": "3x3", "name": "3x3" },
+  "category": { "id": "OLL", "name": "OLL" },
+  "subset": null,
+  "pageId": "OLL",
+  "name": "OLL",
+  "description": "Orientation of the Last Layer...",
+  "statistics": { "cases": 57, "subgroups": 14, "algorithms": 2155 },
+  "subgroups": [
+    {
+      "name": "Dot Case",
+      "cases": [
+        {
+          "name": "OLL 1",
+          "url": "https://www.speedcubedb.com/a/3x3/OLL/OLL%201",
+          "image": { "type": "svg", "path": "images/3x3/OLL/001_OLL_1.svg" },
+          "standard": "F (R U R' U') F' f (R U R' U') f'",
+          "algorithms": [
+            { "alg": "R U2 R2 F R F' U2 R' F R F'", "votes": 151, "etm": 11, "stm": 11, "faceMoves": "3GEN (R U F)", "order": 0 }
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
+
+- `algorithms` 是**全部备选公式**（已去重，不含标准公式）。`votes` 为社区票数，`etm/stm` 为步数，`faceMoves` 为转动集合。
+- `order` 是该公式在站点/接口中的原始顺序；PDF 展示时按票数、步数排序。
+- 图片路径相对于仓库根目录。
+
+## CSV
+
+- `cases.csv`：每个 case 一行，含标准公式、备选数量、Top 1 备选。
+- `algorithms.csv`：每条公式一行，含角色（standard/alternative）、排名、票数与步数。
+
+## 统计
+
+- Case：6,099
+- 公式：21,947
+- 示意图：5,968
+- 页面 JSON：223

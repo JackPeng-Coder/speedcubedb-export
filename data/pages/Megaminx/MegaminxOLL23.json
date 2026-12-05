@@ -1,0 +1,75 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "Megaminx",
+  "name": "Megaminx"
+ },
+ "category": {
+  "id": "MegaminxOLL",
+  "name": "MegaminxOLL"
+ },
+ "subset": {
+  "id": "MegaminxOLL23",
+  "name": "Chandelier shapes"
+ },
+ "pageId": "MegaminxOLL23",
+ "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL23",
+ "name": "Chandelier shapes",
+ "description": "Huge thanks to for sharing his algorithms and consulting this section and for added algorithms",
+ "scrapedAt": "2026-12-05T22:50:28.620Z",
+ "statistics": {
+  "cases": 2,
+  "subgroups": 1,
+  "algorithms": 2
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "23A",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL23/23A",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U2 R' U R U' R' U2' R' F R F'",
+       "votes": 0,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL23/001_23A.png"
+     }
+    },
+    {
+     "index": 1,
+     "name": "23B",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL23/23B",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U2' R' U' F R' F' R U' R U' R'",
+       "votes": 0,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL23/002_23B.png"
+     }
+    }
+   ]
+  }
+ ]
+}

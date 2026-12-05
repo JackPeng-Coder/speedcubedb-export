@@ -1,0 +1,3658 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "SQ1",
+  "name": "Square-1"
+ },
+ "category": {
+  "id": "SQ1CS",
+  "name": "Cube Shape"
+ },
+ "subset": null,
+ "pageId": "SQ1CS",
+ "url": "https://www.speedcubedb.com/a/SQ1/SQ1CS",
+ "name": "Cube Shape",
+ "description": "",
+ "scrapedAt": "2026-12-05T22:48:57.971Z",
+ "statistics": {
+  "cases": 170,
+  "subgroups": 8,
+  "algorithms": 173
+ },
+ "subgroups": [
+  {
+   "name": "1 Slice",
+   "cases": [
+    {
+     "index": 0,
+     "name": "Kite / Kite",
+     "subgroup": "1 Slice",
+     "href": "a/SQ1/SQ1CS/Kite / Kite",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/",
+       "votes": 19,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/001_Kite_Kite.svg"
+     }
+    }
+   ]
+  },
+  {
+   "name": "2 Slices",
+   "cases": [
+    {
+     "index": 1,
+     "name": "Left fist / Right fist",
+     "subgroup": "2 Slices",
+     "href": "a/SQ1/SQ1CS/Left fist / Right fist",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/3,0/-1,1",
+       "votes": 1,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      },
+      {
+       "alg": "/-3,0/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/002_Left_fist_Right_fist.svg"
+     }
+    },
+    {
+     "index": 2,
+     "name": "Right fist / Left fist",
+     "subgroup": "2 Slices",
+     "href": "a/SQ1/SQ1CS/Right fist / Left fist",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      },
+      {
+       "alg": "/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/003_Right_fist_Left_fist.svg"
+     }
+    },
+    {
+     "index": 3,
+     "name": "Barrel / Barrel",
+     "subgroup": "2 Slices",
+     "href": "a/SQ1/SQ1CS/Barrel / Barrel",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/3,3/",
+       "votes": 1,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      },
+      {
+       "alg": "/-3,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/004_Barrel_Barrel.svg"
+     }
+    }
+   ]
+  },
+  {
+   "name": "3 Slices",
+   "cases": [
+    {
+     "index": 4,
+     "name": "Muffin / Square",
+     "subgroup": "3 Slices",
+     "href": "a/SQ1/SQ1CS/Muffin / Square",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/2,0/3,0/",
+       "votes": 2,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/005_Muffin_Square.svg"
+     }
+    },
+    {
+     "index": 5,
+     "name": "Square / Muffin",
+     "subgroup": "3 Slices",
+     "href": "a/SQ1/SQ1CS/Square / Muffin",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,-2/0,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/006_Square_Muffin.svg"
+     }
+    },
+    {
+     "index": 6,
+     "name": "Shield / Square",
+     "subgroup": "3 Slices",
+     "href": "a/SQ1/SQ1CS/Shield / Square",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-1,0/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/007_Shield_Square.svg"
+     }
+    },
+    {
+     "index": 7,
+     "name": "Square / Shield",
+     "subgroup": "3 Slices",
+     "href": "a/SQ1/SQ1CS/Square / Shield",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,1/0,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/008_Square_Shield.svg"
+     }
+    },
+    {
+     "index": 8,
+     "name": "Right paw / Left paw",
+     "subgroup": "3 Slices",
+     "href": "a/SQ1/SQ1CS/Right paw / Left paw",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-4,1/3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/009_Right_paw_Left_paw.svg"
+     }
+    },
+    {
+     "index": 9,
+     "name": "Left paw / Right paw",
+     "subgroup": "3 Slices",
+     "href": "a/SQ1/SQ1CS/Left paw / Right paw",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-1,4/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/010_Left_paw_Right_paw.svg"
+     }
+    },
+    {
+     "index": 10,
+     "name": "Muffin / Muffin",
+     "subgroup": "3 Slices",
+     "href": "a/SQ1/SQ1CS/Muffin / Muffin",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-2,0/3,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/011_Muffin_Muffin.svg"
+     }
+    },
+    {
+     "index": 11,
+     "name": "Shield / Shield",
+     "subgroup": "3 Slices",
+     "href": "a/SQ1/SQ1CS/Shield / Shield",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/1,0/-3,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/012_Shield_Shield.svg"
+     }
+    },
+    {
+     "index": 12,
+     "name": "Scallop / Scallop",
+     "subgroup": "3 Slices",
+     "href": "a/SQ1/SQ1CS/Scallop / Scallop",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/1,2/-3,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      },
+      {
+       "alg": "/-2,-1/3,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/013_Scallop_Scallop.svg"
+     }
+    },
+    {
+     "index": 13,
+     "name": "Barrel / Kite",
+     "subgroup": "3 Slices",
+     "href": "a/SQ1/SQ1CS/Barrel / Kite",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-3,0/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/014_Barrel_Kite.svg"
+     }
+    },
+    {
+     "index": 14,
+     "name": "Kite / Barrel",
+     "subgroup": "3 Slices",
+     "href": "a/SQ1/SQ1CS/Kite / Barrel",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,3/0,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/015_Kite_Barrel.svg"
+     }
+    },
+    {
+     "index": 15,
+     "name": "Scallop / Kite",
+     "subgroup": "3 Slices",
+     "href": "a/SQ1/SQ1CS/Scallop / Kite",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-1,-2/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/016_Scallop_Kite.svg"
+     }
+    },
+    {
+     "index": 16,
+     "name": "Kite / Scallop",
+     "subgroup": "3 Slices",
+     "href": "a/SQ1/SQ1CS/Kite / Scallop",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/2,1/0,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/017_Kite_Scallop.svg"
+     }
+    }
+   ]
+  },
+  {
+   "name": "4 Slices",
+   "cases": [
+    {
+     "index": 17,
+     "name": "Star / 6-2",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Star / 6-2",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/2,4/-4,1/0,3/",
+       "votes": 4,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/018_Star_6-2.svg"
+     }
+    },
+    {
+     "index": 18,
+     "name": "6-2 / Star",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/6-2 / Star",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-4,-2/-1,4/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/019_6-2_Star.svg"
+     }
+    },
+    {
+     "index": 19,
+     "name": "Star / 8",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Star / 8",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-4,-2/1,2/-3,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/020_Star_8.svg"
+     }
+    },
+    {
+     "index": 20,
+     "name": "8 / Star",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/8 / Star",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/2,4/-2,-1/3,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/021_8_Star.svg"
+     }
+    },
+    {
+     "index": 21,
+     "name": "Star / 4-4",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Star / 4-4",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-2,-2/1,0/-3,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/022_Star_4-4.svg"
+     }
+    },
+    {
+     "index": 22,
+     "name": "4-4 / Star",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/4-4 / Star",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/2,2/0,-1/3,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/023_4-4_Star.svg"
+     }
+    },
+    {
+     "index": 23,
+     "name": "Left 4-2 / Parallel Edges",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Left 4-2 / Parallel Edges",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/2,3/-2,-1/-3,0/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/024_Left_4-2_Parallel_Edges.svg"
+     }
+    },
+    {
+     "index": 24,
+     "name": "Parallel Edges / Left 4-2",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Parallel Edges / Left 4-2",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/3,2/-1,-2/0,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/025_Parallel_Edges_Left_4-2.svg"
+     }
+    },
+    {
+     "index": 25,
+     "name": "Right 4-2 / Parallel Edges",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Right 4-2 / Parallel Edges",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-2,-3/-1,-2/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/026_Right_4-2_Parallel_Edges.svg"
+     }
+    },
+    {
+     "index": 26,
+     "name": "Parallel Edges / Right 4-2",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Parallel Edges / Right 4-2 ",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/4,0/2,-3/-1,-2/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/027_Parallel_Edges_Right_4-2.svg"
+     }
+    },
+    {
+     "index": 27,
+     "name": "Right 5-1 / Perpendicular Edges",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Right 5-1 / Perpendicular Edges",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,-4/2,1/0,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/028_Right_5-1_Perpendicular_Edges.svg"
+     }
+    },
+    {
+     "index": 28,
+     "name": "Perpendicular Edges / Right 5-1",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Perpendicular Edges / Right 5-1",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-4,0/-2,-1/-3,0/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/029_Perpendicular_Edges_Right_5-1.svg"
+     }
+    },
+    {
+     "index": 29,
+     "name": "Left 5-1 / Perpendicular Edges",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Left 5-1 / Perpendicular Edges",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,4/1,2/0,3/-1,1",
+       "votes": 2,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/030_Left_5-1_Perpendicular_Edges.svg"
+     }
+    },
+    {
+     "index": 30,
+     "name": "Perpendicular Edges / Left 5-1",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Perpendicular Edges / Left 5-1",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/4,0/-1,-2/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/031_Perpendicular_Edges_Left_5-1.svg"
+     }
+    },
+    {
+     "index": 31,
+     "name": "4-1-1 / Perpendicular Edges",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/4-1-1 / Perpendicular Edges",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/2,0/-1,-2/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/032_4-1-1_Perpendicular_Edges.svg"
+     }
+    },
+    {
+     "index": 32,
+     "name": "Perpendicular Edges / 4-1-1",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Perpendicular Edges / 4-1-1",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,-2/2,1/0,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/033_Perpendicular_Edges_4-1-1.svg"
+     }
+    },
+    {
+     "index": 33,
+     "name": "3-2-1 / Perpendicular Edges",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/3-2-1 / Perpendicular Edges",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,-2/0,1/0,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/034_3-2-1_Perpendicular_Edges.svg"
+     }
+    },
+    {
+     "index": 34,
+     "name": "Perpendicular Edges / 3-2-1",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Perpendicular Edges / 3-2-1",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/2,1/-1,0/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/035_Perpendicular_Edges_3-2-1.svg"
+     }
+    },
+    {
+     "index": 35,
+     "name": "3-1-2 / Perpendicular Edges",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/3-1-2 / Perpendicular Edges",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-1,-2/0,1/0,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/036_3-1-2_Perpendicular_Edges.svg"
+     }
+    },
+    {
+     "index": 36,
+     "name": "Perpendicular Edges / 3-1-2",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Perpendicular Edges / 3-1-2",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/2,0/-1,0/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/037_Perpendicular_Edges_3-1-2.svg"
+     }
+    },
+    {
+     "index": 37,
+     "name": "3-3 / Perpendicular Edges",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/3-3 / Perpendicular Edges",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,-2/-1,4/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/038_3-3_Perpendicular_Edges.svg"
+     }
+    },
+    {
+     "index": 38,
+     "name": "Perpendicular Edges / 3-3",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Perpendicular Edges / 3-3",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-2,0/-5,2/0,3/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/039_Perpendicular_Edges_3-3.svg"
+     }
+    },
+    {
+     "index": 39,
+     "name": "Right 5-1 / Pair",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Right 5-1 / Pair",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/3,-2/-1,-2/0,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/040_Right_5-1_Pair.svg"
+     }
+    },
+    {
+     "index": 40,
+     "name": "Pair / Right 5-1",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Pair / Right 5-1",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-2,3/-2,-1/-3,0/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/041_Pair_Right_5-1.svg"
+     }
+    },
+    {
+     "index": 41,
+     "name": "Left 5-1 / Pair",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Left 5-1 / Pair",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-3,2/-2,-1/0,-3/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/042_Left_5-1_Pair.svg"
+     }
+    },
+    {
+     "index": 42,
+     "name": "Pair / Left 5-1",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Pair / Left 5-1",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-2,3/-2,-1/-3,0 /-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/043_Pair_Left_5-1.svg"
+     }
+    },
+    {
+     "index": 43,
+     "name": "4-1-1 / Pair",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/4-1-1 / Pair",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,4/4,-1/-3,0/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/044_4-1-1_Pair.svg"
+     }
+    },
+    {
+     "index": 44,
+     "name": "Pair / 4-1-1",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Pair / 4-1-1",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-4,0/4,-1/-3,0/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/045_Pair_4-1-1.svg"
+     }
+    },
+    {
+     "index": 45,
+     "name": "2-2-2 / Pair",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/2-2-2 / Pair",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-2,0/0,1/3,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/046_2-2-2_Pair.svg"
+     }
+    },
+    {
+     "index": 46,
+     "name": "Pair / 2-2-2",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Pair / 2-2-2",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,2/-1,0/-3,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/047_Pair_2-2-2.svg"
+     }
+    },
+    {
+     "index": 47,
+     "name": "Left 4-2 / Pair",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Left 4-2 / Pair",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/2,0/-2,-1/3,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/048_Left_4-2_Pair.svg"
+     }
+    },
+    {
+     "index": 48,
+     "name": "Pair / Left 4-2",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Pair / Left 4-2",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,2/2,1/3,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/049_Pair_Left_4-2.svg"
+     }
+    },
+    {
+     "index": 49,
+     "name": "Right 4-2 / Pair",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Right 4-2 / Pair",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,4/1,0/-3,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/050_Right_4-2_Pair.svg"
+     }
+    },
+    {
+     "index": 50,
+     "name": "Pair / Right 4-2",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Pair / Right 4-2",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-2,0/1,2/-3,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/051_Pair_Right_4-2.svg"
+     }
+    },
+    {
+     "index": 51,
+     "name": "6 / Pair",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/6 / Pair",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,4/1,2/-3,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/052_6_Pair.svg"
+     }
+    },
+    {
+     "index": 52,
+     "name": "Pair / 6",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Pair / 6",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-4,0/-2,-1/3,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/053_Pair_6.svg"
+     }
+    },
+    {
+     "index": 53,
+     "name": "Right fist / Left paw",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Right fist / Left paw",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,-4/0,1/0,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/054_Right_fist_Left_paw.svg"
+     }
+    },
+    {
+     "index": 54,
+     "name": "Left paw / Right fist",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Left paw / Right fist",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/4,0/-1,0/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/055_Left_paw_Right_fist.svg"
+     }
+    },
+    {
+     "index": 55,
+     "name": "Left fist / Right paw",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Left fist / Right paw",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-1,0/0,1/0,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/056_Left_fist_Right_paw.svg"
+     }
+    },
+    {
+     "index": 56,
+     "name": "Right paw / Left fist",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Right paw / Left fist",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,1/-1,0/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/057_Right_paw_Left_fist.svg"
+     }
+    },
+    {
+     "index": 57,
+     "name": "Right paw / Right paw",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Right paw / Right paw",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-1,2/2,2/0,-1/3,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/058_Right_paw_Right_paw.svg"
+     }
+    },
+    {
+     "index": 58,
+     "name": "Muffin / Shield",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Muffin / Shield",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/3,0/-1,-2/0,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/059_Muffin_Shield.svg"
+     }
+    },
+    {
+     "index": 59,
+     "name": "Shield / Muffin",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Shield / Muffin",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,-3/2,1/3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/060_Shield_Muffin.svg"
+     }
+    },
+    {
+     "index": 60,
+     "name": "Scallop / Barrel",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Scallop / Barrel",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/4,0/-1,0/-3,-3/",
+       "votes": 2,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/061_Scallop_Barrel.svg"
+     }
+    },
+    {
+     "index": 61,
+     "name": "Barrel / Scallop",
+     "subgroup": "4 Slices",
+     "href": "a/SQ1/SQ1CS/Barrel / Scallop",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,-4/0,1/3,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/062_Barrel_Scallop.svg"
+     }
+    }
+   ]
+  },
+  {
+   "name": "5 Slices",
+   "cases": [
+    {
+     "index": 62,
+     "name": "Right paw / Square",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Right paw / Square",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "0,-1/1,0/-2,0/-1,-2/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/063_Right_paw_Square.svg"
+     }
+    },
+    {
+     "index": 63,
+     "name": "Square / Right paw",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Square / Right paw",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0/0,-1/0,2/2,1/0,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/064_Square_Right_paw.svg"
+     }
+    },
+    {
+     "index": 64,
+     "name": "Left paw / Square",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Left paw / Square",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/2,-3/-2,0/-2,-1/-3,0/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/065_Left_paw_Square.svg"
+     }
+    },
+    {
+     "index": 65,
+     "name": "Square / Left paw",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Square / Left paw",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/3,-2/0,2/1,2/0,3/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/066_Square_Left_paw.svg"
+     }
+    },
+    {
+     "index": 66,
+     "name": "Scallop / Square",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Scallop / Square",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/2,0/-4,0/1,2/3,0/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/067_Scallop_Square.svg"
+     }
+    },
+    {
+     "index": 67,
+     "name": "Square / Scallop",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Square / Scallop",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,-2/0,4/-2,-1/0,-3/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/068_Square_Scallop.svg"
+     }
+    },
+    {
+     "index": 68,
+     "name": "4-1-1 / Parallel Edges",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/4-1-1 / Parallel Edges",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/3,-2/0,4/1,2/0,3/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/069_4-1-1_Parallel_Edges.svg"
+     }
+    },
+    {
+     "index": 69,
+     "name": "Parallel Edges / 4-1-1",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Parallel Edges / 4-1-1",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-2,3/4,0/-1,-2/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/070_Parallel_Edges_4-1-1.svg"
+     }
+    },
+    {
+     "index": 70,
+     "name": "6 / Parallel Edges",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/6 / Parallel Edges",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/3,2/2,4/1,2/-3,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/071_6_Parallel_Edges.svg"
+     }
+    },
+    {
+     "index": 71,
+     "name": "Parallel Edges / 6",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Parallel Edges / 6",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/3,2/2,4/1,2/-3,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/072_Parallel_Edges_6.svg"
+     }
+    },
+    {
+     "index": 72,
+     "name": "3-2-1 / Parallel Edges",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/3-2-1 / Parallel Edges",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/4,0/2,-3/-1,-2/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/073_3-2-1_Parallel_Edges.svg"
+     }
+    },
+    {
+     "index": 73,
+     "name": "Parallel Edges / 3-2-1",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Parallel Edges / 3-2-1",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-3,-2/1,2/0,3/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/074_Parallel_Edges_3-2-1.svg"
+     }
+    },
+    {
+     "index": 74,
+     "name": "3-1-2 / Parallel Edges",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/3-1-2 / Parallel Edges",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/2,3/-2,-1/-3,0/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/075_3-1-2_Parallel_Edges.svg"
+     }
+    },
+    {
+     "index": 75,
+     "name": "Parallel Edges / 3-1-2",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Parallel Edges / 3-1-2",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/3,2/-1,-2/0,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/076_Parallel_Edges_3-1-2.svg"
+     }
+    },
+    {
+     "index": 76,
+     "name": "3-3 / Parallel Edges",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/3-3 / Parallel Edges",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-2,1/-2,0/1,2/-3,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/077_3-3_Parallel_Edges.svg"
+     }
+    },
+    {
+     "index": 77,
+     "name": "Parallel Edges / 3-3",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Parallel Edges / 3-3",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/1,-2/0,-2/-1,-2/-3,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/078_Parallel_Edges_3-3.svg"
+     }
+    },
+    {
+     "index": 78,
+     "name": "Left 5-1 / Parallel Edges",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Left 5-1 / Parallel Edges",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-3,0/0,-4/-1,-2/0,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/079_Left_5-1_Parallel_Edges.svg"
+     }
+    },
+    {
+     "index": 79,
+     "name": "Parallel Edges / Left 5-1",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Parallel Edges / Left 5-1",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-4,1/0,-4/0,-1/3,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/080_Parallel_Edges_Left_5-1.svg"
+     }
+    },
+    {
+     "index": 80,
+     "name": "Right 5-1 / Parallel Edges",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Right 5-1 / Parallel Edges",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/3,0/0,4/1,2/0,3/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/081_Right_5-1_Parallel_Edges.svg"
+     }
+    },
+    {
+     "index": 81,
+     "name": "Parallel Edges / Right 5-1",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Parallel Edges / Right 5-1",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,3/4,0/-1,-2/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/082_Parallel_Edges_Right_5-1.svg"
+     }
+    },
+    {
+     "index": 82,
+     "name": "Right 4-2 / Perpendicular Edges",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Right 4-2 / Perpendicular Edges",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-4,3/-3,2/-1,-2/0,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/083_Right_4-2_Perpendicular_Edges.svg"
+     }
+    },
+    {
+     "index": 83,
+     "name": "Perpendicular Edges / Right 4-2",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Perpendicular Edges / Right 4-2",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-4,3/-3,2/-1,-2/0,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/084_Perpendicular_Edges_Right_4-2.svg"
+     }
+    },
+    {
+     "index": 84,
+     "name": "Right 4-2 / Perpendicular Edges",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Right 4-2 / Perpendicular Edges",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-3,4/-2,3/-1,-2/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/085_Right_4-2_Perpendicular_Edges.svg"
+     }
+    },
+    {
+     "index": 85,
+     "name": "Perpendicular Edges / Left 4-2",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Perpendicular Edges / Left 4-2",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,-3/-4,3/-2,-1/-3,0/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/086_Perpendicular_Edges_Left_4-2.svg"
+     }
+    },
+    {
+     "index": 86,
+     "name": "6 / Perpendicular Edges",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/6 / Perpendicular Edges",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-3,-4/-2,3/-1,-2/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/087_6_Perpendicular_Edges.svg"
+     }
+    },
+    {
+     "index": 87,
+     "name": "Perpendicular Edges / 6",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Perpendicular Edges / 6",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-3,-2/2,-3/-2,-1/-3,0/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/088_Perpendicular_Edges_6.svg"
+     }
+    },
+    {
+     "index": 88,
+     "name": "3-2-1 / Pair",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/3-2-1 / Pair",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,5/-3,2/-1,-2/0,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/089_3-2-1_Pair.svg"
+     }
+    },
+    {
+     "index": 89,
+     "name": "Pair / 3-2-1",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Pair / 3-2-1",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-5,0/-2,3/2,1/3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/090_Pair_3-2-1.svg"
+     }
+    },
+    {
+     "index": 90,
+     "name": "3-1-2 / Pair",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/3-1-2 / Pair",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,-5/-3,4/-1,-2/0,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/091_3-1-2_Pair.svg"
+     }
+    },
+    {
+     "index": 91,
+     "name": "Pair / 3-1-2",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Pair / 3-1-2",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "0,2/-2,2/0,-4/2,1/0,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/092_Pair_3-1-2.svg"
+     }
+    },
+    {
+     "index": 92,
+     "name": "3-3 / Pair",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/3-3 / Pair",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,-2/3,0/-1,-2/0,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/093_3-3_Pair.svg"
+     }
+    },
+    {
+     "index": 93,
+     "name": "Pair / 3-3",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Pair / 3-3",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/2,0/0,-3/2,1/3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/094_Pair_3-3.svg"
+     }
+    },
+    {
+     "index": 94,
+     "name": "Left paw / Left paw",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Left paw / Left paw",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/1,0/-2,-2/-1,-2/-3,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/095_Left_paw_Left_paw.svg"
+     }
+    },
+    {
+     "index": 95,
+     "name": "Left fist / Left paw",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Left fist / Left paw",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,2/0,-4/5,-2/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/096_Left_fist_Left_paw.svg"
+     }
+    },
+    {
+     "index": 96,
+     "name": "Left paw / Left fist",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Left paw / Left fist",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-2,0/4,0/2,-5/0,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/097_Left_paw_Left_fist.svg"
+     }
+    },
+    {
+     "index": 97,
+     "name": "Right fist / Right paw",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Right fist / Right paw",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-2,0/-1,0/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/098_Right_fist_Right_paw.svg"
+     }
+    },
+    {
+     "index": 98,
+     "name": "Right paw / Right fist",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Right paw / Right fist",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,2/0,1/0,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/099_Right_paw_Right_fist.svg"
+     }
+    },
+    {
+     "index": 99,
+     "name": "Right paw / Muffin",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Right paw / Muffin",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-1,0/2,0/-2,-1/3,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/100_Right_paw_Muffin.svg"
+     }
+    },
+    {
+     "index": 100,
+     "name": "Muffin / Right paw",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Muffin / Right paw",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,-1/0,2/1,2/-3,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/101_Muffin_Right_paw.svg"
+     }
+    },
+    {
+     "index": 101,
+     "name": "Left paw / Muffin",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Left paw / Muffin",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/1,0/-2,0/2,1/3,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/102_Left_paw_Muffin.svg"
+     }
+    },
+    {
+     "index": 102,
+     "name": "Muffin / Left paw",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Muffin / Left paw",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,-1/0,2/-1,-2/-3,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/103_Muffin_Left_paw.svg"
+     }
+    },
+    {
+     "index": 103,
+     "name": "Left paw / Shield",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Left paw / Shield",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,-1/2,-3/-1,-2/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/104_Left_paw_Shield.svg"
+     }
+    },
+    {
+     "index": 104,
+     "name": "Shield / Left paw",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Shield / Left paw",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/1,0/3,-2/2,1/0,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/105_Shield_Left_paw.svg"
+     }
+    },
+    {
+     "index": 105,
+     "name": "Right paw / Shield",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Right paw / Shield",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/1,0/-2,3/-1,-2/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/106_Right_paw_Shield.svg"
+     }
+    },
+    {
+     "index": 106,
+     "name": "Shield / Right paw",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Shield / Right paw",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,-1/-3,2/2,1/0,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/107_Shield_Right_paw.svg"
+     }
+    },
+    {
+     "index": 107,
+     "name": "Right fist / Shield",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Right fist / Shield",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-1,-2/0,2/-5,2/0,3/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/108_Right_fist_Shield.svg"
+     }
+    },
+    {
+     "index": 108,
+     "name": "Shield / Right fist",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Shield / Right fist",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-1,-2/0,2/-5,2/0,3/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/109_Shield_Right_fist.svg"
+     }
+    },
+    {
+     "index": 109,
+     "name": "Left fist / Shield",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Left fist / Shield",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-1,0/0,2/-5,2/0,3/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/110_Left_fist_Shield.svg"
+     }
+    },
+    {
+     "index": 110,
+     "name": "Shield / Left fist",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Shield / Left fist",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,1/-2,0/-2,5/-3,0/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/111_Shield_Left_fist.svg"
+     }
+    },
+    {
+     "index": 111,
+     "name": "Muffin / Scallop",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Muffin / Scallop",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,2/-3,4/1,2/0,3/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/112_Muffin_Scallop.svg"
+     }
+    },
+    {
+     "index": 112,
+     "name": "Scallop / Muffin",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Scallop / Muffin",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-2,0/-4,3/-2,-1/-3,0/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/113_Scallop_Muffin.svg"
+     }
+    },
+    {
+     "index": 113,
+     "name": "Left fist / Scallop",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Left fist / Scallop",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/1,0/0,-4/-1,4/0,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/114_Left_fist_Scallop.svg"
+     }
+    },
+    {
+     "index": 114,
+     "name": "Scallop / Left fist",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Scallop / Left fist",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,-1/4,0/-4,1/3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/115_Scallop_Left_fist.svg"
+     }
+    },
+    {
+     "index": 115,
+     "name": "Right fist / Scallop",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Right fist / Scallop",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-1,0/0,4/1,-4/0,3/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/116_Right_fist_Scallop.svg"
+     }
+    },
+    {
+     "index": 116,
+     "name": "Scallop / Right fist",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Scallop / Right fist",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,1/-4,0/4,-1/-3,0/-1,1",
+       "votes": 1,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/117_Scallop_Right_fist.svg"
+     }
+    },
+    {
+     "index": 117,
+     "name": "Left paw / Scallop",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Left paw / Scallop",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/3,2/-3,2/1,2/0,3/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/118_Left_paw_Scallop.svg"
+     }
+    },
+    {
+     "index": 118,
+     "name": "Scallop / Left paw",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Scallop / Left paw",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-2,-3/-2,3/-2,-1/-3,0/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/119_Scallop_Left_paw.svg"
+     }
+    },
+    {
+     "index": 119,
+     "name": "Right paw / Scallop",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Right paw / Scallop",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-3,-2/3,-2/-1,-2/0,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/120_Right_paw_Scallop.svg"
+     }
+    },
+    {
+     "index": 120,
+     "name": "Scallop / Right paw",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Scallop / Right paw",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/2,3/2,-3/2,1/3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/121_Scallop_Right_paw.svg"
+     }
+    },
+    {
+     "index": 121,
+     "name": "Shield / Scallop",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Shield / Scallop",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,2/0,-4/-1,-2/-3,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/122_Shield_Scallop.svg"
+     }
+    },
+    {
+     "index": 122,
+     "name": "Scallop / Shield",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Scallop / Shield",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-2,0/4,0/2,1/3,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/123_Scallop_Shield.svg"
+     }
+    },
+    {
+     "index": 123,
+     "name": "Left paw / Barrel",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Left paw / Barrel",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/2,-1/-4,3/-2,-1/-3,0/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/124_Left_paw_Barrel.svg"
+     }
+    },
+    {
+     "index": 124,
+     "name": "Barrel / Left paw",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Barrel / Left paw",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/1,-2/-3,4/1,2/0,3/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/125_Barrel_Left_paw.svg"
+     }
+    },
+    {
+     "index": 125,
+     "name": "Right paw / Barrel",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Right paw / Barrel",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/2,-1/3,-4/1,2/0,3/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/126_Right_paw_Barrel.svg"
+     }
+    },
+    {
+     "index": 126,
+     "name": "Barrel / Right paw",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Barrel / Right paw",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/1,-2/4,-3/-2,-1/-3,0/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/127_Barrel_Right_paw.svg"
+     }
+    },
+    {
+     "index": 127,
+     "name": "Shield / Barrel",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Shield / Barrel",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-2,0/2,0/-1,0/-3,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/128_Shield_Barrel.svg"
+     }
+    },
+    {
+     "index": 128,
+     "name": "Barrel / Shield",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Barrel / Shield",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,2/0,-2/0,1/3,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/129_Barrel_Shield.svg"
+     }
+    },
+    {
+     "index": 129,
+     "name": "Left paw / Kite",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Left paw / Kite",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,1/2,0/-1,0/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/130_Left_paw_Kite.svg"
+     }
+    },
+    {
+     "index": 130,
+     "name": "Kite / Left paw",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Kite / Left paw",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/1,0/-1,-2/0,1/0,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/131_Kite_Left_paw.svg"
+     }
+    },
+    {
+     "index": 131,
+     "name": "Shield / Kite",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Shield / Kite",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,-2/-1,-2/0,1/0,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/132_Shield_Kite.svg"
+     }
+    },
+    {
+     "index": 132,
+     "name": "Kite / Shield",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Kite / Shield",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-2,0/2,0/-1,0/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/133_Kite_Shield.svg"
+     }
+    },
+    {
+     "index": 133,
+     "name": "Right paw / Kite",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Right paw / Kite",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,-1/2,1/-1,0/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/134_Right_paw_Kite.svg"
+     }
+    },
+    {
+     "index": 134,
+     "name": "Kite / Right paw",
+     "subgroup": "5 Slices",
+     "href": "a/SQ1/SQ1CS/Kite / Right paw",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-1,0/0,-2/0,1/0,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/135_Kite_Right_paw.svg"
+     }
+    }
+   ]
+  },
+  {
+   "name": "6 Slices",
+   "cases": [
+    {
+     "index": 135,
+     "name": "Left fist / Square",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/Left fist / Square",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-4,0/1,2/-2,0/-1,-2/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/136_Left_fist_Square.svg"
+     }
+    },
+    {
+     "index": 136,
+     "name": "Square / Left fist",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/Square / Left fist",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,4/-2,-1/0,2/2,1/0,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/137_Square_Left_fist.svg"
+     }
+    },
+    {
+     "index": 137,
+     "name": "Right fist / Square",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/Right fist / Square",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "0,-1/0,1/4,0/-2,-1/2,0/-1,-2/-3,0/",
+       "votes": 2,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/138_Right_fist_Square.svg"
+     }
+    },
+    {
+     "index": 138,
+     "name": "Square / Right fist",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/Square / Right fist",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0/-1,0/0,-4/1,2/0,-2/2,1/0,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/139_Square_Right_fist.svg"
+     }
+    },
+    {
+     "index": 139,
+     "name": "Barrel / Square",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/Barrel / Square",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/2,2/-2,-1/2,2/-1,0/-3,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/140_Barrel_Square.svg"
+     }
+    },
+    {
+     "index": 140,
+     "name": "Square / Barrel",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/Square / Barrel",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/2,2/-1,2/2,2/0,-1/3,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/141_Square_Barrel.svg"
+     }
+    },
+    {
+     "index": 141,
+     "name": "Star / 7-1",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/Star / 7-1",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-2,0/-2,-1/-3,2/-1,-2/0,-3/",
+       "votes": 2,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/142_Star_7-1.svg"
+     }
+    },
+    {
+     "index": 142,
+     "name": "7-1 / Star",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/7-1 / Star",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0/0,-2/-1,-2/ 2,-3/-2,-1/-3,0/-1,1",
+       "votes": 3,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/143_7-1_Star.svg"
+     }
+    },
+    {
+     "index": 143,
+     "name": "Star / 5-3",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/Star / 5-3",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "0,3/-4,0/-2,-1/-3,2/2,1/0,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/144_Star_5-3.svg"
+     }
+    },
+    {
+     "index": 144,
+     "name": "5-3 / Star",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/5-3 / Star",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,4/1,2/-2,3/-1,-2/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/145_5-3_Star.svg"
+     }
+    },
+    {
+     "index": 145,
+     "name": "2-2-2 / Parallel Edges",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/2-2-2 / Parallel Edges",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/6,-3/2,0/2,1/-1,0/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/146_2-2-2_Parallel_Edges.svg"
+     }
+    },
+    {
+     "index": 146,
+     "name": "Parallel Edges / 2-2-2",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/Parallel Edges / 2-2-2",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,3/2,0/2,1/-1,0/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/147_Parallel_Edges_2-2-2.svg"
+     }
+    },
+    {
+     "index": 147,
+     "name": "2-2-2 / Perpendicular Edges",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/2-2-2 / Perpendicular Edges",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-1,0/2,0/0,-2/0,1/0,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/148_2-2-2_Perpendicular_Edges.svg"
+     }
+    },
+    {
+     "index": 148,
+     "name": "Perpendicular Edges / 2-2-2",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/Perpendicular Edges / 2-2-2",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,-1/0,2/2,1/-1,0/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/149_Perpendicular_Edges_2-2-2.svg"
+     }
+    },
+    {
+     "index": 149,
+     "name": "Left fist / Left fist",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/Left fist / Left fist",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,-2/0,2/0,-2/0,1/0,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/150_Left_fist_Left_fist.svg"
+     }
+    },
+    {
+     "index": 150,
+     "name": "Right fist / Right fist",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/Right fist / Right fist",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/2,0/-2,0/2,0/-1,0/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/151_Right_fist_Right_fist.svg"
+     }
+    },
+    {
+     "index": 151,
+     "name": "Right fist / Muffin",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/Right fist / Muffin",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/4,0/-2,-1/2,0/-1,4/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/152_Right_fist_Muffin.svg"
+     }
+    },
+    {
+     "index": 152,
+     "name": "Muffin / Right fist",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/Muffin / Right fist",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,-4/1,2/0,-2/-4,1/0,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/153_Muffin_Right_fist.svg"
+     }
+    },
+    {
+     "index": 153,
+     "name": "Left fist / Muffin",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/Left fist / Muffin",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/4,0/0,-1/2,0/-1,4/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/154_Left_fist_Muffin.svg"
+     }
+    },
+    {
+     "index": 154,
+     "name": "Muffin / Left fist",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/Muffin / Left fist",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,-4/1,0/0,-2/-4,1/0,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/155_Muffin_Left_fist.svg"
+     }
+    },
+    {
+     "index": 155,
+     "name": "Right fist / Barrel",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/Right fist / Barrel",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-2,0/-1,0/2,0/1,2/-3,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/156_Right_fist_Barrel.svg"
+     }
+    },
+    {
+     "index": 156,
+     "name": "Barrel / Right fist",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/Barrel / Right fist",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,2/0,1/0,-2/-2,-1/3,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/157_Barrel_Right_fist.svg"
+     }
+    },
+    {
+     "index": 157,
+     "name": "Left fist / Barrel",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/Left fist / Barrel",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/2,0/1,0/-2,0/-1,-2/-3,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/158_Left_fist_Barrel.svg"
+     }
+    },
+    {
+     "index": 158,
+     "name": "Barrel / Left fist",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/Barrel / Left fist",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,-2/0,-1/0,2/2,1/3,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/159_Barrel_Left_fist.svg"
+     }
+    },
+    {
+     "index": 159,
+     "name": "Muffin / Barrel",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/Muffin / Barrel",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/2,3/2,0/-2,0/1,0/3,0/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/160_Muffin_Barrel.svg"
+     }
+    },
+    {
+     "index": 160,
+     "name": "Barrel / Muffin",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/Barrel / Muffin",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-3,-2/0,-2/0,2/0,-1/0,-3/-1,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/161_Barrel_Muffin.svg"
+     }
+    },
+    {
+     "index": 161,
+     "name": "Left fist / Kite",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/Left fist / Kite",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-2,0/0,-1/2,0/-1,-2/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/162_Left_fist_Kite.svg"
+     }
+    },
+    {
+     "index": 162,
+     "name": "Kite / Left fist",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/Kite / Left fist",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,2/1,0/0,-2/-1,-2/0,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/163_Kite_Left_fist.svg"
+     }
+    },
+    {
+     "index": 163,
+     "name": "Right fist / Kite",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/Right fist / Kite",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-2,0/0,-1/2,0/-1,-2/-3,0/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/164_Right_fist_Kite.svg"
+     }
+    },
+    {
+     "index": 164,
+     "name": "Kite / Right fist",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/Kite / Right fist",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,2/1,0/0,-2/2,1/0,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/165_Kite_Right_fist.svg"
+     }
+    },
+    {
+     "index": 165,
+     "name": "Muffin / Kite",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/Muffin / Kite",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/2,3/-2,0/2,0/-1,0/-3,-3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/166_Muffin_Kite.svg"
+     }
+    },
+    {
+     "index": 166,
+     "name": "Kite / Muffin",
+     "subgroup": "6 Slices",
+     "href": "a/SQ1/SQ1CS/Kite / Muffin",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/3,2/0,-2/0,2/0,-1/3,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/167_Kite_Muffin.svg"
+     }
+    }
+   ]
+  },
+  {
+   "name": "7 Slices",
+   "cases": [
+    {
+     "index": 167,
+     "name": "Kite / Square",
+     "subgroup": "7 Slices",
+     "href": "a/SQ1/SQ1CS/Kite / Square",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/-1,0/2,0/-2,0/2,0/-1,0/-3,0/",
+       "votes": 4,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/168_Kite_Square.svg"
+     }
+    },
+    {
+     "index": 168,
+     "name": "Square / Kite",
+     "subgroup": "7 Slices",
+     "href": "a/SQ1/SQ1CS/Square / Kite",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "/0,1/0,-2/0,2/0,-2/0,1/0,3/",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/169_Square_Kite.svg"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Solved",
+   "cases": [
+    {
+     "index": 169,
+     "name": "Square / Square",
+     "subgroup": "Solved",
+     "href": "a/SQ1/SQ1CS/Square / Square",
+     "standard": "",
+     "algorithms": [],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1CS/170_Square_Square.svg"
+     }
+    }
+   ]
+  }
+ ]
+}

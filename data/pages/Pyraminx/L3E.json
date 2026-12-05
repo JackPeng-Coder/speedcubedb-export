@@ -1,0 +1,223 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "Pyraminx",
+  "name": "Pyraminx"
+ },
+ "category": {
+  "id": "L3E",
+  "name": "Last Layer"
+ },
+ "subset": null,
+ "pageId": "L3E",
+ "url": "https://www.speedcubedb.com/a/Pyraminx/L3E",
+ "name": "Last Layer",
+ "description": "",
+ "scrapedAt": "2026-12-05T22:53:53.426Z",
+ "statistics": {
+  "cases": 5,
+  "subgroups": 1,
+  "algorithms": 16
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "Sune",
+     "subgroup": "",
+     "href": "a/Pyraminx/L3E/Sune",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R' U R U R'",
+       "votes": 4,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      },
+      {
+       "alg": "L U L' U L U L'",
+       "votes": 2,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (U L)",
+       "order": 1
+      },
+      {
+       "alg": "R' U R U R' U R",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (R U)",
+       "order": 2
+      },
+      {
+       "alg": "L' U L U L' U L",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (U L)",
+       "order": 3
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L3E/001_Sune.png"
+     }
+    },
+    {
+     "index": 1,
+     "name": "AntiSune",
+     "subgroup": "",
+     "href": "a/Pyraminx/L3E/AntiSune",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' U' R U' R' U' R",
+       "votes": 8,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      },
+      {
+       "alg": "L' U' L U' L' U' L",
+       "votes": 2,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (U L)",
+       "order": 1
+      },
+      {
+       "alg": "R U' R' U' R U' R'",
+       "votes": 1,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (R U)",
+       "order": 2
+      },
+      {
+       "alg": "L U' L' U' L U' L'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "2GEN (U L)",
+       "order": 3
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L3E/002_AntiSune.png"
+     }
+    },
+    {
+     "index": 2,
+     "name": "Lefty Bars",
+     "subgroup": "",
+     "href": "a/Pyraminx/L3E/Lefty Bars",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' U' L' U L R",
+       "votes": 4,
+       "etm": 6,
+       "stm": 6,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "U L R U R' U' L'",
+       "votes": 0,
+       "etm": 6,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L3E/003_Lefty_Bars.png"
+     }
+    },
+    {
+     "index": 3,
+     "name": "Righty Bars",
+     "subgroup": "",
+     "href": "a/Pyraminx/L3E/Righty Bars",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "U' R' L' U' L U R",
+       "votes": 5,
+       "etm": 6,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "L U R U' R' L'",
+       "votes": 0,
+       "etm": 6,
+       "stm": 6,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L3E/004_Righty_Bars.png"
+     }
+    },
+    {
+     "index": 4,
+     "name": "2 Flip",
+     "subgroup": "",
+     "href": "a/Pyraminx/L3E/2 Flip",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "L R' L' R U' R U R'",
+       "votes": 4,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "R' L R L' U L' U' L",
+       "votes": 0,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U L)",
+       "order": 1
+      },
+      {
+       "alg": "R' U L' U' L U' R",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 2
+      },
+      {
+       "alg": "L U' R U R' U L'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U L)",
+       "order": 3
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Pyraminx/L3E/005_2_Flip.png"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "Megaminx",
+  "name": "Megaminx"
+ },
+ "category": {
+  "id": "MegaminxOLL",
+  "name": "MegaminxOLL"
+ },
+ "subset": {
+  "id": "MegaminxOLL24",
+  "name": "P Shapes"
+ },
+ "pageId": "MegaminxOLL24",
+ "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL24",
+ "name": "P Shapes",
+ "description": "Huge thanks to for sharing his algorithms and consulting this section and for added algorithms",
+ "scrapedAt": "2026-12-05T22:50:30.351Z",
+ "statistics": {
+  "cases": 4,
+  "subgroups": 1,
+  "algorithms": 7
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "24A-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL24/24A-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' U' F' U F R",
+       "votes": 1,
+       "etm": 5,
+       "stm": 5,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      },
+      {
+       "alg": "y' BR' U' R' U R BR",
+       "votes": 0,
+       "etm": 5,
+       "stm": 5,
+       "faceMoves": "2GEN (R U)",
+       "order": 1
+      },
+      {
+       "alg": "y R' U' F R' F' R U R",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U F)",
+       "order": 2
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL24/001_24A-.png"
+     }
+    },
+    {
+     "index": 1,
+     "name": "24A+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL24/24A+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "F U R U' R' F'",
+       "votes": 1,
+       "etm": 5,
+       "stm": 5,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL24/002_24A.png"
+     }
+    },
+    {
+     "index": 2,
+     "name": "24B-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL24/24B-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' U' F U R U' R' F' R",
+       "votes": 1,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL24/003_24B-.png"
+     }
+    },
+    {
+     "index": 3,
+     "name": "24B+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL24/24B+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U BR' U' R' U R BR R'",
+       "votes": 1,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      },
+      {
+       "alg": "R U2 R' U' F' U F R U' R'",
+       "votes": 0,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "3GEN (R U F)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL24/004_24B.png"
+     }
+    }
+   ]
+  }
+ ]
+}

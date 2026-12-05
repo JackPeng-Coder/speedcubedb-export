@@ -1,0 +1,117 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "Megaminx",
+  "name": "Megaminx"
+ },
+ "category": {
+  "id": "MegaminxOLL",
+  "name": "MegaminxOLL"
+ },
+ "subset": {
+  "id": "MegaminxOLL31",
+  "name": "Cobra Shapes"
+ },
+ "pageId": "MegaminxOLL31",
+ "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL31",
+ "name": "Cobra Shapes",
+ "description": "Huge thanks to for sharing his algorithms and consulting this section and for added algorithms",
+ "scrapedAt": "2026-12-05T22:50:44.071Z",
+ "statistics": {
+  "cases": 4,
+  "subgroups": 1,
+  "algorithms": 4
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "31A-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL31/31A-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "BR' R' F R' F' R2 BR",
+       "votes": 0,
+       "etm": 6,
+       "stm": 6,
+       "faceMoves": "2GEN (R F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL31/001_31A-.png"
+     }
+    },
+    {
+     "index": 1,
+     "name": "31A+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL31/31A+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "F R' F' R U2' R U2 R'",
+       "votes": 0,
+       "etm": 7,
+       "stm": 7,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL31/002_31A.png"
+     }
+    },
+    {
+     "index": 2,
+     "name": "31B-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL31/31B-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "BR' U' R' U' R U R' U R BR",
+       "votes": 0,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL31/003_31B-.png"
+     }
+    },
+    {
+     "index": 3,
+     "name": "31B+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL31/31B+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "F U R U R' U' R U' R' F'",
+       "votes": 0,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL31/004_31B.png"
+     }
+    }
+   ]
+  }
+ ]
+}

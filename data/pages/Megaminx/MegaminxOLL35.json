@@ -1,0 +1,309 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "Megaminx",
+  "name": "Megaminx"
+ },
+ "category": {
+  "id": "MegaminxOLL",
+  "name": "MegaminxOLL"
+ },
+ "subset": {
+  "id": "MegaminxOLL35",
+  "name": "Axe Shapes"
+ },
+ "pageId": "MegaminxOLL35",
+ "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL35",
+ "name": "Axe Shapes",
+ "description": "Huge thanks to for sharing his algorithms and consulting this section and for added algorithms",
+ "scrapedAt": "2026-12-05T22:51:00.896Z",
+ "statistics": {
+  "cases": 12,
+  "subgroups": 1,
+  "algorithms": 15
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "35A-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL35/35A-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "F R' F' R U R U R' U' R U' R'",
+       "votes": 0,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL35/001_35A-.png"
+     }
+    },
+    {
+     "index": 1,
+     "name": "35A+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL35/35A+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "x' D R U' R U R' U' R U R2' D'",
+       "votes": 0,
+       "etm": 11,
+       "stm": 10,
+       "faceMoves": "3GEN (R U D)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL35/002_35A.png"
+     }
+    },
+    {
+     "index": 2,
+     "name": "35B-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL35/35B-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U2' R2' F' U' F R2 U2' R2' U2' R",
+       "votes": 0,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      },
+      {
+       "alg": "y R' U F R' F' R2 U R2' F R F' R",
+       "votes": 0,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "3GEN (R U F)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL35/003_35B-.png"
+     }
+    },
+    {
+     "index": 3,
+     "name": "35B+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL35/35B+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' F R F' U' F R' F' R2 U' R'",
+       "votes": 0,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL35/004_35B.png"
+     }
+    },
+    {
+     "index": 4,
+     "name": "35C-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL35/35C-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R BR' R2' F R2 Br R2' F' R",
+       "votes": 0,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "2GEN (R F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL35/005_35C-.png"
+     }
+    },
+    {
+     "index": 5,
+     "name": "35C+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL35/35C+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' F R2 BR' R2' F' R2 BR R'",
+       "votes": 0,
+       "etm": 8,
+       "stm": 8,
+       "faceMoves": "2GEN (R F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL35/006_35C.png"
+     }
+    },
+    {
+     "index": 6,
+     "name": "35D-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL35/35D-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "BR' R' U' R U R' U' R U BR",
+       "votes": 0,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL35/007_35D-.png"
+     }
+    },
+    {
+     "index": 7,
+     "name": "35D+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL35/35D+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "F R U R' U' R U R' U' F'",
+       "votes": 0,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL35/008_35D.png"
+     }
+    },
+    {
+     "index": 8,
+     "name": "35E-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL35/35E-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "F R' F' U2' R U R' U R2 U2' R'",
+       "votes": 0,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      },
+      {
+       "alg": "bL' F R U R' U' R U R' U F' bL",
+       "votes": 0,
+       "etm": 12,
+       "stm": 12,
+       "faceMoves": "3GEN (R U F)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL35/009_35E-.png"
+     }
+    },
+    {
+     "index": 9,
+     "name": "35E+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL35/35E+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' U' R' F R F' R' F R F' U R",
+       "votes": 0,
+       "etm": 11,
+       "stm": 11,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL35/010_35E.png"
+     }
+    },
+    {
+     "index": 10,
+     "name": "35F-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL35/35F-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R2' F R F' U F R' F' R",
+       "votes": 0,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL35/011_35F-.png"
+     }
+    },
+    {
+     "index": 11,
+     "name": "35F+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL35/35F+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "F' U' F2 R' F' R U' R' F R F'",
+       "votes": 0,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      },
+      {
+       "alg": "y R' U2' F U R U2' R' U2' R U R' F' R",
+       "votes": 0,
+       "etm": 12,
+       "stm": 12,
+       "faceMoves": "3GEN (R U F)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL35/012_35F.png"
+     }
+    }
+   ]
+  }
+ ]
+}

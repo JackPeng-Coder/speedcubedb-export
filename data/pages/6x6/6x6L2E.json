@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "6x6",
+  "name": "6x6"
+ },
+ "category": {
+  "id": "6x6L2E",
+  "name": "6x6 Last Two Edges"
+ },
+ "subset": null,
+ "pageId": "6x6L2E",
+ "url": "https://www.speedcubedb.com/a/6x6/6x6L2E",
+ "name": "6x6 Last Two Edges",
+ "description": "",
+ "scrapedAt": "2026-12-05T22:48:55.579Z",
+ "statistics": {
+  "cases": 3,
+  "subgroups": 1,
+  "algorithms": 7
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "Wing Parity",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2E/Wing Parity",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "2R' U2 2L F2 2L' F2 2R2 U2 2R U2 2R' U2 F2 2R2 F2",
+       "votes": 3,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "4GEN (U F 2R 2L)",
+       "order": 0
+      },
+      {
+       "alg": "2R2 B2 U2 2L U2 2R' U2 2R U2 F2 2R F2 2L' B2 2R2",
+       "votes": 2,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "5GEN (U F B 2R 2L)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2E/001_Wing_Parity.svg"
+     }
+    },
+    {
+     "index": 1,
+     "name": "Middle Parity",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2E/Middle Parity",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "3R' U2 3L F2 3L' F2 3R2 U2 3R U2 3R' U2 F2 3R2 F2",
+       "votes": 3,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "4GEN (U F 3R 3L)",
+       "order": 0
+      },
+      {
+       "alg": "3R2 B2 U2 3L U2 3R' U2 3R U2 F2 3R F2 3L' B2 3R2",
+       "votes": 2,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "5GEN (U F B 3R 3L)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2E/002_Middle_Parity.svg"
+     }
+    },
+    {
+     "index": 2,
+     "name": "Swap single piece",
+     "subgroup": "",
+     "href": "a/6x6/6x6L2E/Swap single piece",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "3L' U2 3L' U2 F2 3L' F2 3R U2 3R' U2 3L2",
+       "votes": 4,
+       "etm": 12,
+       "stm": 12,
+       "faceMoves": "4GEN (U F 3R 3L)",
+       "order": 0
+      },
+      {
+       "alg": "3L' U2 3L' U2 3L' 3R U2 3L' U2 3L U2 3R' U2 3L2",
+       "votes": 1,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "3GEN (U 3R 3L)",
+       "order": 1
+      },
+      {
+       "alg": "U2 3R U2 3R U2 F2 3R F2 3L' U2 3L U2 3R2 U2",
+       "votes": 0,
+       "etm": 13,
+       "stm": 14,
+       "faceMoves": "4GEN (U F 3R 3L)",
+       "order": 2
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/6x6/6x6L2E/003_Swap_single_piece.svg"
+     }
+    }
+   ]
+  }
+ ]
+}

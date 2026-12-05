@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "Megaminx",
+  "name": "Megaminx"
+ },
+ "category": {
+  "id": "MegaminxPLL",
+  "name": "MegaminxPLL"
+ },
+ "subset": {
+  "id": "MegaminxPLLA",
+  "name": "3 corner CP"
+ },
+ "pageId": "MegaminxPLLA",
+ "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLA",
+ "name": "3 corner CP",
+ "description": "Huge thanks to for sharing his algorithms and consulting this section and for added algorithms",
+ "scrapedAt": "2026-12-05T22:51:20.583Z",
+ "statistics": {
+  "cases": 4,
+  "subgroups": 1,
+  "algorithms": 5
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "A1-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLA/A1-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' F' R U R U' R2' F R U R' F' R F U'",
+       "votes": 37,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLA/001_A1-.png"
+     }
+    },
+    {
+     "index": 1,
+     "name": "A1+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLA/A1+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "F' R' F R U' R' F' R2 U R' U' R' F R",
+       "votes": 0,
+       "etm": 13,
+       "stm": 13,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLA/002_A1.png"
+     }
+    },
+    {
+     "index": 2,
+     "name": "A2-",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLA/A2-",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "BR' R2' U L U' R U L' U' R BR",
+       "votes": 1,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLA/003_A2-.png"
+     }
+    },
+    {
+     "index": 3,
+     "name": "A2+",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLA/A2+",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "BR' R' U L U' R' U L' U' R2 BR",
+       "votes": 4,
+       "etm": 10,
+       "stm": 10,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      },
+      {
+       "alg": "R' U2' R U' R' F' R U R' U' R' F R U2' R",
+       "votes": 0,
+       "etm": 14,
+       "stm": 14,
+       "faceMoves": "3GEN (R U F)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLA/004_A2.png"
+     }
+    }
+   ]
+  }
+ ]
+}

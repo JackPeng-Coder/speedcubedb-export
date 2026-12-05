@@ -1,0 +1,201 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "SQ1",
+  "name": "Square-1"
+ },
+ "category": {
+  "id": "SQ1EO",
+  "name": "Edge Orientation (EO)"
+ },
+ "subset": null,
+ "pageId": "SQ1EO",
+ "url": "https://www.speedcubedb.com/a/SQ1/SQ1EO",
+ "name": "Edge Orientation (EO)",
+ "description": "",
+ "scrapedAt": "2026-12-05T22:49:01.727Z",
+ "statistics": {
+  "cases": 7,
+  "subgroups": 1,
+  "algorithms": 10
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "1-1",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EO/1-1",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / 3,0 / 3,0 / -1,-1 / -2,1 / -3,0 / -1,0",
+       "votes": 5,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EO/001_1-1.svg"
+     }
+    },
+    {
+     "index": 1,
+     "name": "I-I",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EO/I-I",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / -1,-1 / 0,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      },
+      {
+       "alg": "0,-1 / 1,1 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EO/002_I-I.svg"
+     }
+    },
+    {
+     "index": 2,
+     "name": "L-L",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EO/L-L",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / -4,-1 / 1,1 / 3,0 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EO/003_L-L.svg"
+     }
+    },
+    {
+     "index": 3,
+     "name": "L-I",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EO/L-I",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / 3,0 / 3,0 / -1,-1 / -2,1 / -4,-1 / 0,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EO/004_L-I.svg"
+     }
+    },
+    {
+     "index": 4,
+     "name": "3-3",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EO/3-3",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / 3,0 / 3,0 / -1,-1 / -3,0 / -3,0 / 0,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      },
+      {
+       "alg": "0,-1 / 3,0 / 3,0 / 1,1 / -3,0 / -3,0 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EO/005_3-3.svg"
+     }
+    },
+    {
+     "index": 5,
+     "name": "4-4",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EO/4-4",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / -1,-1 / -2,4 / -1,-1 / 1,0",
+       "votes": 1,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      },
+      {
+       "alg": "1,0 / -1,-1 / 3,3 / 1,1 / -1,0",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EO/006_4-4.svg"
+     }
+    },
+    {
+     "index": 6,
+     "name": "I-L",
+     "subgroup": "",
+     "href": "a/SQ1/SQ1EO/I-L",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "1,0 / -3,0 / 3,0 / -1,-1 / -3,0 / 3,0 / 0,1",
+       "votes": 0,
+       "etm": null,
+       "stm": null,
+       "faceMoves": "",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "svg",
+      "path": "images/SQ1/SQ1EO/007_I-L.svg"
+     }
+    }
+   ]
+  }
+ ]
+}

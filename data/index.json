@@ -1,0 +1,2457 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "generatedAt": "2026-12-05T22:45:07.353Z",
+ "puzzles": [
+  {
+   "slug": "3x3",
+   "name": "3x3",
+   "hiddenTop": [],
+   "categories": [
+    {
+     "id": "F2L",
+     "name": "F2L",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/3x3/F2L",
+     "caseCount": 41,
+     "subgroupCount": 6,
+     "pageFile": "data/pages/3x3/F2L.json",
+     "subsets": [],
+     "algorithmCount": 1833
+    },
+    {
+     "id": "AdvancedF2L",
+     "name": "Advanced F2L",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/3x3/AdvancedF2L",
+     "caseCount": 54,
+     "subgroupCount": 3,
+     "pageFile": "data/pages/3x3/AdvancedF2L.json",
+     "subsets": [],
+     "algorithmCount": 889
+    },
+    {
+     "id": "OLL",
+     "name": "OLL",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/3x3/OLL",
+     "caseCount": 57,
+     "subgroupCount": 14,
+     "pageFile": "data/pages/3x3/OLL.json",
+     "subsets": [],
+     "algorithmCount": 2103
+    },
+    {
+     "id": "PLL",
+     "name": "PLL",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/3x3/PLL",
+     "caseCount": 21,
+     "subgroupCount": 3,
+     "pageFile": "data/pages/3x3/PLL.json",
+     "subsets": [],
+     "algorithmCount": 1567
+    },
+    {
+     "id": "COLL",
+     "name": "COLL",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/3x3/COLL",
+     "caseCount": 40,
+     "subgroupCount": 7,
+     "pageFile": "data/pages/3x3/COLL.json",
+     "subsets": [],
+     "algorithmCount": 441
+    },
+    {
+     "id": "WV",
+     "name": "Winter Variation",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/3x3/WV",
+     "caseCount": 27,
+     "subgroupCount": 0,
+     "pageFile": "data/pages/3x3/WV.json",
+     "subsets": [],
+     "algorithmCount": 186
+    },
+    {
+     "id": "CMLL",
+     "name": "CMLL",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/3x3/CMLL",
+     "caseCount": 42,
+     "subgroupCount": 8,
+     "pageFile": "data/pages/3x3/CMLL.json",
+     "subsets": [],
+     "algorithmCount": 604
+    },
+    {
+     "id": "SBLS",
+     "name": "Second Block Last Slot",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/3x3/SBLS",
+     "caseCount": 65,
+     "subgroupCount": 6,
+     "pageFile": "data/pages/3x3/SBLS.json",
+     "subsets": [],
+     "algorithmCount": 311
+    },
+    {
+     "id": "EO4A",
+     "name": "Edge Orientation (4a)",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/3x3/EO4A",
+     "caseCount": 9,
+     "subgroupCount": 0,
+     "pageFile": "data/pages/3x3/EO4A.json",
+     "subsets": [],
+     "algorithmCount": 60
+    },
+    {
+     "id": "AntiPLL",
+     "name": "Anti PLL",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/3x3/AntiPLL",
+     "caseCount": 22,
+     "subgroupCount": 0,
+     "pageFile": "data/pages/3x3/AntiPLL.json",
+     "subsets": [],
+     "algorithmCount": 122
+    },
+    {
+     "id": "SV",
+     "name": "Summer Variation",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/3x3/SV",
+     "caseCount": 27,
+     "subgroupCount": 0,
+     "pageFile": "data/pages/3x3/SV.json",
+     "subsets": [],
+     "algorithmCount": 76
+    },
+    {
+     "id": "ELL",
+     "name": "Edges of the Last Layer",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/3x3/ELL",
+     "caseCount": 25,
+     "subgroupCount": 0,
+     "pageFile": "data/pages/3x3/ELL.json",
+     "subsets": [],
+     "algorithmCount": 280
+    },
+    {
+     "id": "FRUF",
+     "name": "F <R,U> F'",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/3x3/FRUF",
+     "caseCount": 42,
+     "subgroupCount": 0,
+     "pageFile": "data/pages/3x3/FRUF.json",
+     "subsets": [],
+     "algorithmCount": 125
+    },
+    {
+     "id": "CLS",
+     "name": "Corners Last Slot",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/3x3/CLS",
+     "caseCount": 97,
+     "subgroupCount": 4,
+     "pageFile": "data/pages/3x3/CLS.json",
+     "subsets": [],
+     "algorithmCount": 195
+    },
+    {
+     "id": "1LLL",
+     "name": "1LLL",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/3x3/1LLL",
+     "caseCount": 3400,
+     "subgroupCount": 0,
+     "pageFile": null,
+     "subsets": [
+      {
+       "id": "1LLL01",
+       "name": "1LLL 1",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL01",
+       "caseCount": 40,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL01.json",
+       "algorithmCount": 57
+      },
+      {
+       "id": "1LLL02",
+       "name": "1LLL 2",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL02",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL02.json",
+       "algorithmCount": 96
+      },
+      {
+       "id": "1LLL03",
+       "name": "1LLL 3",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL03",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL03.json",
+       "algorithmCount": 78
+      },
+      {
+       "id": "1LLL04",
+       "name": "1LLL 4",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL04",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL04.json",
+       "algorithmCount": 75
+      },
+      {
+       "id": "1LLL05",
+       "name": "1LLL 5",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL05",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL05.json",
+       "algorithmCount": 93
+      },
+      {
+       "id": "1LLL06",
+       "name": "1LLL 6",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL06",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL06.json",
+       "algorithmCount": 84
+      },
+      {
+       "id": "1LLL07",
+       "name": "1LLL 7",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL07",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL07.json",
+       "algorithmCount": 85
+      },
+      {
+       "id": "1LLL08",
+       "name": "1LLL 8",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL08",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL08.json",
+       "algorithmCount": 88
+      },
+      {
+       "id": "1LLL09",
+       "name": "1LLL 9",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL09",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL09.json",
+       "algorithmCount": 85
+      },
+      {
+       "id": "1LLL10",
+       "name": "1LLL 10",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL10",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL10.json",
+       "algorithmCount": 94
+      },
+      {
+       "id": "1LLL11",
+       "name": "1LLL 11",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL11",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL11.json",
+       "algorithmCount": 81
+      },
+      {
+       "id": "1LLL12",
+       "name": "1LLL 12",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL12",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL12.json",
+       "algorithmCount": 80
+      },
+      {
+       "id": "1LLL13",
+       "name": "1LLL 13",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL13",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL13.json",
+       "algorithmCount": 81
+      },
+      {
+       "id": "1LLL14",
+       "name": "1LLL 14",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL14",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL14.json",
+       "algorithmCount": 85
+      },
+      {
+       "id": "1LLL15",
+       "name": "1LLL 15",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL15",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL15.json",
+       "algorithmCount": 85
+      },
+      {
+       "id": "1LLL16",
+       "name": "1LLL 16",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL16",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL16.json",
+       "algorithmCount": 79
+      },
+      {
+       "id": "1LLL17",
+       "name": "1LLL 17",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL17",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL17.json",
+       "algorithmCount": 102
+      },
+      {
+       "id": "1LLL18",
+       "name": "1LLL 18",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL18",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL18.json",
+       "algorithmCount": 91
+      },
+      {
+       "id": "1LLL19",
+       "name": "1LLL 19",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL19",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL19.json",
+       "algorithmCount": 78
+      },
+      {
+       "id": "1LLL28",
+       "name": "1LLL 28",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL28",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL28.json",
+       "algorithmCount": 149
+      },
+      {
+       "id": "1LLL29",
+       "name": "1LLL 29",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL29",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL29.json",
+       "algorithmCount": 85
+      },
+      {
+       "id": "1LLL30",
+       "name": "1LLL 30",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL30",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL30.json",
+       "algorithmCount": 129
+      },
+      {
+       "id": "1LLL31",
+       "name": "1LLL 31",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL31",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL31.json",
+       "algorithmCount": 85
+      },
+      {
+       "id": "1LLL32",
+       "name": "1LLL 32",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL32",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL32.json",
+       "algorithmCount": 95
+      },
+      {
+       "id": "1LLL33",
+       "name": "1LLL 33",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL33",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL33.json",
+       "algorithmCount": 97
+      },
+      {
+       "id": "1LLL34",
+       "name": "1LLL 34",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL34",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL34.json",
+       "algorithmCount": 96
+      },
+      {
+       "id": "1LLL35",
+       "name": "1LLL 35",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL35",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL35.json",
+       "algorithmCount": 80
+      },
+      {
+       "id": "1LLL36",
+       "name": "1LLL 36",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL36",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL36.json",
+       "algorithmCount": 79
+      },
+      {
+       "id": "1LLL37",
+       "name": "1LLL 37",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL37",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL37.json",
+       "algorithmCount": 97
+      },
+      {
+       "id": "1LLL38",
+       "name": "1LLL 38",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL38",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL38.json",
+       "algorithmCount": 83
+      },
+      {
+       "id": "1LLL39",
+       "name": "1LLL 39",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL39",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL39.json",
+       "algorithmCount": 79
+      },
+      {
+       "id": "1LLL40",
+       "name": "1LLL 40",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL40",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL40.json",
+       "algorithmCount": 81
+      },
+      {
+       "id": "1LLL41",
+       "name": "1LLL 41",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL41",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL41.json",
+       "algorithmCount": 79
+      },
+      {
+       "id": "1LLL42",
+       "name": "1LLL 42",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL42",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL42.json",
+       "algorithmCount": 87
+      },
+      {
+       "id": "1LLL43",
+       "name": "1LLL 43",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL43",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL43.json",
+       "algorithmCount": 94
+      },
+      {
+       "id": "1LLL44",
+       "name": "1LLL 44",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL44",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL44.json",
+       "algorithmCount": 94
+      },
+      {
+       "id": "1LLL45",
+       "name": "1LLL 45",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL45",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL45.json",
+       "algorithmCount": 116
+      },
+      {
+       "id": "1LLL46",
+       "name": "1LLL 46",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL46",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL46.json",
+       "algorithmCount": 93
+      },
+      {
+       "id": "1LLL47",
+       "name": "1LLL 47",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL47",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL47.json",
+       "algorithmCount": 77
+      },
+      {
+       "id": "1LLL48",
+       "name": "1LLL 48",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL48",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL48.json",
+       "algorithmCount": 82
+      },
+      {
+       "id": "1LLL49",
+       "name": "1LLL 49",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL49",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL49.json",
+       "algorithmCount": 81
+      },
+      {
+       "id": "1LLL50",
+       "name": "1LLL 50",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL50",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL50.json",
+       "algorithmCount": 75
+      },
+      {
+       "id": "1LLL51",
+       "name": "1LLL 51",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL51",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL51.json",
+       "algorithmCount": 84
+      },
+      {
+       "id": "1LLL52",
+       "name": "1LLL 52",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL52",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL52.json",
+       "algorithmCount": 84
+      },
+      {
+       "id": "1LLL53",
+       "name": "1LLL 53",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL53",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL53.json",
+       "algorithmCount": 80
+      },
+      {
+       "id": "1LLL54",
+       "name": "1LLL 54",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL54",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL54.json",
+       "algorithmCount": 86
+      },
+      {
+       "id": "1LLL55",
+       "name": "1LLL 55",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL55",
+       "caseCount": 40,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL55.json",
+       "algorithmCount": 120
+      },
+      {
+       "id": "1LLL56",
+       "name": "1LLL 56",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL56",
+       "caseCount": 40,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL56.json",
+       "algorithmCount": 102
+      },
+      {
+       "id": "1LLL57",
+       "name": "1LLL 57",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/1LLL57",
+       "caseCount": 40,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/1LLL57.json",
+       "algorithmCount": 111
+      }
+     ],
+     "algorithmCount": 4377
+    },
+    {
+     "id": "OLLCP",
+     "name": "OLLCP",
+     "description": "OLLCP or Orientation of the Last Layer and Corner Permutation is a large set that solves both OLL and the corner permutation. Following an OLLCP, you will only have EPLL. COLL is a subset of OLLCP, and is most commonly learnt as a primer to learning ZBLL",
+     "url": "https://www.speedcubedb.com/a/3x3/OLLCP",
+     "caseCount": 342,
+     "subgroupCount": 0,
+     "pageFile": null,
+     "subsets": [
+      {
+       "id": "OLLCP1",
+       "name": "OLLCP 1",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP1",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP1.json",
+       "algorithmCount": 29
+      },
+      {
+       "id": "OLLCP2",
+       "name": "OLLCP 2",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP2",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP2.json",
+       "algorithmCount": 35
+      },
+      {
+       "id": "OLLCP3",
+       "name": "OLLCP 3",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP3",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP3.json",
+       "algorithmCount": 20
+      },
+      {
+       "id": "OLLCP4",
+       "name": "OLLCP 4",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP4",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP4.json",
+       "algorithmCount": 29
+      },
+      {
+       "id": "OLLCP5",
+       "name": "OLLCP 5",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP5",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP5.json",
+       "algorithmCount": 21
+      },
+      {
+       "id": "OLLCP6",
+       "name": "OLLCP 6",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP6",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP6.json",
+       "algorithmCount": 17
+      },
+      {
+       "id": "OLLCP7",
+       "name": "OLLCP 7",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP7",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP7.json",
+       "algorithmCount": 18
+      },
+      {
+       "id": "OLLCP8",
+       "name": "OLLCP 8",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP8",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP8.json",
+       "algorithmCount": 15
+      },
+      {
+       "id": "OLLCP9",
+       "name": "OLLCP 9",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP9",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP9.json",
+       "algorithmCount": 20
+      },
+      {
+       "id": "OLLCP10",
+       "name": "OLLCP 10",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP10",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP10.json",
+       "algorithmCount": 23
+      },
+      {
+       "id": "OLLCP11",
+       "name": "OLLCP 11",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP11",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP11.json",
+       "algorithmCount": 29
+      },
+      {
+       "id": "OLLCP12",
+       "name": "OLLCP 12",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP12",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP12.json",
+       "algorithmCount": 27
+      },
+      {
+       "id": "OLLCP13",
+       "name": "OLLCP 13",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP13",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP13.json",
+       "algorithmCount": 26
+      },
+      {
+       "id": "OLLCP14",
+       "name": "OLLCP 14",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP14",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP14.json",
+       "algorithmCount": 24
+      },
+      {
+       "id": "OLLCP15",
+       "name": "OLLCP 15",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP15",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP15.json",
+       "algorithmCount": 23
+      },
+      {
+       "id": "OLLCP16",
+       "name": "OLLCP 16",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP16",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP16.json",
+       "algorithmCount": 21
+      },
+      {
+       "id": "OLLCP17",
+       "name": "OLLCP 17",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP17",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP17.json",
+       "algorithmCount": 36
+      },
+      {
+       "id": "OLLCP18",
+       "name": "OLLCP 18",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP18",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP18.json",
+       "algorithmCount": 55
+      },
+      {
+       "id": "OLLCP19",
+       "name": "OLLCP 19",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP19",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP19.json",
+       "algorithmCount": 34
+      },
+      {
+       "id": "OLLCP20",
+       "name": "OLLCP 20",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP20",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP20.json",
+       "algorithmCount": 44
+      },
+      {
+       "id": "OLLCP21",
+       "name": "OLLCP 21",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP21",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP21.json",
+       "algorithmCount": 29
+      },
+      {
+       "id": "OLLCP22",
+       "name": "OLLCP 22",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP22",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP22.json",
+       "algorithmCount": 27
+      },
+      {
+       "id": "OLLCP23",
+       "name": "OLLCP 23",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP23",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP23.json",
+       "algorithmCount": 18
+      },
+      {
+       "id": "OLLCP24",
+       "name": "OLLCP 24",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP24",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP24.json",
+       "algorithmCount": 16
+      },
+      {
+       "id": "OLLCP25",
+       "name": "OLLCP 25",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP25",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP25.json",
+       "algorithmCount": 18
+      },
+      {
+       "id": "OLLCP26",
+       "name": "OLLCP 26",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP26",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP26.json",
+       "algorithmCount": 11
+      },
+      {
+       "id": "OLLCP27",
+       "name": "OLLCP 27",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP27",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP27.json",
+       "algorithmCount": 15
+      },
+      {
+       "id": "OLLCP28",
+       "name": "OLLCP 28",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP28",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP28.json",
+       "algorithmCount": 41
+      },
+      {
+       "id": "OLLCP29",
+       "name": "OLLCP 29",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP29",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP29.json",
+       "algorithmCount": 41
+      },
+      {
+       "id": "OLLCP30",
+       "name": "OLLCP 30",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP30",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP30.json",
+       "algorithmCount": 35
+      },
+      {
+       "id": "OLLCP31",
+       "name": "OLLCP 31",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP31",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP31.json",
+       "algorithmCount": 18
+      },
+      {
+       "id": "OLLCP32",
+       "name": "OLLCP 32",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP32",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP32.json",
+       "algorithmCount": 26
+      },
+      {
+       "id": "OLLCP33",
+       "name": "OLLCP 33",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP33",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP33.json",
+       "algorithmCount": 20
+      },
+      {
+       "id": "OLLCP34",
+       "name": "OLLCP 34",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP34",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP34.json",
+       "algorithmCount": 37
+      },
+      {
+       "id": "OLLCP35",
+       "name": "OLLCP 35",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP35",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP35.json",
+       "algorithmCount": 27
+      },
+      {
+       "id": "OLLCP36",
+       "name": "OLLCP 36",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP36",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP36.json",
+       "algorithmCount": 14
+      },
+      {
+       "id": "OLLCP37",
+       "name": "OLLCP 37",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP37",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP37.json",
+       "algorithmCount": 20
+      },
+      {
+       "id": "OLLCP38",
+       "name": "OLLCP 38",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP38",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP38.json",
+       "algorithmCount": 22
+      },
+      {
+       "id": "OLLCP39",
+       "name": "OLLCP 39",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP39",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP39.json",
+       "algorithmCount": 14
+      },
+      {
+       "id": "OLLCP40",
+       "name": "OLLCP 40",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP40",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP40.json",
+       "algorithmCount": 14
+      },
+      {
+       "id": "OLLCP41",
+       "name": "OLLCP 41",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP41",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP41.json",
+       "algorithmCount": 24
+      },
+      {
+       "id": "OLLCP42",
+       "name": "OLLCP 42",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP42",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP42.json",
+       "algorithmCount": 27
+      },
+      {
+       "id": "OLLCP43",
+       "name": "OLLCP 43",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP43",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP43.json",
+       "algorithmCount": 18
+      },
+      {
+       "id": "OLLCP44",
+       "name": "OLLCP 44",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP44",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP44.json",
+       "algorithmCount": 22
+      },
+      {
+       "id": "OLLCP45",
+       "name": "OLLCP 45",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP45",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP45.json",
+       "algorithmCount": 22
+      },
+      {
+       "id": "OLLCP46",
+       "name": "OLLCP 46",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP46",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP46.json",
+       "algorithmCount": 21
+      },
+      {
+       "id": "OLLCP47",
+       "name": "OLLCP 47",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP47",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP47.json",
+       "algorithmCount": 18
+      },
+      {
+       "id": "OLLCP48",
+       "name": "OLLCP 48",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP48",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP48.json",
+       "algorithmCount": 14
+      },
+      {
+       "id": "OLLCP49",
+       "name": "OLLCP 49",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP49",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP49.json",
+       "algorithmCount": 23
+      },
+      {
+       "id": "OLLCP50",
+       "name": "OLLCP 50",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP50",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP50.json",
+       "algorithmCount": 18
+      },
+      {
+       "id": "OLLCP51",
+       "name": "OLLCP 51",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP51",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP51.json",
+       "algorithmCount": 23
+      },
+      {
+       "id": "OLLCP52",
+       "name": "OLLCP 52",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP52",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP52.json",
+       "algorithmCount": 25
+      },
+      {
+       "id": "OLLCP53",
+       "name": "OLLCP 53",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP53",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP53.json",
+       "algorithmCount": 17
+      },
+      {
+       "id": "OLLCP54",
+       "name": "OLLCP 54",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP54",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP54.json",
+       "algorithmCount": 20
+      },
+      {
+       "id": "OLLCP55",
+       "name": "OLLCP 55",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP55",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP55.json",
+       "algorithmCount": 28
+      },
+      {
+       "id": "OLLCP56",
+       "name": "OLLCP 56",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP56",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP56.json",
+       "algorithmCount": 32
+      },
+      {
+       "id": "OLLCP57",
+       "name": "OLLCP 57",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/OLLCP57",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/OLLCP57.json",
+       "algorithmCount": 29
+      }
+     ],
+     "algorithmCount": 1390
+    },
+    {
+     "id": "VLS",
+     "name": "VLS",
+     "description": "VLS or Valk Last Slot is a Last Slot Last Layer (LSLL) algorithm set, which both orients the last layer while inserting the last pair. The algorithm set is named after , who along with published and popularized the algorithem set. VLS is a superset of Winter Variation, named after who published a set that solves OLL with a solved connected pair (F2L 1).",
+     "url": "https://www.speedcubedb.com/a/3x3/VLS",
+     "caseCount": 189,
+     "subgroupCount": 0,
+     "pageFile": null,
+     "subsets": [
+      {
+       "id": "VLSUB",
+       "name": "VLS UB",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/VLSUB",
+       "caseCount": 27,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/VLSUB.json",
+       "algorithmCount": 118
+      },
+      {
+       "id": "VLSUBUL",
+       "name": "VLS UB UL",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/VLSUBUL",
+       "caseCount": 27,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/VLSUBUL.json",
+       "algorithmCount": 90
+      },
+      {
+       "id": "VLSUF",
+       "name": "VLS UF",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/VLSUF",
+       "caseCount": 27,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/VLSUF.json",
+       "algorithmCount": 121
+      },
+      {
+       "id": "VLSUFUB",
+       "name": "VLS UF UB",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/VLSUFUB",
+       "caseCount": 27,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/VLSUFUB.json",
+       "algorithmCount": 68
+      },
+      {
+       "id": "VLSUFUL",
+       "name": "VLS UF UL",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/VLSUFUL",
+       "caseCount": 27,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/VLSUFUL.json",
+       "algorithmCount": 97
+      },
+      {
+       "id": "VLSUL",
+       "name": "VLS UL",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/VLSUL",
+       "caseCount": 27,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/VLSUL.json",
+       "algorithmCount": 104
+      },
+      {
+       "id": "VLSNE",
+       "name": "VLS No Edges",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/VLSNE",
+       "caseCount": 27,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/3x3/VLSNE.json",
+       "algorithmCount": 88
+      }
+     ],
+     "algorithmCount": 686
+    },
+    {
+     "id": "ZBLL",
+     "name": "ZBLL",
+     "description": "ZBLL or Zborowski-Bruchem Last Layer is an algorithm set that aims to solve the entire last layer in a single algorithm, in the case where the edges are already oriented. Many choose to skip learning the Sune and AntiSune subsets since their OLL cases are already short and easy to execute.",
+     "url": "https://www.speedcubedb.com/a/3x3/ZBLL",
+     "caseCount": 472,
+     "subgroupCount": 0,
+     "pageFile": null,
+     "subsets": [
+      {
+       "id": "ZBLLU",
+       "name": "ZBLL U",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/ZBLLU",
+       "caseCount": 72,
+       "subgroupCount": 6,
+       "pageFile": "data/pages/3x3/ZBLLU.json",
+       "algorithmCount": 933
+      },
+      {
+       "id": "ZBLLL",
+       "name": "ZBLL L",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/ZBLLL",
+       "caseCount": 72,
+       "subgroupCount": 6,
+       "pageFile": "data/pages/3x3/ZBLLL.json",
+       "algorithmCount": 515
+      },
+      {
+       "id": "ZBLLT",
+       "name": "ZBLL T",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/ZBLLT",
+       "caseCount": 72,
+       "subgroupCount": 6,
+       "pageFile": "data/pages/3x3/ZBLLT.json",
+       "algorithmCount": 820
+      },
+      {
+       "id": "ZBLLH",
+       "name": "ZBLL H",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/ZBLLH",
+       "caseCount": 40,
+       "subgroupCount": 4,
+       "pageFile": "data/pages/3x3/ZBLLH.json",
+       "algorithmCount": 300
+      },
+      {
+       "id": "ZBLLPi",
+       "name": "ZBLL Pi",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/ZBLLPi",
+       "caseCount": 72,
+       "subgroupCount": 6,
+       "pageFile": "data/pages/3x3/ZBLLPi.json",
+       "algorithmCount": 466
+      },
+      {
+       "id": "ZBLLS",
+       "name": "ZBLL S",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/ZBLLS",
+       "caseCount": 72,
+       "subgroupCount": 6,
+       "pageFile": "data/pages/3x3/ZBLLS.json",
+       "algorithmCount": 412
+      },
+      {
+       "id": "ZBLLAS",
+       "name": "ZBLL AS",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/3x3/ZBLLAS",
+       "caseCount": 72,
+       "subgroupCount": 6,
+       "pageFile": "data/pages/3x3/ZBLLAS.json",
+       "algorithmCount": 340
+      }
+     ],
+     "algorithmCount": 3786
+    }
+   ],
+   "caseCount": 4972,
+   "algorithmCount": 19031
+  },
+  {
+   "slug": "2x2",
+   "name": "2x2",
+   "hiddenTop": [],
+   "categories": [
+    {
+     "id": "OrtegaOLL",
+     "name": "Ortega OLL",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/2x2/OrtegaOLL",
+     "caseCount": 7,
+     "subgroupCount": 0,
+     "pageFile": "data/pages/2x2/OrtegaOLL.json",
+     "subsets": [],
+     "algorithmCount": 63
+    },
+    {
+     "id": "OrtegaPBL",
+     "name": "Ortega PBL",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/2x2/OrtegaPBL",
+     "caseCount": 6,
+     "subgroupCount": 0,
+     "pageFile": "data/pages/2x2/OrtegaPBL.json",
+     "subsets": [],
+     "algorithmCount": 158
+    },
+    {
+     "id": "CLL",
+     "name": "CLL",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/2x2/CLL",
+     "caseCount": 40,
+     "subgroupCount": 7,
+     "pageFile": "data/pages/2x2/CLL.json",
+     "subsets": [],
+     "algorithmCount": 429
+    },
+    {
+     "id": "EG1",
+     "name": "EG 1",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/2x2/EG1",
+     "caseCount": 40,
+     "subgroupCount": 7,
+     "pageFile": "data/pages/2x2/EG1.json",
+     "subsets": [],
+     "algorithmCount": 177
+    },
+    {
+     "id": "EG2",
+     "name": "EG 2",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/2x2/EG2",
+     "caseCount": 40,
+     "subgroupCount": 7,
+     "pageFile": "data/pages/2x2/EG2.json",
+     "subsets": [],
+     "algorithmCount": 191
+    }
+   ],
+   "caseCount": 133,
+   "algorithmCount": 1018
+  },
+  {
+   "slug": "4x4",
+   "name": "4x4",
+   "hiddenTop": [],
+   "categories": [
+    {
+     "id": "OLLParity",
+     "name": "OLL Parity",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/4x4/OLLParity",
+     "caseCount": 3,
+     "subgroupCount": 0,
+     "pageFile": "data/pages/4x4/OLLParity.json",
+     "subsets": [],
+     "algorithmCount": 45
+    },
+    {
+     "id": "PLLParity",
+     "name": "PLL Parity",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/4x4/PLLParity",
+     "caseCount": 22,
+     "subgroupCount": 3,
+     "pageFile": "data/pages/4x4/PLLParity.json",
+     "subsets": [],
+     "algorithmCount": 139
+    }
+   ],
+   "caseCount": 25,
+   "algorithmCount": 184
+  },
+  {
+   "slug": "5x5",
+   "name": "5x5",
+   "hiddenTop": [],
+   "categories": [
+    {
+     "id": "L2E",
+     "name": "Last Two Edges",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/5x5/L2E",
+     "caseCount": 13,
+     "subgroupCount": 0,
+     "pageFile": "data/pages/5x5/L2E.json",
+     "subsets": [],
+     "algorithmCount": 37
+    },
+    {
+     "id": "L2C",
+     "name": "Last Two Centers",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/5x5/L2C",
+     "caseCount": 18,
+     "subgroupCount": 0,
+     "pageFile": "data/pages/5x5/L2C.json",
+     "subsets": [],
+     "algorithmCount": 40
+    }
+   ],
+   "caseCount": 31,
+   "algorithmCount": 77
+  },
+  {
+   "slug": "6x6",
+   "name": "6x6",
+   "hiddenTop": [],
+   "categories": [
+    {
+     "id": "6x6L2E",
+     "name": "6x6 Last Two Edges",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/6x6/6x6L2E",
+     "caseCount": 3,
+     "subgroupCount": 0,
+     "pageFile": "data/pages/6x6/6x6L2E.json",
+     "subsets": [],
+     "algorithmCount": 7
+    },
+    {
+     "id": "6x6L2C",
+     "name": "6x6 Last Two Centers",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/6x6/6x6L2C",
+     "caseCount": 33,
+     "subgroupCount": 0,
+     "pageFile": "data/pages/6x6/6x6L2C.json",
+     "subsets": [],
+     "algorithmCount": 35
+    }
+   ],
+   "caseCount": 36,
+   "algorithmCount": 42
+  },
+  {
+   "slug": "SQ1",
+   "name": "Square-1",
+   "hiddenTop": [
+    "Lin"
+   ],
+   "categories": [
+    {
+     "id": "SQ1CS",
+     "name": "Cube Shape",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/SQ1/SQ1CS",
+     "caseCount": 170,
+     "subgroupCount": 8,
+     "pageFile": "data/pages/SQ1/SQ1CS.json",
+     "subsets": [],
+     "algorithmCount": 173
+    },
+    {
+     "id": "SQ1CO",
+     "name": "Corner Orientation (CO)",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/SQ1/SQ1CO",
+     "caseCount": 7,
+     "subgroupCount": 0,
+     "pageFile": "data/pages/SQ1/SQ1CO.json",
+     "subsets": [],
+     "algorithmCount": 14
+    },
+    {
+     "id": "SQ1EO",
+     "name": "Edge Orientation (EO)",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/SQ1/SQ1EO",
+     "caseCount": 7,
+     "subgroupCount": 0,
+     "pageFile": "data/pages/SQ1/SQ1EO.json",
+     "subsets": [],
+     "algorithmCount": 10
+    },
+    {
+     "id": "SQ1CP",
+     "name": "Corner Permutation (CP)",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/SQ1/SQ1CP",
+     "caseCount": 8,
+     "subgroupCount": 0,
+     "pageFile": "data/pages/SQ1/SQ1CP.json",
+     "subsets": [],
+     "algorithmCount": 19
+    },
+    {
+     "id": "SQ1Parity",
+     "name": "SQ1 Parity",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/SQ1/SQ1Parity",
+     "caseCount": 5,
+     "subgroupCount": 0,
+     "pageFile": "data/pages/SQ1/SQ1Parity.json",
+     "subsets": [],
+     "algorithmCount": 5
+    },
+    {
+     "id": "SQ1EP",
+     "name": "Edge Permutation (EP)",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/SQ1/SQ1EP",
+     "caseCount": 49,
+     "subgroupCount": 0,
+     "pageFile": "data/pages/SQ1/SQ1EP.json",
+     "subsets": [],
+     "algorithmCount": 52
+    },
+    {
+     "id": "Lin",
+     "name": "Lin",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/SQ1/Lin",
+     "caseCount": 115,
+     "subgroupCount": 0,
+     "pageFile": null,
+     "subsets": [
+      {
+       "id": "SQ1LinPLL",
+       "name": "Lin PLL",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/SQ1/SQ1LinPLL",
+       "caseCount": 21,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/SQ1/SQ1LinPLL.json",
+       "algorithmCount": 21
+      },
+      {
+       "id": "SQ1LinParityPLL",
+       "name": "Lin Parity PLL",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/SQ1/SQ1LinParityPLL",
+       "caseCount": 22,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/SQ1/SQ1LinParityPLL.json",
+       "algorithmCount": 22
+      },
+      {
+       "id": "SQ1LinPLL1",
+       "name": "Lin PLL+1",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/SQ1/SQ1LinPLL1",
+       "caseCount": 72,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/SQ1/SQ1LinPLL1.json",
+       "algorithmCount": 72
+      }
+     ],
+     "algorithmCount": 115
+    }
+   ],
+   "caseCount": 361,
+   "algorithmCount": 388
+  },
+  {
+   "slug": "Megaminx",
+   "name": "Megaminx",
+   "hiddenTop": [
+    "MegaminxOLL",
+    "MegaminxPLL"
+   ],
+   "categories": [
+    {
+     "id": "MegaminxEO",
+     "name": "Megaminx Edge Orientation",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxEO",
+     "caseCount": 3,
+     "subgroupCount": 0,
+     "pageFile": "data/pages/Megaminx/MegaminxEO.json",
+     "subsets": [],
+     "algorithmCount": 3
+    },
+    {
+     "id": "MegaminxCO",
+     "name": "Megaminx Corner Orientation",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxCO",
+     "caseCount": 16,
+     "subgroupCount": 0,
+     "pageFile": "data/pages/Megaminx/MegaminxCO.json",
+     "subsets": [],
+     "algorithmCount": 32
+    },
+    {
+     "id": "MegaminxEP",
+     "name": "Megaminx Edge Permutation",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxEP",
+     "caseCount": 5,
+     "subgroupCount": 0,
+     "pageFile": "data/pages/Megaminx/MegaminxEP.json",
+     "subsets": [],
+     "algorithmCount": 5
+    },
+    {
+     "id": "MegaminxCP",
+     "name": "Megaminx Corner Permutation",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxCP",
+     "caseCount": 15,
+     "subgroupCount": 0,
+     "pageFile": "data/pages/Megaminx/MegaminxCP.json",
+     "subsets": [],
+     "algorithmCount": 15
+    },
+    {
+     "id": "MegaminxOLL",
+     "name": "Megaminx OLL",
+     "description": "Huge thanks to for sharing his algorithms and consulting this section and for added algorithms",
+     "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL",
+     "caseCount": 178,
+     "subgroupCount": 0,
+     "pageFile": null,
+     "subsets": [
+      {
+       "id": "MegaminxOLL1",
+       "name": "EO",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL1",
+       "caseCount": 2,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL1.json",
+       "algorithmCount": 2
+      },
+      {
+       "id": "MegaminxOLL2",
+       "name": "2 Corner CO",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL2",
+       "caseCount": 4,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL2.json",
+       "algorithmCount": 8
+      },
+      {
+       "id": "MegaminxOLL3",
+       "name": "3 Corner CO",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL3",
+       "caseCount": 4,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL3.json",
+       "algorithmCount": 8
+      },
+      {
+       "id": "MegaminxOLL4",
+       "name": "4 Corner CO",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL4",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL4.json",
+       "algorithmCount": 10
+      },
+      {
+       "id": "MegaminxOLL5",
+       "name": "5 Corner CO",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL5",
+       "caseCount": 2,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL5.json",
+       "algorithmCount": 4
+      },
+      {
+       "id": "MegaminxOLL6",
+       "name": "Anchor Shapes",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL6",
+       "caseCount": 2,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL6.json",
+       "algorithmCount": 2
+      },
+      {
+       "id": "MegaminxOLL7",
+       "name": "T Shapes",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL7",
+       "caseCount": 2,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL7.json",
+       "algorithmCount": 3
+      },
+      {
+       "id": "MegaminxOLL8",
+       "name": "C Shapes",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL8",
+       "caseCount": 4,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL8.json",
+       "algorithmCount": 6
+      },
+      {
+       "id": "MegaminxOLL9",
+       "name": "S Shapes",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL9",
+       "caseCount": 4,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL9.json",
+       "algorithmCount": 4
+      },
+      {
+       "id": "MegaminxOLL10",
+       "name": "Pi Shapes",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL10",
+       "caseCount": 4,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL10.json",
+       "algorithmCount": 4
+      },
+      {
+       "id": "MegaminxOLL11",
+       "name": "Y Shapes",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL11",
+       "caseCount": 4,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL11.json",
+       "algorithmCount": 6
+      },
+      {
+       "id": "MegaminxOLL12",
+       "name": "Hammerhead Shapes",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL12",
+       "caseCount": 2,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL12.json",
+       "algorithmCount": 3
+      },
+      {
+       "id": "MegaminxOLL13",
+       "name": "W Shapes",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL13",
+       "caseCount": 2,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL13.json",
+       "algorithmCount": 3
+      },
+      {
+       "id": "MegaminxOLL14",
+       "name": "Duckhead Shapes",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL14",
+       "caseCount": 4,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL14.json",
+       "algorithmCount": 5
+      },
+      {
+       "id": "MegaminxOLL15",
+       "name": "Megaphone Shapes",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL15",
+       "caseCount": 4,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL15.json",
+       "algorithmCount": 7
+      },
+      {
+       "id": "MegaminxOLL16",
+       "name": "Claw Shapes",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL16",
+       "caseCount": 4,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL16.json",
+       "algorithmCount": 6
+      },
+      {
+       "id": "MegaminxOLL17",
+       "name": "Rabbit Shapes",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL17",
+       "caseCount": 4,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL17.json",
+       "algorithmCount": 8
+      },
+      {
+       "id": "MegaminxOLL18",
+       "name": "Long Block",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL18",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL18.json",
+       "algorithmCount": 7
+      },
+      {
+       "id": "MegaminxOLL19",
+       "name": "Fox Head Shapes",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL19",
+       "caseCount": 12,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL19.json",
+       "algorithmCount": 18
+      },
+      {
+       "id": "MegaminxOLL20",
+       "name": "Scorpion Shapes",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL20",
+       "caseCount": 12,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL20.json",
+       "algorithmCount": 18
+      },
+      {
+       "id": "MegaminxOLL21",
+       "name": "Line Shapes",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL21",
+       "caseCount": 10,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL21.json",
+       "algorithmCount": 14
+      },
+      {
+       "id": "MegaminxOLL22",
+       "name": "Flower Shapes",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL22",
+       "caseCount": 2,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL22.json",
+       "algorithmCount": 2
+      },
+      {
+       "id": "MegaminxOLL23",
+       "name": "Chandelier shapes",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL23",
+       "caseCount": 2,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL23.json",
+       "algorithmCount": 2
+      },
+      {
+       "id": "MegaminxOLL24",
+       "name": "P Shapes",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL24",
+       "caseCount": 4,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL24.json",
+       "algorithmCount": 7
+      },
+      {
+       "id": "MegaminxOLL25",
+       "name": "E Shapes",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL25",
+       "caseCount": 4,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL25.json",
+       "algorithmCount": 6
+      },
+      {
+       "id": "MegaminxOLL26",
+       "name": "Sprinter Shapes",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL26",
+       "caseCount": 4,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL26.json",
+       "algorithmCount": 6
+      },
+      {
+       "id": "MegaminxOLL27",
+       "name": "Eagle Shapes",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL27",
+       "caseCount": 4,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL27.json",
+       "algorithmCount": 6
+      },
+      {
+       "id": "MegaminxOLL28",
+       "name": "Big Block",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL28",
+       "caseCount": 2,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL28.json",
+       "algorithmCount": 2
+      },
+      {
+       "id": "MegaminxOLL29",
+       "name": "Lobster Shapes",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL29",
+       "caseCount": 2,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL29.json",
+       "algorithmCount": 3
+      },
+      {
+       "id": "MegaminxOLL30",
+       "name": "Lightning Shapes",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL30",
+       "caseCount": 4,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL30.json",
+       "algorithmCount": 4
+      },
+      {
+       "id": "MegaminxOLL31",
+       "name": "Cobra Shapes",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL31",
+       "caseCount": 4,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL31.json",
+       "algorithmCount": 4
+      },
+      {
+       "id": "MegaminxOLL32",
+       "name": "Hand Shapes",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL32",
+       "caseCount": 4,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL32.json",
+       "algorithmCount": 5
+      },
+      {
+       "id": "MegaminxOLL33",
+       "name": "Magic Lamp Shapes",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL33",
+       "caseCount": 4,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL33.json",
+       "algorithmCount": 4
+      },
+      {
+       "id": "MegaminxOLL34",
+       "name": "Human Shapes",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL34",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL34.json",
+       "algorithmCount": 7
+      },
+      {
+       "id": "MegaminxOLL35",
+       "name": "Axe Shapes",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL35",
+       "caseCount": 12,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL35.json",
+       "algorithmCount": 15
+      },
+      {
+       "id": "MegaminxOLL36",
+       "name": "Parrot Shapes",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL36",
+       "caseCount": 12,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL36.json",
+       "algorithmCount": 19
+      },
+      {
+       "id": "MegaminxOLL37",
+       "name": "L Shapes",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL37",
+       "caseCount": 10,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxOLL37.json",
+       "algorithmCount": 16
+      }
+     ],
+     "algorithmCount": 254
+    },
+    {
+     "id": "MegaminxPLL",
+     "name": "Megaminx PLL",
+     "description": "Huge thanks to for sharing his algorithms and consulting this section and for added algorithms",
+     "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLL",
+     "caseCount": 151,
+     "subgroupCount": 0,
+     "pageFile": null,
+     "subsets": [
+      {
+       "id": "MegaminxPLLA",
+       "name": "3 corner CP",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLA",
+       "caseCount": 4,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxPLLA.json",
+       "algorithmCount": 5
+      },
+      {
+       "id": "MegaminxPLLB",
+       "name": "Double R block",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLB",
+       "caseCount": 4,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxPLLB.json",
+       "algorithmCount": 6
+      },
+      {
+       "id": "MegaminxPLLC",
+       "name": "2 2x1s touching",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLC",
+       "caseCount": 12,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxPLLC.json",
+       "algorithmCount": 20
+      },
+      {
+       "id": "MegaminxPLLD",
+       "name": "3x1 and 2x2",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLD",
+       "caseCount": 2,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxPLLD.json",
+       "algorithmCount": 2
+      },
+      {
+       "id": "MegaminxPLLE",
+       "name": "4 corner CP",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLE",
+       "caseCount": 3,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxPLLE.json",
+       "algorithmCount": 5
+      },
+      {
+       "id": "MegaminxPLLF",
+       "name": "3x1 and 2x1s",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLF",
+       "caseCount": 10,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxPLLF.json",
+       "algorithmCount": 10
+      },
+      {
+       "id": "MegaminxPLLG",
+       "name": "2x1 and headlights",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLG",
+       "caseCount": 4,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxPLLG.json",
+       "algorithmCount": 5
+      },
+      {
+       "id": "MegaminxPLLH",
+       "name": "5 piece EP/CP",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLH",
+       "caseCount": 4,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxPLLH.json",
+       "algorithmCount": 8
+      },
+      {
+       "id": "MegaminxPLLI",
+       "name": "2x1",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLI",
+       "caseCount": 12,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxPLLI.json",
+       "algorithmCount": 17
+      },
+      {
+       "id": "MegaminxPLLJ",
+       "name": "J Block",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLJ",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxPLLJ.json",
+       "algorithmCount": 9
+      },
+      {
+       "id": "MegaminxPLLK",
+       "name": "5 corner CP",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLK",
+       "caseCount": 4,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxPLLK.json",
+       "algorithmCount": 4
+      },
+      {
+       "id": "MegaminxPLLL",
+       "name": "Double headlights, no blocks",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLL",
+       "caseCount": 10,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxPLLL.json",
+       "algorithmCount": 14
+      },
+      {
+       "id": "MegaminxPLLM",
+       "name": "2 3x1s",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLM",
+       "caseCount": 1,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxPLLM.json",
+       "algorithmCount": 2
+      },
+      {
+       "id": "MegaminxPLLN",
+       "name": "5 2x1s",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLN",
+       "caseCount": 4,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxPLLN.json",
+       "algorithmCount": 6
+      },
+      {
+       "id": "MegaminxPLLO",
+       "name": "Skip",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLO",
+       "caseCount": 0,
+       "subgroupCount": 0,
+       "pageFile": null
+      },
+      {
+       "id": "MegaminxPLLP",
+       "name": "R Block",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLP",
+       "caseCount": 8,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxPLLP.json",
+       "algorithmCount": 9
+      },
+      {
+       "id": "MegaminxPLLQ",
+       "name": "5 edge EP",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLQ",
+       "caseCount": 4,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxPLLQ.json",
+       "algorithmCount": 5
+      },
+      {
+       "id": "MegaminxPLLR",
+       "name": "R block and 2x1",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLR",
+       "caseCount": 8,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxPLLR.json",
+       "algorithmCount": 8
+      },
+      {
+       "id": "MegaminxPLLS",
+       "name": "2 2x1s, not touching",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLS",
+       "caseCount": 12,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxPLLS.json",
+       "algorithmCount": 14
+      },
+      {
+       "id": "MegaminxPLLT",
+       "name": "2,3 or 4 2x1s in these patterns",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLT",
+       "caseCount": 7,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxPLLT.json",
+       "algorithmCount": 11
+      },
+      {
+       "id": "MegaminxPLLU",
+       "name": "3 edge EP",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLU",
+       "caseCount": 4,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxPLLU.json",
+       "algorithmCount": 4
+      },
+      {
+       "id": "MegaminxPLLV",
+       "name": "2x2 and 2x1",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLV",
+       "caseCount": 8,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxPLLV.json",
+       "algorithmCount": 10
+      },
+      {
+       "id": "MegaminxPLLW",
+       "name": "2 2x2s",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLW",
+       "caseCount": 1,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxPLLW.json",
+       "algorithmCount": 1
+      },
+      {
+       "id": "MegaminxPLLX",
+       "name": "No blocks or headlights",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLX",
+       "caseCount": 10,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxPLLX.json",
+       "algorithmCount": 15
+      },
+      {
+       "id": "MegaminxPLLY",
+       "name": "2 2x1s in Y pattern and other stuff",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLY",
+       "caseCount": 6,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxPLLY.json",
+       "algorithmCount": 10
+      },
+      {
+       "id": "MegaminxPLLZ",
+       "name": "4 edge EP",
+       "description": "",
+       "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLZ",
+       "caseCount": 3,
+       "subgroupCount": 0,
+       "pageFile": "data/pages/Megaminx/MegaminxPLLZ.json",
+       "algorithmCount": 3
+      }
+     ],
+     "algorithmCount": 203
+    }
+   ],
+   "caseCount": 368,
+   "algorithmCount": 512
+  },
+  {
+   "slug": "Pyraminx",
+   "name": "Pyraminx",
+   "hiddenTop": [],
+   "categories": [
+    {
+     "id": "L3E",
+     "name": "Last Layer",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/Pyraminx/L3E",
+     "caseCount": 5,
+     "subgroupCount": 0,
+     "pageFile": "data/pages/Pyraminx/L3E.json",
+     "subsets": [],
+     "algorithmCount": 16
+    },
+    {
+     "id": "L4E",
+     "name": "Last 4 Edges",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/Pyraminx/L4E",
+     "caseCount": 37,
+     "subgroupCount": 7,
+     "pageFile": "data/pages/Pyraminx/L4E.json",
+     "subsets": [],
+     "algorithmCount": 186
+    }
+   ],
+   "caseCount": 42,
+   "algorithmCount": 202
+  },
+  {
+   "slug": "Skewb",
+   "name": "Skewb",
+   "hiddenTop": [],
+   "categories": [
+    {
+     "id": "SarahsAdvanced",
+     "name": "Sarah's Advanced",
+     "description": "",
+     "url": "https://www.speedcubedb.com/a/Skewb/SarahsAdvanced",
+     "caseCount": 131,
+     "subgroupCount": 20,
+     "pageFile": "data/pages/Skewb/SarahsAdvanced.json",
+     "subsets": [],
+     "algorithmCount": 493
+    }
+   ],
+   "caseCount": 131,
+   "algorithmCount": 493
+  }
+ ],
+ "caseCount": 6099,
+ "algorithmCount": 21947,
+ "normalizedAt": "2026-12-05T22:56:48.814Z"
+}

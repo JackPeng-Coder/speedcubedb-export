@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "Megaminx",
+  "name": "Megaminx"
+ },
+ "category": {
+  "id": "MegaminxPLL",
+  "name": "MegaminxPLL"
+ },
+ "subset": {
+  "id": "MegaminxPLLW",
+  "name": "2 2x2s"
+ },
+ "pageId": "MegaminxPLLW",
+ "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLW",
+ "name": "2 2x2s",
+ "description": "Huge thanks to for sharing his algorithms and consulting this section and for added algorithms",
+ "scrapedAt": "2026-12-05T22:53:27.986Z",
+ "statistics": {
+  "cases": 1,
+  "subgroups": 1,
+  "algorithms": 1
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "W",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLW/W",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R' U2' R' U2 R U2 R U' R2' U2 R2 U2 R' U R",
+       "votes": 0,
+       "etm": 15,
+       "stm": 15,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLW/001_W.png"
+     }
+    }
+   ]
+  }
+ ]
+}

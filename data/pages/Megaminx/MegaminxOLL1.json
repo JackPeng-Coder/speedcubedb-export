@@ -1,0 +1,75 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "Megaminx",
+  "name": "Megaminx"
+ },
+ "category": {
+  "id": "MegaminxOLL",
+  "name": "MegaminxOLL"
+ },
+ "subset": {
+  "id": "MegaminxOLL1",
+  "name": "EO"
+ },
+ "pageId": "MegaminxOLL1",
+ "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxOLL1",
+ "name": "EO",
+ "description": "Huge thanks to for sharing his algorithms and consulting this section and for added algorithms",
+ "scrapedAt": "2026-12-05T22:49:40.941Z",
+ "statistics": {
+  "cases": 2,
+  "subgroups": 1,
+  "algorithms": 2
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "1A",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL1/1A",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "L R U R' U' R' F R F' L'",
+       "votes": 15,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "4GEN (R U L F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL1/001_1A.png"
+     }
+    },
+    {
+     "index": 1,
+     "name": "1B",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxOLL1/1B",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "L F R' F' R U R U' R' L'",
+       "votes": 3,
+       "etm": 9,
+       "stm": 9,
+       "faceMoves": "4GEN (R U L F)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxOLL1/002_1B.png"
+     }
+    }
+   ]
+  }
+ ]
+}

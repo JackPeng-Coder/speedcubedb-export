@@ -1,0 +1,112 @@
+{
+ "schemaVersion": 1,
+ "source": "https://www.speedcubedb.com",
+ "puzzle": {
+  "slug": "Megaminx",
+  "name": "Megaminx"
+ },
+ "category": {
+  "id": "MegaminxPLL",
+  "name": "MegaminxPLL"
+ },
+ "subset": {
+  "id": "MegaminxPLLE",
+  "name": "4 corner CP"
+ },
+ "pageId": "MegaminxPLLE",
+ "url": "https://www.speedcubedb.com/a/Megaminx/MegaminxPLLE",
+ "name": "4 corner CP",
+ "description": "Huge thanks to for sharing his algorithms and consulting this section and for added algorithms",
+ "scrapedAt": "2026-12-05T22:51:37.988Z",
+ "statistics": {
+  "cases": 3,
+  "subgroups": 1,
+  "algorithms": 5
+ },
+ "subgroups": [
+  {
+   "name": "",
+   "cases": [
+    {
+     "index": 0,
+     "name": "E1",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLE/E1",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "R U R' U R' U' R F' R U R' U' R' F R2 U' R2' U R",
+       "votes": 3,
+       "etm": 18,
+       "stm": 18,
+       "faceMoves": "3GEN (R U F)",
+       "order": 0
+      },
+      {
+       "alg": "y2 R' U' R' DR' R U' R' DR R U R' DR' R U R' DR R2",
+       "votes": 0,
+       "etm": 16,
+       "stm": 16,
+       "faceMoves": "2GEN (R U)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLE/001_E1.png"
+     }
+    },
+    {
+     "index": 1,
+     "name": "E2",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLE/E2",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "x' R U' R' dR R U R' dR' R U R' dR R U' R' dR' x",
+       "votes": 2,
+       "etm": 17,
+       "stm": 16,
+       "faceMoves": "2GEN (R U)",
+       "order": 0
+      },
+      {
+       "alg": "y' R2 U R' U' y R U R' U' R U R' U' R U R' F U' F2'",
+       "votes": 2,
+       "etm": 18,
+       "stm": 17,
+       "faceMoves": "3GEN (R U F)",
+       "order": 1
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLE/002_E2.png"
+     }
+    },
+    {
+     "index": 2,
+     "name": "E3",
+     "subgroup": "",
+     "href": "a/Megaminx/MegaminxPLLE/E3",
+     "standard": "",
+     "algorithms": [
+      {
+       "alg": "L' R U2 R' U' R U R' U' R U R' U' R U' R' L",
+       "votes": 2,
+       "etm": 16,
+       "stm": 16,
+       "faceMoves": "3GEN (R U L)",
+       "order": 0
+      }
+     ],
+     "image": {
+      "type": "png",
+      "path": "images/Megaminx/MegaminxPLLE/003_E3.png"
+     }
+    }
+   ]
+  }
+ ]
+}
