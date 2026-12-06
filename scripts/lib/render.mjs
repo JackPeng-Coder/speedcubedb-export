@@ -163,6 +163,12 @@ function headingTag(level) {
   return `h${Math.min(6, Math.max(1, level))}`;
 }
 
+function volumeIntro(volume) {
+  const text = (volume.category.description || volume.pages.find((page) => page.description)?.description || '').trim();
+  if (!text || /^Huge thanks/i.test(text)) return '';
+  return `<p class="volume-intro">${esc(text.slice(0, 700))}</p>`;
+}
+
 export function pageTitle(page) {
   let name = page.name || '';
   const id = page.subset?.id || '';
@@ -173,7 +179,7 @@ export function pageTitle(page) {
   return name;
 }
 
-export function renderSection(page, { level = 2, formulaCount = 4, index = 1, id = '', hideTitle = false, showDescription = true } = {}) {
+export function renderSection(page, { level = 2, formulaCount = 4, index = 1, id = '', hideTitle = false } = {}) {
   const groups = page.subgroups || [];
   const caseCount = groups.reduce((sum, group) => sum + group.cases.length, 0);
   const shownGroups = groups
@@ -186,9 +192,6 @@ export function renderSection(page, { level = 2, formulaCount = 4, index = 1, id
   out.push(`<div class="section${orientationMode ? ' orientation-section' : ''}${puzzleClass}" id="${esc(id)}">`);
   if (!hideTitle) {
     out.push(`<${headingTag(level)} class="section-title"><span class="section-no" data-no="${String(index).padStart(2, '0')}"></span>${esc(pageTitle(page))}<span class="section-count" data-count="${caseCount}"></span></${headingTag(level)}>`);
-  }
-  if (showDescription && page.description && !/^Huge thanks/i.test(page.description)) {
-    out.push(`<p class="section-desc">${esc(page.description.slice(0, 420))}</p>`);
   }
   out.push(`<div class="section-meta">来源：<a href="${esc(page.url)}">${esc(page.url.replace(/^https?:\/\//, ''))}</a></div>`);
 
@@ -336,9 +339,9 @@ export function renderDocument({ volumes, title, subtitle, mode = 'split', formu
       }
       if (pageOpen) body.push(pageBreak());
       body.push(`<div class="volume-head puzzle-${esc(volume.puzzle.slug)}" id="vol-${esc(volume.key)}"><h2>${esc(volume.title)}</h2><div>${volume.caseCount.toLocaleString('en-US')} case · ${volume.pages.length} 个章节</div></div>`);
+      body.push(volumeIntro(volume));
       pageOpen = true;
       const hasSubsets = Boolean(volume.category.subsets?.length);
-      const seenDescriptions = new Set();
       let index = 0;
       for (const page of volume.pages) {
         index++;
@@ -347,16 +350,12 @@ export function renderDocument({ volumes, title, subtitle, mode = 'split', formu
           body.push(pageBreak());
           pageOpen = false;
         }
-        const description = (page.description || '').trim();
-        const showDescription = !description || !seenDescriptions.has(description);
-        if (description) seenDescriptions.add(description);
         body.push(renderSection(page, {
           level: hasSubsets ? 3 : 2,
           formulaCount,
           index,
           id: `sec-${volume.key}-${index}`,
           hideTitle: !hasSubsets && index === 1,
-          showDescription,
         }));
         pageOpen = true;
       }
@@ -380,9 +379,9 @@ export function renderDocument({ volumes, title, subtitle, mode = 'split', formu
         }));
     }
     if (entries.length > 1) body.push(renderToc({ entries }));
+    body.push(volumeIntro(volume));
     let index = 0;
     let pageOpen = false;
-    const seenDescriptions = new Set();
     for (const page of volume.pages) {
       index++;
       const pageCases = (page.subgroups || []).reduce((sum, group) => sum + group.cases.length, 0);
@@ -390,10 +389,7 @@ export function renderDocument({ volumes, title, subtitle, mode = 'split', formu
         body.push(pageBreak());
         pageOpen = false;
       }
-      const description = (page.description || '').trim();
-      const showDescription = !description || !seenDescriptions.has(description);
-      if (description) seenDescriptions.add(description);
-      body.push(renderSection(page, { level: 1, formulaCount, index, id: `sec-${volume.key}-${index}`, showDescription }));
+      body.push(renderSection(page, { level: 1, formulaCount, index, id: `sec-${volume.key}-${index}` }));
       pageOpen = true;
     }
   }
@@ -490,6 +486,7 @@ a { color: var(--accent, #0e6e64); text-decoration: none; }
 .section-no::after { content: attr(data-no); }
 .section-count { margin-left: auto; padding: 0; background: transparent; font-family: var(--font-mono); font-size: 7.2pt; color: #667085; font-weight: 400; white-space: nowrap; }
 .section-count::after { content: attr(data-count) " cases"; }
+.volume-intro { margin: 0 0 4mm; max-width: 168mm; color: #475467; font-size: 8.9pt; line-height: 1.55; }
 .section-desc { margin: 0 0 1.5mm; color: #445a54; font-size: 8.8pt; }
 .section-meta { font-family: "Cascadia Mono", Consolas, monospace; font-size: 7pt; color: #80938e; margin-bottom: 2.5mm; }
 .group-title { font-family: var(--font-display); font-size: 10.5pt; font-weight: 600; margin: 5mm 0 1.5mm; color: var(--secondary, #1d4ed8); padding-bottom: 1mm; break-after: avoid; display: flex; align-items: center; gap: 2mm; }
