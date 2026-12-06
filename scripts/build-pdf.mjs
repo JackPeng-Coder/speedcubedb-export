@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import readline from 'node:readline/promises';
 import { PDFDocument, PDFHexString, PDFName, rgb } from 'pdf-lib';
+import * as pdfjs from 'pdfjs-dist/legacy/build/pdf.mjs';
 import { launchBrowser } from './lib/browser.mjs';
 import {
   flattenCaseCount, pagesForCategory, pdfHeaderFooter, renderDocument, statsForPages,
@@ -227,6 +228,34 @@ if (dryRun) {
 
 ensureDir(outDir);
 
+async function outlinePageMap(file) {
+  const doc = await pdfjs.getDocument({ data: new Uint8Array(fs.readFileSync(file)), disableWorker: true }).promise;
+  const refToPage = new Map();
+  for (let pageNumber = 1; pageNumber <= doc.numPages; pageNumber++) {
+    const page = await doc.getPage(pageNumber);
+    if (page.ref?.num) refToPage.set(page.ref.num, pageNumber);
+  }
+  const outline = await doc.getOutline();
+  const map = new Map();
+  async function walk(items) {
+    for (const item of items || []) {
+      let page = null;
+      try {
+        let destination = item.dest;
+        if (typeof destination === 'string') destination = await doc.getDestination(destination);
+        const ref = Array.isArray(destination) ? destination[0] : null;
+        if (ref?.num) page = refToPage.get(ref.num) ?? null;
+      } catch {
+        page = null;
+      }
+      if (item.title && page && !map.has(item.title)) map.set(item.title, page);
+      if (item.items?.length) await walk(item.items);
+    }
+  }
+  await walk(outline);
+  return map;
+}
+
 async function generate(html, file, title) {
   const browser = await launchBrowser();
   let page;
@@ -236,7 +265,7 @@ async function generate(html, file, title) {
     page.setDefaultTimeout(900000);
     await page.setContent(html, { waitUntil: 'load', timeout: 900000 });
     await page.waitForTimeout(300);
-    const { headerTemplate, footerTemplate } = pdfHeaderFooter(title);
+    const { headerTemplate, footerTemplate } = pdfHeaderFooter();
     await page.pdf({
       path: file,
       format: 'A4',
@@ -349,7 +378,7 @@ try {
       n++;
       const file = path.join(outDir, volume.puzzle.slug, `${volume.category.id}.pdf`);
       ensureDir(path.dirname(file));
-      const html = renderDocument({
+      const base = {
         volumes: [volume],
         title: volume.title,
         subtitle: `${volume.puzzle.name} · ${volume.pages.length} 个章节 · ${volume.caseCount} 个 case`,
@@ -357,7 +386,15 @@ try {
         formulaCount,
         generatedAt: index.generatedAt,
         note: `本册收录 ${volume.caseCount} 个 case。每个 case 直接列出前 ${formulaCount} 条公式（F2L / Advanced F2L 每个方向各列最多 ${formulaCount} 条）；完整备选公式保存在 data/ JSON 中。`,
-      });
+      };
+      let html = renderDocument(base);
+      if (volume.pages.length > 1) {
+        const measure = path.join(outDir, '.toc-measure.pdf');
+        await generate(html, measure, `${volume.puzzle.name} · ${volume.title}`);
+        const pageMap = await outlinePageMap(measure);
+        fs.unlinkSync(measure);
+        html = renderDocument({ ...base, pageMap });
+      }
       if (preview && n === 1) await previewHtml(html, path.join(ROOT, 'tmp', 'preview.png'));
       console.log(`[${n}/${volumes.length}] ${volume.puzzle.name} / ${volume.category.name} ...`);
       const result = await generate(html, file, `${volume.puzzle.name} · ${volume.title}`);
@@ -380,7 +417,7 @@ try {
 
   if ((mode === 'combined' || mode === 'both') && combinedVolumes.length) {
     const file = path.join(outDir, 'SpeedCubeDB-Complete.pdf');
-    const html = renderDocument({
+    const base = {
       volumes: combinedVolumes,
       title: 'SpeedCubeDB 公式全集',
       subtitle: `${new Set(combinedVolumes.map((volume) => volume.puzzle.slug)).size} 个魔方项目 · ${combinedCases.toLocaleString('en-US')} 个 case · 不含 1LLL`,
@@ -388,7 +425,13 @@ try {
       formulaCount,
       generatedAt: index.generatedAt,
       note: `合并版收录 ${combinedCases.toLocaleString('en-US')} 个 case，按要求排除 1LLL（1LLL 单独成册）。每个 case 直接列出公式（F2L / Advanced F2L 每个方向各列最多 ${formulaCount} 条）；完整备选公式保存在 data/ JSON 中。`,
-    });
+    };
+    let html = renderDocument(base);
+    const measure = path.join(outDir, '.toc-measure.pdf');
+    await generate(html, measure, 'SpeedCubeDB · Complete');
+    const pageMap = await outlinePageMap(measure);
+    fs.unlinkSync(measure);
+    html = renderDocument({ ...base, pageMap });
     console.log(`\n生成合并版 SpeedCubeDB-Complete.pdf（不含 1LLL）...`);
     const result = await generate(html, file, 'SpeedCubeDB · Complete');
     manifest.combined = {

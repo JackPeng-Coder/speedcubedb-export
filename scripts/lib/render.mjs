@@ -181,7 +181,6 @@ export function pageTitle(page) {
 
 export function renderSection(page, { level = 2, formulaCount = 4, index = 1, id = '', hideTitle = false } = {}) {
   const groups = page.subgroups || [];
-  const caseCount = groups.reduce((sum, group) => sum + group.cases.length, 0);
   const shownGroups = groups
     .map((group, groupIndex) => ({ group, groupIndex }))
     .filter(({ group }) => group.cases.length);
@@ -191,14 +190,13 @@ export function renderSection(page, { level = 2, formulaCount = 4, index = 1, id
   const out = [];
   out.push(`<div class="section${orientationMode ? ' orientation-section' : ''}${puzzleClass}" id="${esc(id)}">`);
   if (!hideTitle) {
-    out.push(`<${headingTag(level)} class="section-title"><span class="section-no" data-no="${String(index).padStart(2, '0')}"></span>${esc(pageTitle(page))}<span class="section-count" data-count="${caseCount}"></span></${headingTag(level)}>`);
+    out.push(`<${headingTag(level)} class="section-title"><span class="section-no" data-no="${String(index).padStart(2, '0')}"></span>${esc(pageTitle(page))}</${headingTag(level)}>`);
   }
-  out.push(`<div class="section-meta">来源：<a href="${esc(page.url)}">${esc(page.url.replace(/^https?:\/\//, ''))}</a></div>`);
 
   const showGroupHeadings = shownGroups.length > 1 || Boolean(shownGroups[0]?.group.name);
   shownGroups.forEach(({ group, groupIndex }) => {
     if (showGroupHeadings) {
-      out.push(`<${headingTag(level + 1)} class="group-title" id="${esc(id)}-g${groupIndex + 1}">${esc(group.name || '其他')}<span data-count="${group.cases.length}"></span></${headingTag(level + 1)}>`);
+      out.push(`<${headingTag(level + 1)} class="group-title" id="${esc(id)}-g${groupIndex + 1}">${esc(group.name || '其他')}</${headingTag(level + 1)}>`);
     }
     if (orientationMode) {
       out.push('<div class="cases">');
@@ -246,7 +244,7 @@ function coverNumber(value, label) {
   return `<div class="cover-number"><div class="cn-value">${esc(text)}</div><div class="cn-label">${esc(label)}</div></div>`;
 }
 
-function renderCover({ title, stats, eyebrow }) {
+function renderCover({ title, stats }) {
   const isCombined = title.includes('SpeedCubeDB');
   const mainTitle = isCombined ? '公式全集' : title;
   const numbers = isCombined
@@ -259,26 +257,23 @@ function renderCover({ title, stats, eyebrow }) {
     <div class="cover-brand">SpeedCubeDB</div>
   </div>
   <div class="cover-hero">
-    <div class="cover-eyebrow">${esc(eyebrow || (isCombined ? `${stats.volumes} VOLUMES` : ''))}</div>
     <div class="${coverTitleClass(mainTitle)}">${esc(mainTitle)}</div>
   </div>
   <div class="cover-numbers">
     ${numbers.map(([value, label]) => coverNumber(value, label)).join('')}
   </div>
-  <div class="cover-foot">
-    <span>speedcubedb.com</span>
-    <span>Gil Zussman</span>
-  </div>
 </section>`;
 }
 
-function renderToc({ entries, title = '目录' }) {
-  const out = ['<section class="toc">', `<div class="toc-title">${esc(title)}</div>`, '<div class="toc-note">点击条目可跳转；PDF 阅读器的书签栏按层级展开。</div>', '<ol class="toc-list">'];
+function renderToc({ entries, title = '目录', pageMap = null }) {
+  const wide = entries.filter((entry) => entry.kind !== 'group').length > 12;
+  const out = ['<section class="toc">', `<div class="toc-title">${esc(title)}</div>`, `<ol class="toc-list${wide ? ' toc-wide' : ''}">`];
   for (const entry of entries) {
     if (entry.kind === 'group') {
-      out.push(`<li class="toc-group${entry.slug ? ` puzzle-${entry.slug}` : ''}">${esc(entry.name)}<span>${entry.count} case${entry.count === 1 ? '' : 's'}</span></li>`);
+      out.push(`<li class="toc-group${entry.slug ? ` puzzle-${entry.slug}` : ''}">${esc(entry.name)}</li>`);
     } else {
-      out.push(`<li class="toc-item toc-level-${entry.level || 1}"><a href="#${esc(entry.id)}">${esc(entry.name)}</a><span>${entry.count} case${entry.count === 1 ? '' : 's'}</span></li>`);
+      const page = pageMap?.get(entry.name);
+      out.push(`<li class="toc-item toc-level-${entry.level || 1}"><a href="#${esc(entry.id)}">${esc(entry.name)}</a><span class="toc-page">${page ?? ''}</span></li>`);
     }
   }
   out.push('</ol>', '</section>');
@@ -294,7 +289,7 @@ function sectionEntriesForVolume(volume, level = 2) {
   }));
 }
 
-export function renderDocument({ volumes, title, subtitle, mode = 'split', formulaCount = 4, generatedAt, note }) {
+export function renderDocument({ volumes, title, subtitle, mode = 'split', formulaCount = 4, generatedAt, note, pageMap = null }) {
   const allStats = statsForPages(volumes.flatMap((volume) => volume.pages));
   const sections = volumes.reduce((sum, volume) => sum + volume.pages.length, 0);
   const stats = { ...allStats, sections, volumes: volumes.length };
@@ -302,8 +297,7 @@ export function renderDocument({ volumes, title, subtitle, mode = 'split', formu
   const body = [];
   const pageBreak = () => '<div class="section-break"></div>';
   if (mode === 'combined') {
-    const puzzleCount = new Set(volumes.map((volume) => volume.puzzle.slug)).size;
-    body.push(renderCover({ title, stats, eyebrow: `${puzzleCount} ${puzzleCount === 1 ? 'PUZZLE' : 'PUZZLES'}` }));
+    body.push(renderCover({ title, stats }));
     const puzzleStats = new Map();
     for (const volume of volumes) {
       const current = puzzleStats.get(volume.puzzle.slug) || { caseCount: 0, categories: new Set() };
@@ -325,7 +319,7 @@ export function renderDocument({ volumes, title, subtitle, mode = 'split', formu
         level: 1,
       });
     }
-    body.push(renderToc({ entries, title: '总目录' }));
+    body.push(renderToc({ entries, title: '总目录', pageMap }));
 
     let puzzle = null;
     let pageOpen = false;
@@ -334,11 +328,11 @@ export function renderDocument({ volumes, title, subtitle, mode = 'split', formu
         if (pageOpen) body.push(pageBreak());
         puzzle = volume.puzzle;
         const statsForPuzzle = puzzleStats.get(puzzle.slug);
-        body.push(`<div class="puzzle-divider puzzle-${esc(puzzle.slug)}" id="puzzle-${esc(puzzle.slug)}"><h1>${esc(puzzle.name)}</h1><div>${esc(statsForPuzzle.categories.size)} 个套系 · ${statsForPuzzle.caseCount.toLocaleString('en-US')} 个 case</div></div>`);
+        body.push(`<div class="puzzle-divider puzzle-${esc(puzzle.slug)}" id="puzzle-${esc(puzzle.slug)}"><h1>${esc(puzzle.name)}</h1></div>`);
         pageOpen = false;
       }
       if (pageOpen) body.push(pageBreak());
-      body.push(`<div class="volume-head puzzle-${esc(volume.puzzle.slug)}" id="vol-${esc(volume.key)}"><h2>${esc(volume.title)}</h2><div>${volume.caseCount.toLocaleString('en-US')} case · ${volume.pages.length} 个章节</div></div>`);
+      body.push(`<div class="volume-head puzzle-${esc(volume.puzzle.slug)}" id="vol-${esc(volume.key)}"><h2>${esc(volume.title)}</h2></div>`);
       body.push(volumeIntro(volume));
       pageOpen = true;
       const hasSubsets = Boolean(volume.category.subsets?.length);
@@ -362,23 +356,9 @@ export function renderDocument({ volumes, title, subtitle, mode = 'split', formu
     }
   } else {
     const volume = volumes[0];
-    body.push(renderCover({ title, stats, eyebrow: volume.puzzle.name }));
-    let entries = sectionEntriesForVolume(volume, 1);
-    if (volume.pages.length === 1) {
-      const page = volume.pages[0];
-      const groups = page.subgroups
-        .map((group, groupIndex) => ({ group, groupIndex }))
-        .filter(({ group }) => group.cases.length);
-      entries = groups
-        .filter(() => groups.length > 1 || groups[0]?.group.name)
-        .map(({ group, groupIndex }) => ({
-          id: `sec-${volume.key}-1-g${groupIndex + 1}`,
-          name: group.name || '其他',
-          count: group.cases.length,
-          level: 1,
-        }));
-    }
-    if (entries.length > 1) body.push(renderToc({ entries }));
+    body.push(renderCover({ title, stats }));
+    const entries = volume.pages.length > 1 ? sectionEntriesForVolume(volume, 1) : [];
+    if (entries.length > 1) body.push(renderToc({ entries, pageMap }));
     body.push(volumeIntro(volume));
     let index = 0;
     let pageOpen = false;
@@ -448,7 +428,6 @@ a { color: var(--accent, #0e6e64); text-decoration: none; }
 .cover-logo { width: 11mm; height: 11mm; display: block; }
 .cover-brand { font-family: var(--font-display); font-size: 15pt; font-weight: 700; letter-spacing: -0.01em; color: #111827; }
 .cover-hero { flex: 1; display: flex; flex-direction: column; justify-content: center; padding-bottom: 8mm; }
-.cover-eyebrow { font-family: var(--font-mono); font-size: 8pt; letter-spacing: 0.16em; color: #667085; text-transform: uppercase; margin-bottom: 5mm; }
 .cover-title { font-family: var(--font-display); font-size: 64pt; line-height: 0.94; letter-spacing: -0.03em; color: #111827; font-weight: 700; margin: 0; }
 .cover-title.sm { font-size: 40pt; letter-spacing: -0.02em; }
 .cover-title.xs { font-size: 30pt; letter-spacing: -0.015em; }
@@ -457,19 +436,16 @@ a { color: var(--accent, #0e6e64); text-decoration: none; }
 .cn-value { font-family: var(--font-display); font-size: 36pt; font-weight: 700; line-height: 1; letter-spacing: -0.02em; color: #111827; }
 .cn-label { display: flex; align-items: center; gap: 1.5mm; margin-top: 2mm; font-family: var(--font-mono); font-size: 7pt; letter-spacing: 0.14em; color: #667085; }
 .cn-label::before { content: ""; width: 1.5mm; height: 1.5mm; border-radius: 50%; background: #0e6e64; flex: 0 0 1.5mm; }
-.cover-foot { display: flex; justify-content: space-between; font-family: var(--font-mono); font-size: 7pt; letter-spacing: 0.08em; color: #98a2b3; padding-top: 4mm; }
+
 .toc { break-after: page; }
-.toc-title { font-family: var(--font-display); font-size: 24pt; font-weight: 700; margin: 0 0 2mm; padding-bottom: 2mm; color: #17201e; }
-.toc-note { font-size: 8.5pt; color: #6a7c77; margin-bottom: 5mm; }
+.toc-title { font-family: var(--font-display); font-size: 24pt; font-weight: 700; margin: 0 0 4mm; color: #17201e; }
 .toc-list { list-style: none; padding: 0; margin: 0; }
-.toc-list li { padding: 1.8mm 0; }
-.toc-group { font-family: var(--font-display); font-weight: 600; color: var(--accent, #0d9488); font-size: 10.5pt; margin-top: 3mm; display: flex; align-items: center; gap: 2mm; }
-.toc-group::before { content: ""; width: 2mm; height: 2mm; border-radius: 50%; background: var(--accent, #0d9488); flex: 0 0 2mm; }
-.toc-group span { margin-left: auto; color: #6a7c77; font-family: var(--font-mono); font-weight: 400; font-size: 8pt; }
-.toc-item { display: flex; align-items: center; gap: 2mm; }
-.toc-item::before { content: ""; width: 1.5mm; height: 1.5mm; border-radius: 50%; background: var(--secondary, #1d4ed8); flex: 0 0 1.5mm; }
+.toc-list.toc-wide { columns: 2; column-gap: 12mm; }
+.toc-list li { padding: 1.4mm 0; break-inside: avoid; }
+.toc-group { font-family: var(--font-display); font-weight: 600; color: var(--accent, #0d9488); font-size: 10pt; margin-top: 3mm; padding: 1mm 0 0.4mm; break-after: avoid; }
+.toc-item { display: flex; align-items: baseline; gap: 4mm; font-size: 9pt; }
 .toc-item a { color: #17201e; flex: 1; }
-.toc-item span { color: #6a7c77; font-family: var(--font-mono); font-size: 8pt; white-space: nowrap; margin-left: auto; }
+.toc-page { color: #667085; font-family: var(--font-mono); font-size: 8pt; white-space: nowrap; margin-left: auto; }
 .toc-level-1 { padding-left: 0; }
 .toc-level-2 { padding-left: 4mm; }
 .toc-level-3 { padding-left: 8mm; }
@@ -528,10 +504,9 @@ code { font-family: "Cascadia Mono", Consolas, monospace; font-size: 8.4pt; over
 .source { font-size: 7pt; color: #80938e; }
 `;
 
-export function pdfHeaderFooter(title) {
-  const safe = esc(title).replace(/[<>]/g, '');
+export function pdfHeaderFooter() {
   return {
-    headerTemplate: `<div style="width:100%;font-family:Segoe UI,Arial,sans-serif;font-size:7px;color:#8a9a95;padding:0 12mm;display:flex;justify-content:space-between;"><span>${safe}</span><span>SpeedCubeDB · Offline Export</span></div>`,
-    footerTemplate: `<div style="width:100%;font-family:Segoe UI,Arial,sans-serif;font-size:7px;color:#8a9a95;padding:0 12mm;display:flex;justify-content:space-between;"><span>speedcubedb.com</span><span>Page <span class="pageNumber"></span> / <span class="totalPages"></span></span></div>`,
+    headerTemplate: '<div></div>',
+    footerTemplate: `<div style="width:100%;font-family:'Cascadia Mono',Consolas,monospace;font-size:7px;color:#8a9a95;padding:0 12mm;text-align:right;"><span class="pageNumber"></span> / <span class="totalPages"></span></div>`,
   };
 }
