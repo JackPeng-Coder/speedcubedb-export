@@ -217,32 +217,19 @@ export function renderSection(page, { level = 2, formulaCount = 4, index = 1, id
   return out.join('\n');
 }
 
-function coverCubeSvg() {
-  const colors = {
-    U: '#F4F7FA',
-    D: '#FFD400',
-    F: '#22C55E',
-    B: '#2563EB',
-    R: '#EF4444',
-    L: '#F97316',
-  };
-  const faces = {
-    U: [27, 0],
-    L: [0, 27],
-    F: [27, 27],
-    R: [54, 27],
-    B: [81, 27],
-    D: [27, 54],
-  };
-  let stickers = '';
-  for (const [face, [x, y]] of Object.entries(faces)) {
-    for (let row = 0; row < 3; row++) {
-      for (let col = 0; col < 3; col++) {
-        stickers += `<rect x="${x + col * 9 + 0.55}" y="${y + row * 9 + 0.55}" width="7.9" height="7.9" rx="0.8" fill="${colors[face]}"/>`;
-      }
-    }
-  }
-  return `<svg class="cube-net" viewBox="-4 -4 116 89" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">${stickers}</svg>`;
+function logoSvg() {
+  const rows = [
+    ['#2040D0', '#D00000', '#11AA00'],
+    ['#2040D0', '#FFFF00', '#11AA00'],
+    ['#EE8800', '#EE8800', '#EE8800'],
+  ];
+  let cells = '';
+  rows.forEach((row, rowIndex) => {
+    row.forEach((color, colIndex) => {
+      cells += `<rect x="${colIndex * 31}" y="${rowIndex * 31}" width="28" height="28" fill="${color}"/>`;
+    });
+  });
+  return `<svg class="cover-logo" viewBox="0 0 90 90" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">${cells}</svg>`;
 }
 
 function coverTitleClass(value) {
@@ -251,45 +238,33 @@ function coverTitleClass(value) {
   return 'cover-title';
 }
 
-function coverStat(value, label) {
-  return `<div class="cover-stat"><div class="cs-value">${esc(value)}</div><div class="cs-label">${esc(label)}</div></div>`;
+function coverNumber(value, label) {
+  const text = typeof value === 'number' ? value.toLocaleString('en-US') : value;
+  return `<div class="cover-number"><div class="cn-value">${esc(text)}</div><div class="cn-label">${esc(label)}</div></div>`;
 }
 
-function renderCover({ title, subtitle, stats, generatedAt, note }) {
-  const date = generatedAt ? new Date(generatedAt).toISOString().slice(0, 10) : '';
+function renderCover({ title, stats, eyebrow }) {
   const isCombined = title.includes('SpeedCubeDB');
-  const mainTitle = isCombined ? 'SpeedCubeDB' : title;
+  const mainTitle = isCombined ? '公式全集' : title;
+  const numbers = isCombined
+    ? [[stats.cases, 'CASES'], [stats.formulas, 'FORMULAS'], [stats.volumes, 'VOLUMES']]
+    : [[stats.cases, 'CASES'], [stats.formulas, 'FORMULAS']];
   return `
 <section class="cover">
-  <div class="cover-band">
-    <div class="cover-grid">
-      <div class="cover-copy">
-        <div class="cover-kicker">SPEEDCUBEDB · OFFLINE ARCHIVE</div>
-        <div class="${coverTitleClass(mainTitle)}">${esc(mainTitle)}</div>
-        ${isCombined ? '<div class="cover-title-cn">公式全集</div>' : ''}
-        <div class="cover-subtitle">${esc(subtitle)}</div>
-        <div class="cover-tags">
-          <span class="cover-tag">STANDARD + ALTERNATIVES</span>
-          <span class="cover-tag">SETUP</span>
-          <span class="cover-tag">DIAGRAMS</span>
-        </div>
-      </div>
-      <div class="cover-art">${coverCubeSvg()}</div>
-    </div>
-    <div class="cover-algo">R U R' U' · R U2 R' U' R U' R' · F R U R' U' F' · y R U R' U' R' F R F'</div>
+  <div class="cover-top">
+    ${logoSvg()}
+    <div class="cover-brand">SpeedCubeDB</div>
   </div>
-  <div class="cover-body">
-    <div class="cover-stats">
-      ${coverStat(stats.cases.toLocaleString('en-US'), 'CASES')}
-      ${coverStat(stats.formulas.toLocaleString('en-US'), 'FORMULAS')}
-      ${coverStat(String(stats.sections), 'SECTIONS')}
-      ${coverStat(date, 'DATE')}
-    </div>
-    <div class="cover-note">${note}</div>
+  <div class="cover-hero">
+    <div class="cover-eyebrow">${esc(eyebrow || (isCombined ? `${stats.volumes} VOLUMES` : ''))}</div>
+    <div class="${coverTitleClass(mainTitle)}">${esc(mainTitle)}</div>
+  </div>
+  <div class="cover-numbers">
+    ${numbers.map(([value, label]) => coverNumber(value, label)).join('')}
   </div>
   <div class="cover-foot">
-    <div>数据来源：<strong>speedcubedb.com</strong>（作者 Gil Zussman）</div>
-    <div>本文件为非官方离线备份，仅供学习与个人查阅。原站内容版权归原作者所有。</div>
+    <span>speedcubedb.com</span>
+    <span>Gil Zussman</span>
   </div>
 </section>`;
 }
@@ -319,12 +294,13 @@ function sectionEntriesForVolume(volume, level = 2) {
 export function renderDocument({ volumes, title, subtitle, mode = 'split', formulaCount = 4, generatedAt, note }) {
   const allStats = statsForPages(volumes.flatMap((volume) => volume.pages));
   const sections = volumes.reduce((sum, volume) => sum + volume.pages.length, 0);
-  const stats = { ...allStats, sections };
+  const stats = { ...allStats, sections, volumes: volumes.length };
 
   const body = [];
   const pageBreak = () => '<div class="section-break"></div>';
   if (mode === 'combined') {
-    body.push(renderCover({ title, subtitle, stats, generatedAt, note }));
+    const puzzleCount = new Set(volumes.map((volume) => volume.puzzle.slug)).size;
+    body.push(renderCover({ title, stats, eyebrow: `${puzzleCount} ${puzzleCount === 1 ? 'PUZZLE' : 'PUZZLES'}` }));
     const puzzleStats = new Map();
     for (const volume of volumes) {
       const current = puzzleStats.get(volume.puzzle.slug) || { caseCount: 0, categories: new Set() };
@@ -382,7 +358,7 @@ export function renderDocument({ volumes, title, subtitle, mode = 'split', formu
     }
   } else {
     const volume = volumes[0];
-    body.push(renderCover({ title, subtitle, stats, generatedAt, note }));
+    body.push(renderCover({ title, stats, eyebrow: volume.puzzle.name }));
     let entries = sectionEntriesForVolume(volume, 1);
     if (volume.pages.length === 1) {
       const page = volume.pages[0];
@@ -443,7 +419,7 @@ body {
   --body-ink: #334155;
   --muted: #667085;
   --row: #f7faf9;
-  background: #fcfdfc;
+  background: #fff;
   font-family: "Segoe UI", "Microsoft YaHei", "Noto Sans SC", "PingFang SC", sans-serif;
   color: var(--ink);
   font-size: 9.4pt;
@@ -453,44 +429,27 @@ body {
 }
 a { color: var(--accent, #0e6e64); text-decoration: none; }
 .cover {
-  height: 258mm;
+  height: 269mm;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
   break-after: page;
-  background: #fcfdfc;
+  background: #fff;
+  padding: 3mm 1mm 0;
 }
-.cover-band {
-  margin: -15mm -12mm 0;
-  padding: 18mm 16mm 10mm;
-  min-height: 152mm;
-  background: radial-gradient(120% 130% at 84% 30%, #123c3a 0%, #0b1d2a 46%, #08111f 100%);
-  color: #fff;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-.cover-grid { flex: 1; display: grid; grid-template-columns: 1fr 76mm; gap: 6mm; align-items: center; align-content: center; }
-.cover-kicker { font-family: "Cascadia Mono", "Consolas", monospace; font-size: 7pt; letter-spacing: 0.18em; color: #ffd400; margin-bottom: 7mm; }
-.cover-title { font-family: Bahnschrift, "Arial Black", "Segoe UI", sans-serif; font-size: 46pt; line-height: 0.92; margin: 0; font-weight: 700; letter-spacing: -0.025em; color: #fff; }
-.cover-title.sm { font-size: 27pt; letter-spacing: -0.02em; }
-.cover-title.xs { font-size: 21pt; letter-spacing: -0.015em; }
-.cover-title-cn { font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif; font-size: 27pt; font-weight: 800; color: #e8f2ef; margin-top: 2mm; letter-spacing: 0.02em; }
-.cover-subtitle { font-size: 9.5pt; color: #a8c0bb; margin-top: 4mm; max-width: 104mm; line-height: 1.55; }
-.cover-tags { display: flex; flex-wrap: wrap; gap: 2mm 4mm; margin-top: 6mm; }
-.cover-tag { display: flex; align-items: center; gap: 1.5mm; font-family: "Cascadia Mono", "Consolas", monospace; font-size: 6.2pt; letter-spacing: 0.1em; color: #9fb8b3; }
-.cover-tag::before { content: ""; width: 1.3mm; height: 1.3mm; border-radius: 0.2mm; background: #ffd400; flex: 0 0 1.3mm; }
-.cover-art { display: flex; justify-content: flex-end; align-items: center; }
-.cube-net { width: 76mm; height: auto; filter: drop-shadow(0 7mm 10mm rgba(0, 0, 0, 0.38)); }
-.cover-algo { margin-top: 8mm; font-family: "Cascadia Mono", "Consolas", monospace; font-size: 6.5pt; letter-spacing: 0.05em; color: rgba(255, 212, 0, 0.48); white-space: nowrap; overflow: hidden; }
-.cover-body { padding: 11mm 1mm 0; }
-.cover-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8mm; }
-.cover-stat { padding: 0; }
-.cs-value { font-family: Bahnschrift, "Segoe UI", sans-serif; font-size: 25pt; font-weight: 700; line-height: 1; color: #111827; letter-spacing: -0.02em; }
-.cs-label { display: flex; align-items: center; gap: 1.5mm; margin-top: 2mm; font-family: "Cascadia Mono", "Consolas", monospace; font-size: 6.8pt; letter-spacing: 0.13em; color: #667085; }
-.cs-label::before { content: ""; width: 1.5mm; height: 1.5mm; border-radius: 50%; background: var(--accent, #0e6e64); flex: 0 0 1.5mm; }
-.cover-note { margin-top: 10mm; padding: 4mm 5mm; background: var(--accent-soft, #e9f7f4); border: 0; border-radius: 2.5mm; font-size: 9pt; color: #33514a; }
-.cover-foot { border: 0; padding-top: 3mm; font-size: 7.5pt; color: #667085; display: flex; flex-direction: column; gap: 1mm; }
+.cover-top { display: flex; align-items: center; gap: 3mm; }
+.cover-logo { width: 11mm; height: 11mm; display: block; }
+.cover-brand { font-family: Bahnschrift, "Segoe UI", sans-serif; font-size: 15pt; font-weight: 700; letter-spacing: -0.01em; color: #111827; }
+.cover-hero { flex: 1; display: flex; flex-direction: column; justify-content: center; padding-bottom: 8mm; }
+.cover-eyebrow { font-family: "Cascadia Mono", "Consolas", monospace; font-size: 8pt; letter-spacing: 0.16em; color: #667085; text-transform: uppercase; margin-bottom: 5mm; }
+.cover-title { font-family: Bahnschrift, "Microsoft YaHei", "Segoe UI", sans-serif; font-size: 64pt; line-height: 0.94; letter-spacing: -0.03em; color: #111827; font-weight: 700; margin: 0; }
+.cover-title.sm { font-size: 40pt; letter-spacing: -0.02em; }
+.cover-title.xs { font-size: 30pt; letter-spacing: -0.015em; }
+.cover-numbers { display: flex; gap: 18mm; padding-bottom: 8mm; }
+.cover-number { min-width: 0; }
+.cn-value { font-family: Bahnschrift, "Segoe UI", sans-serif; font-size: 36pt; font-weight: 700; line-height: 1; letter-spacing: -0.02em; color: #111827; }
+.cn-label { display: flex; align-items: center; gap: 1.5mm; margin-top: 2mm; font-family: "Cascadia Mono", "Consolas", monospace; font-size: 7pt; letter-spacing: 0.14em; color: #667085; }
+.cn-label::before { content: ""; width: 1.5mm; height: 1.5mm; border-radius: 50%; background: #0e6e64; flex: 0 0 1.5mm; }
+.cover-foot { display: flex; justify-content: space-between; font-family: "Cascadia Mono", "Consolas", monospace; font-size: 7pt; letter-spacing: 0.08em; color: #98a2b3; padding-top: 4mm; }
 .toc { break-after: page; }
 .toc-title { font-size: 24pt; margin: 0 0 2mm; padding-bottom: 2mm; color: #17201e; }
 .toc-note { font-size: 8.5pt; color: #6a7c77; margin-bottom: 5mm; }

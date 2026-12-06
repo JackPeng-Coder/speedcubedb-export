@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import readline from 'node:readline/promises';
-import { PDFDocument, PDFHexString, PDFName } from 'pdf-lib';
+import { PDFDocument, PDFHexString, PDFName, rgb } from 'pdf-lib';
 import { launchBrowser } from './lib/browser.mjs';
 import {
   flattenCaseCount, pagesForCategory, pdfHeaderFooter, renderDocument, statsForPages,
@@ -255,11 +255,22 @@ async function generate(html, file, title) {
   }
   let bytes = fs.statSync(file).size;
   const doc = await PDFDocument.load(fs.readFileSync(file), { ignoreEncryption: true });
-  if (fixOutlineTitles(doc)) {
+  const outlineChanged = fixOutlineTitles(doc);
+  const coverChanged = whiteoutCoverMargins(doc);
+  if (outlineChanged || coverChanged) {
     fs.writeFileSync(file, await doc.save());
     bytes = fs.statSync(file).size;
   }
   return { bytes, pages: doc.getPageCount() };
+}
+
+function whiteoutCoverMargins(doc) {
+  const page = doc.getPage(0);
+  if (!page) return false;
+  const { width, height } = page.getSize();
+  page.drawRectangle({ x: 0, y: height - 44, width, height: 44, color: rgb(1, 1, 1) });
+  page.drawRectangle({ x: 0, y: 0, width, height: 38, color: rgb(1, 1, 1) });
+  return true;
 }
 
 function normalizeTitle(title) {
