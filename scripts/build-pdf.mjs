@@ -142,19 +142,19 @@ async function interactiveSelection() {
       }
     }
 
-    const altsText = await ask('\n每个 case 显示几条热门备选？(0-10)', '3');
-    const alts = Math.max(0, Math.min(10, Number(altsText) || 0));
+    const formulaText = await ask('\n每个 case 显示几条公式？(1-8)', '4');
+    const formulaCount = Math.max(1, Math.min(8, Number(formulaText) || 4));
     console.log('\n输出方式：1 = 分册  2 = 合并  3 = 两者');
     const modeText = await ask('选择', '3');
     const mode = modeText === '1' ? 'split' : modeText === '2' ? 'combined' : 'both';
-    return { selection, alts, mode, subsetText };
+    return { selection, formulaCount, mode, subsetText };
   } finally {
     rl.close();
   }
 }
 
 let selection;
-let alts = Number(opt('alts', '3'));
+let formulaCount = Number(opt('formulas', opt('alts', '4')));
 let mode = opt('mode', 'both');
 const outDir = path.resolve(ROOT, opt('out', 'pdf'));
 const preview = has('preview');
@@ -175,7 +175,7 @@ const useInteractive = !has('yes') && process.stdin.isTTY && !categoryFlag && !p
 if (useInteractive) {
   const result = await interactiveSelection();
   selection = result.selection;
-  alts = result.alts;
+  formulaCount = result.formulaCount;
   mode = result.mode;
   if (result.subsetText) selection = filterSubsets(selection, result.subsetText);
 } else {
@@ -189,7 +189,7 @@ if (useInteractive) {
 }
 
 if (!['split', 'combined', 'both'].includes(mode)) mode = 'both';
-alts = Math.max(0, Math.min(10, Number.isFinite(alts) ? alts : 3));
+formulaCount = Math.max(1, Math.min(8, Number.isFinite(formulaCount) ? formulaCount : 4));
 
 const volumes = [];
 for (const { puzzle, category } of selection) {
@@ -214,7 +214,7 @@ if (!volumes.length) {
 }
 
 const totalCases = volumes.reduce((sum, volume) => sum + volume.caseCount, 0);
-console.log(`\n已选择 ${volumes.length} 个套系，${totalCases.toLocaleString('en-US')} 个 case，备选数 ${alts}，输出方式 ${mode}。`);
+console.log(`\n已选择 ${volumes.length} 个套系，${totalCases.toLocaleString('en-US')} 个 case，每例公式数 ${formulaCount}，输出方式 ${mode}。`);
 if (dryRun) {
   for (const volume of volumes) console.log(`  ${volume.puzzle.slug}/${volume.category.id} — ${volume.caseCount} cases · ${volume.sections} sections`);
   process.exit(0);
@@ -320,7 +320,7 @@ async function previewHtml(html, file) {
 const manifest = {
   generatedAt: new Date().toISOString(),
   source: index.source,
-  alternativesPerCase: alts,
+  formulasPerCase: formulaCount,
   mode,
   volumes: [],
   combined: null,
@@ -338,9 +338,9 @@ try {
         title: volume.title,
         subtitle: `${volume.puzzle.name} · ${volume.pages.length} 个章节 · ${volume.caseCount} 个 case`,
         mode: 'split',
-        alts,
+        formulaCount,
         generatedAt: index.generatedAt,
-        note: `本册收录 ${volume.caseCount} 个 case。每个 case 展示标准公式（站点未标注时取首选公式）与按票数排序的前 ${alts} 条备选；完整备选公式保存在 data/ JSON 中。`,
+        note: `本册收录 ${volume.caseCount} 个 case。每个 case 直接列出前 ${formulaCount} 条公式（F2L / Advanced F2L 按四个方向各列一条）；完整备选公式保存在 data/ JSON 中。`,
       });
       if (preview && n === 1) await previewHtml(html, path.join(ROOT, 'tmp', 'preview.png'));
       console.log(`[${n}/${volumes.length}] ${volume.puzzle.name} / ${volume.category.name} ...`);
@@ -369,9 +369,9 @@ try {
       title: 'SpeedCubeDB 公式全集',
       subtitle: `${new Set(volumes.map((volume) => volume.puzzle.slug)).size} 个魔方项目 · ${totalCases.toLocaleString('en-US')} 个 case · 完整层级`,
       mode: 'combined',
-      alts,
+      formulaCount,
       generatedAt: index.generatedAt,
-      note: `合并版收录 ${totalCases.toLocaleString('en-US')} 个 case，覆盖全部已抓取的算法套系。每个 case 展示标准公式（站点未标注时取首选公式）与按票数排序的前 ${alts} 条备选；完整备选公式保存在 data/ JSON 中。`,
+      note: `合并版收录 ${totalCases.toLocaleString('en-US')} 个 case，覆盖全部已抓取的算法套系。每个 case 直接列出前 ${formulaCount} 条公式（F2L / Advanced F2L 按四个方向各列一条）；完整备选公式保存在 data/ JSON 中。`,
     });
     console.log(`\n生成合并版 SpeedCubeDB-Complete.pdf ...`);
     const result = await generate(html, file, 'SpeedCubeDB · Complete');
@@ -404,7 +404,7 @@ function writePdfReadme(dir, data) {
   lines.push('');
   lines.push(`生成日期：${data.generatedAt.slice(0, 10)}`);
   lines.push('');
-  lines.push(`每个 case 展示标准公式与按票数排序的前 ${data.alternativesPerCase} 条备选。完整备选公式见 [data/](../data/) 目录。`);
+  lines.push(`每个 case 直接列出前 ${data.formulasPerCase} 条公式；F2L / Advanced F2L 按四个方向（Front Right / Front Left / Back Left / Back Right）各列一条。完整备选公式见 [data/](../data/) 目录。`);
   lines.push('');
   if (data.volumes.length) {
     lines.push('## 分册');

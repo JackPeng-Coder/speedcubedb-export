@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "source": "https://www.speedcubedb.com",
- "generatedAt": "2026-12-05T22:45:07.353Z",
+ "generatedAt": "2026-12-06T03:47:16.476Z",
  "puzzles": [
   {
    "slug": "3x3",
@@ -17,7 +17,7 @@
      "subgroupCount": 6,
      "pageFile": "data/pages/3x3/F2L.json",
      "subsets": [],
-     "algorithmCount": 1833
+     "algorithmCount": 1834
     },
     {
      "id": "AdvancedF2L",
@@ -1248,7 +1248,7 @@
     },
     {
      "id": "VLS",
-     "name": "VLS",
+     "name": "Valk Last Slot (VLS)",
      "description": "VLS or Valk Last Slot is a Last Slot Last Layer (LSLL) algorithm set, which both orients the last layer while inserting the last pair. The algorithm set is named after , who along with published and popularized the algorithem set. VLS is a superset of Winter Variation, named after who published a set that solves OLL with a solved connected pair (F2L 1).",
      "url": "https://www.speedcubedb.com/a/3x3/VLS",
      "caseCount": 189,
@@ -1412,7 +1412,7 @@
     }
    ],
    "caseCount": 4972,
-   "algorithmCount": 19031
+   "algorithmCount": 19032
   },
   {
    "slug": "2x2",
@@ -2452,6 +2452,6 @@
   }
  ],
  "caseCount": 6099,
- "algorithmCount": 21947,
- "normalizedAt": "2026-12-05T22:56:48.814Z"
+ "algorithmCount": 21948,
+ "normalizedAt": "2026-12-06T03:51:01.825Z"
 }

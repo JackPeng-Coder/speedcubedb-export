@@ -47,6 +47,22 @@ for (const file of files) {
         byKey.set(key, { ...alg, alg: String(alg.alg).replace(/\s+/g, ' ').trim(), order: byKey.size });
       }
       item.algorithms = [...byKey.values()].map((alg, order) => ({ ...alg, order }));
+
+      for (const orientation of item.orientations || []) {
+        const seen = new Set(standardKey ? [standardKey] : []);
+        const next = [];
+        for (const alg of orientation.algorithms || []) {
+          const key = normalizeAlg(alg.alg);
+          if (!key || seen.has(key)) {
+            removed++;
+            continue;
+          }
+          seen.add(key);
+          next.push({ ...alg, order: next.length });
+        }
+        orientation.algorithms = next;
+      }
+
       pageAlgs += (item.standard ? 1 : 0) + item.algorithms.length;
     }
   }

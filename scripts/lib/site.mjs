@@ -126,6 +126,26 @@ export function parseCases(html) {
       const item = parseAlgItem($, li);
       if (item) algorithms.push({ ...item, order: algorithms.length });
     });
+
+    const tabs = [];
+    row.find('.tabs-orientation a[data-ori]').each((_, a) => {
+      const raw = $(a).attr('data-ori');
+      tabs.push({
+        index: /^\d+$/.test(raw) ? Number(raw) : raw,
+        name: cleanText($(a).find('.subcatname').text()),
+      });
+    });
+    const orientations = [];
+    for (const tab of tabs) {
+      const container = row.find(`div[data-ori="${tab.index}"]`).first();
+      const orientationAlgs = [];
+      container.find('li.list-group-item').each((_, li) => {
+        const item = parseAlgItem($, li);
+        if (item) orientationAlgs.push({ ...item, order: orientationAlgs.length });
+      });
+      orientations.push({ index: tab.index, name: tab.name, algorithms: orientationAlgs });
+    }
+
     const moreButton = row.find('button.more-algs').first();
     const more = moreButton.length
       ? {
@@ -134,7 +154,16 @@ export function parseCases(html) {
         d: moreButton.attr('data-d') || '0',
       }
       : null;
-    cases.push({ index, name, subgroup, href, standard, algorithms, more });
+    cases.push({
+      index,
+      name,
+      subgroup,
+      href,
+      standard,
+      algorithms,
+      ...(orientations.length ? { orientations } : {}),
+      more,
+    });
   });
   return cases;
 }

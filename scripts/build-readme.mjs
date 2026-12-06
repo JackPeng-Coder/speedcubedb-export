@@ -84,8 +84,8 @@ ${rows}
 data/
   index.json          # 完整层级索引（魔方 → 套系 → 子集），含统计与文件路径
   pages/              # 每个套系/子集一个 JSON，保留子分组与 case 顺序
-  cases.csv           # 每个 case 一行，含标准公式与 Top 1 备选
-  algorithms.csv      # 每条公式一行（标准 + 全部备选，含票数/步数）
+  cases.csv           # 每个 case 一行，含方向、标准公式与 Top 1 备选
+  algorithms.csv      # 每条公式一行（标准 + 全部备选，含方向/票数/步数）
 images/               # 与 data/pages 对应的示意图（SVG/PNG）
 pdf/                  # 分册 PDF、合并版 PDF、manifest.json、README.md
 scripts/              # 抓取、清洗、CSV、PDF、校验脚本
@@ -106,7 +106,7 @@ npx playwright install chromium   # 如果本机没有可用的 Chromium
 npm run scrape       # 抓取全部页面、公式与示意图（支持断点续跑）
 npm run normalize    # 去重（忽略括号差异），同步统计
 npm run export:csv   # 生成 CSV
-npm run build        # 交互式：选择魔方/套系/子集、备选数量、分册或合并
+npm run build        # 交互式：选择魔方/套系/子集、每例公式数、分册或合并
 npm run verify       # 校验数据、图片与 PDF 页数
 \`\`\`
 
@@ -119,8 +119,8 @@ npm run build:all
 常用参数：
 
 \`\`\`bash
-# 只导出 3x3 的 OLL 与 PLL，每个 case 3 条备选，只生成分册
-node scripts/build-pdf.mjs --puzzles=3x3 --categories=3x3/OLL,3x3/PLL --alts=3 --mode=split --yes
+# 只导出 3x3 的 OLL 与 PLL，每个 case 4 条公式，只生成分册
+node scripts/build-pdf.mjs --puzzles=3x3 --categories=3x3/OLL,3x3/PLL --formulas=4 --mode=split --yes
 
 # 只导出 ZBLL 的 U/L 子集，并生成合并版
 node scripts/build-pdf.mjs --puzzles=3x3 --categories=3x3/ZBLL --subsets=3x3/ZBLLU,3x3/ZBLLL --mode=combined --yes
@@ -131,8 +131,9 @@ node scripts/build-pdf.mjs --list
 
 ## 关于公式范围
 
-- **标准公式**：取自页面上的 “Standard Alg”。部分套系（如 ZBLL、1LLL、Megaminx、SQ1、Pyraminx）站点本身不标注标准公式；此时 JSON 中 \`standard\` 为空，PDF 用票数最高的公式作为“首选”展示。
-- **备选公式**：页面内列表 + 站点 “More Algorithms” 接口返回的全部条目；按社区票数排序。PDF 只展示每个 case 的前 N 条（默认 3），完整列表始终保存在 JSON/CSV。
+- **标准公式**：取自页面上的 “Standard Alg”。部分套系（如 ZBLL、1LLL、Megaminx、SQ1、Pyraminx）站点本身不标注标准公式；此时 JSON 中 \`standard\` 为空。PDF **不单独突出**标准公式，存在时它就是前 4 条中的第 1 条。
+- **PDF 公式**：每个 case 直接列出前 4 条公式（默认 4，可用 \`--formulas\` 调整）。**F2L / Advanced F2L 按四个方向（Front Right / Front Left / Back Left / Back Right）各列一条**；Pyraminx L4E 等有方向标签的套系按实际方向数展示。
+- **完整备选**：页面内列表 + 站点 “More Algorithms” 接口返回的全部条目，按社区票数排序；完整列表始终保存在 JSON/CSV，PDF 只取前几条。
 - **示意图**：3x3/2x2/4x4/5x5/6x6/Square-1 为站点渲染的 SVG，Megaminx/Pyraminx 为 PNG。**Skewb 的 Sarah’s Advanced 在原站没有 case 示意图**，因此该套系没有图片。
 - **1LLL 20–27**：原站未发布这 8 个子集，本项目按原站实际存在的 49 个子集导出。
 - **Megaminx PLL “Skip”**：原站该子集有 0 个 case，保留在索引中。
@@ -164,7 +165,8 @@ puzzle（魔方）
    └─ subset（子集，如 ZBLL U/1LLL 12；没有子集的套系直接是页面）
       └─ subgroups（子分组，如 Sune/Dot Case）
          └─ cases（case，如 OLL 1）
-            └─ algorithms（标准 + 备选）
+            ├─ algorithms（标准 + 备选）
+            └─ orientations（F2L 等有方向标签的套系）
 \`\`\`
 
 ## 页面 JSON
@@ -200,13 +202,14 @@ puzzle（魔方）
 \`\`\`
 
 - \`algorithms\` 是**全部备选公式**（已去重，不含标准公式）。\`votes\` 为社区票数，\`etm/stm\` 为步数，\`faceMoves\` 为转动集合。
+- \`orientations\` 只在有方向标签的套系出现（F2L、Advanced F2L、部分 Pyraminx L4E）。每项包含 \`index\`、\`name\`（如 Front Right）和该方向自己的 \`algorithms\`。\`algorithms\` 是这些方向公式的扁平合集。
 - \`order\` 是该公式在站点/接口中的原始顺序；PDF 展示时按票数、步数排序。
 - 图片路径相对于仓库根目录。
 
 ## CSV
 
-- \`cases.csv\`：每个 case 一行，含标准公式、备选数量、Top 1 备选。
-- \`algorithms.csv\`：每条公式一行，含角色（standard/alternative）、排名、票数与步数。
+- \`cases.csv\`：每个 case 一行，含方向名称、方向数量、标准公式、备选数量、Top 1 备选。
+- \`algorithms.csv\`：每条公式一行，含方向（多方向时用 \`; \` 分隔）、角色（standard/alternative）、排名、票数与步数。
 
 ## 统计
 

@@ -14,7 +14,7 @@
  "url": "https://www.speedcubedb.com/a/Pyraminx/L4E",
  "name": "Last 4 Edges",
  "description": "",
- "scrapedAt": "2026-12-05T14:54:22.178Z",
+ "scrapedAt": "2026-12-06T03:47:33.520Z",
  "statistics": {
   "cases": 37,
   "subgroups": 7,
@@ -225,6 +225,66 @@
        "order": 4
       }
      ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "R' L R L'",
+         "votes": 6,
+         "etm": 4,
+         "stm": 4,
+         "faceMoves": "2GEN (R L)",
+         "order": 0
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "L U' R' L R L2'",
+         "votes": 0,
+         "etm": 6,
+         "stm": 6,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "U' L R U' R' U L'",
+         "votes": 0,
+         "etm": 6,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "U R' U L' U' L R",
+         "votes": 0,
+         "etm": 6,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "U R2' L R L' U' R",
+         "votes": 0,
+         "etm": 6,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        }
+       ]
+      }
+     ],
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/005_Sledge.png"
@@ -276,6 +336,66 @@
        "stm": 7,
        "faceMoves": "3GEN (R U L)",
        "order": 4
+      }
+     ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "L R' L' R",
+         "votes": 5,
+         "etm": 4,
+         "stm": 4,
+         "faceMoves": "2GEN (R L)",
+         "order": 0
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "U' L U' R U R' L'",
+         "votes": 0,
+         "etm": 6,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "U' L2 R' L' R U L'",
+         "votes": 0,
+         "etm": 6,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "R' U L R' L' R2",
+         "votes": 0,
+         "etm": 6,
+         "stm": 6,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "U R' L' U L U' R",
+         "votes": 0,
+         "etm": 6,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        }
+       ]
       }
      ],
      "image": {
@@ -355,6 +475,90 @@
        "order": 7
       }
      ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "L R' L' R2 U' R'",
+         "votes": 5,
+         "etm": 6,
+         "stm": 6,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "R U' R' U' L' U' L",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        },
+        {
+         "alg": "U' R U' R' L R' L' R",
+         "votes": 0,
+         "etm": 7,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 2
+        },
+        {
+         "alg": "U L' U' L2 R' L' R",
+         "votes": 0,
+         "etm": 6,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 3
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "U' L2 R' L' R L'",
+         "votes": 0,
+         "etm": 5,
+         "stm": 6,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "L U' R U' R' U' L'",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "U R' L R' L' R2",
+         "votes": 0,
+         "etm": 5,
+         "stm": 6,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "R' U' L' U' L U' R",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        }
+       ]
+      }
+     ],
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/007_Clockwise.png"
@@ -432,6 +636,90 @@
        "order": 7
       }
      ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "R' L R L2' U L",
+         "votes": 2,
+         "etm": 6,
+         "stm": 6,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "U L' U L R' L R L'",
+         "votes": 0,
+         "etm": 7,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        },
+        {
+         "alg": "U' R U R' L R' L' R",
+         "votes": 0,
+         "etm": 7,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 2
+        },
+        {
+         "alg": "U R' L R L' R U R'",
+         "votes": 0,
+         "etm": 7,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 3
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "U' L R' L R L2'",
+         "votes": 0,
+         "etm": 5,
+         "stm": 6,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "L U R U R' U L'",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "U R2' L R L' R",
+         "votes": 0,
+         "etm": 5,
+         "stm": 6,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "R' U L' U L U R",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        }
+       ]
+      }
+     ],
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/008_Counterclockwise.png"
@@ -459,6 +747,41 @@
        "stm": 3,
        "faceMoves": "2GEN (U L)",
        "order": 1
+      }
+     ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "R U' R'",
+         "votes": 0,
+         "etm": 3,
+         "stm": 3,
+         "faceMoves": "2GEN (R U)",
+         "order": 0
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "L U' L'",
+         "votes": 0,
+         "etm": 3,
+         "stm": 3,
+         "faceMoves": "2GEN (U L)",
+         "order": 0
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": []
       }
      ],
      "image": {
@@ -490,6 +813,41 @@
        "order": 1
       }
      ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "L' U L",
+         "votes": 0,
+         "etm": 3,
+         "stm": 3,
+         "faceMoves": "2GEN (U L)",
+         "order": 0
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": []
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "R' U R",
+         "votes": 2,
+         "etm": 3,
+         "stm": 3,
+         "faceMoves": "2GEN (R U)",
+         "order": 0
+        }
+       ]
+      }
+     ],
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/010_Lefty.png"
@@ -519,6 +877,41 @@
        "order": 1
       }
      ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "U' R U R'",
+         "votes": 0,
+         "etm": 3,
+         "stm": 4,
+         "faceMoves": "2GEN (R U)",
+         "order": 0
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "U' L U L'",
+         "votes": 0,
+         "etm": 3,
+         "stm": 4,
+         "faceMoves": "2GEN (U L)",
+         "order": 0
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": []
+      }
+     ],
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/011_Sexy.png"
@@ -546,6 +939,41 @@
        "stm": 4,
        "faceMoves": "2GEN (R U)",
        "order": 1
+      }
+     ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "U L' U' L",
+         "votes": 0,
+         "etm": 3,
+         "stm": 4,
+         "faceMoves": "2GEN (U L)",
+         "order": 0
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": []
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "U R' U' R",
+         "votes": 0,
+         "etm": 3,
+         "stm": 4,
+         "faceMoves": "2GEN (R U)",
+         "order": 0
+        }
+       ]
       }
      ],
      "image": {
@@ -596,6 +1024,56 @@
        "stm": 8,
        "faceMoves": "3GEN (R U L)",
        "order": 3
+      }
+     ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "R' L R L' U L' U' L",
+         "votes": 0,
+         "etm": 8,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "R' U L' U' L U' R",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        },
+        {
+         "alg": "L U' R U R' U L'",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 2
+        },
+        {
+         "alg": "U' R' U L' U L U' R",
+         "votes": 0,
+         "etm": 7,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 3
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": []
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": []
       }
      ],
      "image": {
@@ -659,6 +1137,74 @@
        "order": 5
       }
      ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "L' U L U' R U' R'",
+         "votes": 2,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "L R' L' R L' U L",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        },
+        {
+         "alg": "R U R' L R' L' R",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 2
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "L U' L R' L' R L'",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "L2 R' L' R2 U' R' U' L'",
+         "votes": 0,
+         "etm": 8,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "R' U' L' U' L2 R' L' R2",
+         "votes": 0,
+         "etm": 8,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
+      }
+     ],
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/014_DR_Flip.png"
@@ -720,6 +1266,74 @@
        "order": 5
       }
      ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "R' L R L' R U' R'",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "R U' R' U L' U L",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        },
+        {
+         "alg": "L' U' L R' L R L'",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 2
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "L U R U R2' L R L2'",
+         "votes": 0,
+         "etm": 8,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "R' U R' L R L' R",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "R2' L R L2' U L U R",
+         "votes": 0,
+         "etm": 8,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        }
+       ]
+      }
+     ],
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/015_DL_Flip.png"
@@ -765,6 +1379,58 @@
        "order": 3
       }
      ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "R U R' U L' U' L",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "L' U' L U' R U R'",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "L R' L R L' U L'",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "R' L R' L' R U' R",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
+      }
+     ],
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/016_DB_Flip.png"
@@ -808,6 +1474,58 @@
        "stm": 11,
        "faceMoves": "3GEN (R U L)",
        "order": 3
+      }
+     ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "L' U L R U' R' L' U L R U' R'",
+         "votes": 2,
+         "etm": 12,
+         "stm": 12,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "R U' R' L' U L R U' R' L' U L",
+         "votes": 0,
+         "etm": 12,
+         "stm": 12,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "L R U' R' L' U L R U' R' L'",
+         "votes": 0,
+         "etm": 11,
+         "stm": 11,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "R' L' U L R U' R' L' U L R",
+         "votes": 0,
+         "etm": 11,
+         "stm": 11,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
       }
      ],
      "image": {
@@ -876,6 +1594,74 @@
        "order": 5
       }
      ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "R U' R' L' U' L",
+         "votes": 0,
+         "etm": 6,
+         "stm": 6,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "U L' U' L U R U' R'",
+         "votes": 0,
+         "etm": 7,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        },
+        {
+         "alg": "U R U' R' U' L R' L' R",
+         "votes": 0,
+         "etm": 8,
+         "stm": 9,
+         "faceMoves": "3GEN (R U L)",
+         "order": 2
+        },
+        {
+         "alg": "U' L R' L' R U' L' U' L",
+         "votes": 0,
+         "etm": 8,
+         "stm": 9,
+         "faceMoves": "3GEN (R U L)",
+         "order": 3
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "U' L R U' R' L' U' L U L'",
+         "votes": 0,
+         "etm": 9,
+         "stm": 10,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "R' L' U L R U' R' U R",
+         "votes": 0,
+         "etm": 9,
+         "stm": 9,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
+      }
+     ],
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/018_Right_Polish_Flip.png"
@@ -937,6 +1723,74 @@
        "order": 5
       }
      ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "L' U L R U R'",
+         "votes": 0,
+         "etm": 6,
+         "stm": 6,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "U' R U R' U' L' U L",
+         "votes": 0,
+         "etm": 7,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        },
+        {
+         "alg": "U' L' U L U R' L R L'",
+         "votes": 0,
+         "etm": 8,
+         "stm": 9,
+         "faceMoves": "3GEN (R U L)",
+         "order": 2
+        },
+        {
+         "alg": "U R' L R L' U R U R'",
+         "votes": 0,
+         "etm": 8,
+         "stm": 9,
+         "faceMoves": "3GEN (R U L)",
+         "order": 3
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "L R U' R' L' U L U' L'",
+         "votes": 0,
+         "etm": 9,
+         "stm": 9,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "U R' L' U L R U R' U' R",
+         "votes": 0,
+         "etm": 9,
+         "stm": 10,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
+      }
+     ],
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/019_Left_Polish_Flip.png"
@@ -990,6 +1844,66 @@
        "order": 4
       }
      ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "R' L R L' U' R' L R L'",
+         "votes": 0,
+         "etm": 9,
+         "stm": 9,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "R U' R2' L R L2' U' L",
+         "votes": 0,
+         "etm": 8,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        },
+        {
+         "alg": "L' U' L R U' R2' L R L'",
+         "votes": 0,
+         "etm": 9,
+         "stm": 9,
+         "faceMoves": "3GEN (R U L)",
+         "order": 2
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "L R U' R2' L R L2'",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "R2' L R L2' U' L R",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
+      }
+     ],
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/020_SUS.png"
@@ -1041,6 +1955,66 @@
        "stm": 7,
        "faceMoves": "3GEN (R U L)",
        "order": 4
+      }
+     ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "L R' L' R U L R' L' R",
+         "votes": 0,
+         "etm": 9,
+         "stm": 9,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "L' U L2 R' L' R2 U R'",
+         "votes": 0,
+         "etm": 8,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        },
+        {
+         "alg": "R U R' L' U L2 R' L' R",
+         "votes": 0,
+         "etm": 9,
+         "stm": 9,
+         "faceMoves": "3GEN (R U L)",
+         "order": 2
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "L2 R' L' R2 U R' L'",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "R' L' U L2 R' L' R2",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
       }
      ],
      "image": {
@@ -1109,6 +2083,74 @@
        "order": 5
       }
      ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "R U' R' L' U L",
+         "votes": 0,
+         "etm": 6,
+         "stm": 6,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "U R U R' L' U' L",
+         "votes": 0,
+         "etm": 6,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        },
+        {
+         "alg": "L' B' U B L",
+         "votes": 0,
+         "etm": 5,
+         "stm": 5,
+         "faceMoves": "3GEN (U L B)",
+         "order": 2
+        },
+        {
+         "alg": "R B U B' R'",
+         "votes": 0,
+         "etm": 5,
+         "stm": 5,
+         "faceMoves": "3GEN (R U B)",
+         "order": 3
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "L R U R' L'",
+         "votes": 0,
+         "etm": 5,
+         "stm": 5,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "R' L' U L R",
+         "votes": 0,
+         "etm": 5,
+         "stm": 5,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
+      }
+     ],
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/022_Good_Niky.png"
@@ -1168,6 +2210,74 @@
        "stm": 5,
        "faceMoves": "3GEN (R U L)",
        "order": 5
+      }
+     ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "L' U L R U' R'",
+         "votes": 0,
+         "etm": 6,
+         "stm": 6,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "U' L' U' L R U R'",
+         "votes": 0,
+         "etm": 6,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        },
+        {
+         "alg": "L' B' U' B L",
+         "votes": 0,
+         "etm": 5,
+         "stm": 5,
+         "faceMoves": "3GEN (U L B)",
+         "order": 2
+        },
+        {
+         "alg": "R B U' B' R'",
+         "votes": 0,
+         "etm": 5,
+         "stm": 5,
+         "faceMoves": "3GEN (R U B)",
+         "order": 3
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "L R U' R' L'",
+         "votes": 0,
+         "etm": 5,
+         "stm": 5,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "R' L' U' L R",
+         "votes": 0,
+         "etm": 5,
+         "stm": 5,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
       }
      ],
      "image": {
@@ -1239,6 +2349,82 @@
        "order": 6
       }
      ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "R U' R2' L R L'",
+         "votes": 0,
+         "etm": 6,
+         "stm": 6,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "U' L R' L' R2 U R'",
+         "votes": 0,
+         "etm": 6,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        },
+        {
+         "alg": "R' L R2 U R' U' L'",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 2
+        },
+        {
+         "alg": "L U R U' R2' L' R",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 3
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "L U R' L R L2'",
+         "votes": 0,
+         "etm": 6,
+         "stm": 6,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "U L2 R' L' R U' L'",
+         "votes": 0,
+         "etm": 6,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "R' L' U L2 R' L' R U' R",
+         "votes": 0,
+         "etm": 9,
+         "stm": 9,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
+      }
+     ],
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/024_Super_Sledge.png"
@@ -1300,6 +2486,74 @@
        "order": 5
       }
      ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "L' U L2' R' L' R",
+         "votes": 0,
+         "etm": 6,
+         "stm": 6,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "U R' L R L2' U' L",
+         "votes": 0,
+         "etm": 6,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        },
+        {
+         "alg": "R' U' L' U L2 R L'",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 2
+        },
+        {
+         "alg": "L R' L2' U' L U R",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 3
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "L R U R2' L R L' U L'",
+         "votes": 0,
+         "etm": 9,
+         "stm": 9,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "R' U' L R' L' R2",
+         "votes": 0,
+         "etm": 6,
+         "stm": 6,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
+      }
+     ],
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/025_Super_Hedge.png"
@@ -1345,6 +2599,58 @@
        "order": 3
       }
      ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "R U' R' U' L' U L",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "U R U R' U' L' U' L",
+         "votes": 0,
+         "etm": 7,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "U L U R U' R' U' L'",
+         "votes": 0,
+         "etm": 7,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "R' U' L' U' L U R",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
+      }
+     ],
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/026_Bad_Niky.png"
@@ -1388,6 +2694,58 @@
        "stm": 8,
        "faceMoves": "3GEN (R U L)",
        "order": 3
+      }
+     ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "L' U L U R U' R'",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "U' L' U' L U R U R'",
+         "votes": 0,
+         "etm": 7,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "L U R U R' U' L'",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "U' R' U' L' U L U R",
+         "votes": 0,
+         "etm": 7,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
       }
      ],
      "image": {
@@ -1462,6 +2820,82 @@
        "stm": 9,
        "faceMoves": "3GEN (R U L)",
        "order": 6
+      }
+     ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "R U R' U R' L R L'",
+         "votes": 5,
+         "etm": 8,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "U R U' R' L' U L R U' R'",
+         "votes": 1,
+         "etm": 9,
+         "stm": 10,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        },
+        {
+         "alg": "U' L' U' L2 R' L' R2 U R'",
+         "votes": 0,
+         "etm": 8,
+         "stm": 9,
+         "faceMoves": "3GEN (R U L)",
+         "order": 2
+        },
+        {
+         "alg": "U' L R' L' R2 U R' L' U' L",
+         "votes": 0,
+         "etm": 9,
+         "stm": 10,
+         "faceMoves": "3GEN (R U L)",
+         "order": 3
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "L U R U' R' U L'",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "U L U' R U' R' L'",
+         "votes": 0,
+         "etm": 6,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "R' L' U L2 R' L' R U R",
+         "votes": 0,
+         "etm": 9,
+         "stm": 9,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
       }
      ],
      "image": {
@@ -1541,6 +2975,90 @@
        "order": 7
       }
      ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "L' U' L U' L R' L' R",
+         "votes": 0,
+         "etm": 8,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "U' L' U L R U' R' L' U L",
+         "votes": 0,
+         "etm": 9,
+         "stm": 10,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        },
+        {
+         "alg": "U R U R2' L R L2' U' L",
+         "votes": 0,
+         "etm": 8,
+         "stm": 9,
+         "faceMoves": "3GEN (R U L)",
+         "order": 2
+        },
+        {
+         "alg": "U R' L R L2' U' L R U R'",
+         "votes": 0,
+         "etm": 9,
+         "stm": 10,
+         "faceMoves": "3GEN (R U L)",
+         "order": 3
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "L R U' R2' L R L' U' L'",
+         "votes": 0,
+         "etm": 9,
+         "stm": 9,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "R' U' L' U L U' R",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "U' R' U L' U L R",
+         "votes": 0,
+         "etm": 6,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        },
+        {
+         "alg": "U' R' U' L R L' U' L' U L",
+         "votes": 0,
+         "etm": 9,
+         "stm": 10,
+         "faceMoves": "3GEN (R U L)",
+         "order": 2
+        }
+       ]
+      }
+     ],
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/029_Left_Spam.png"
@@ -1616,6 +3134,90 @@
        "stm": 9,
        "faceMoves": "3GEN (R U L)",
        "order": 7
+      }
+     ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "L R' L' R U' R U' R'",
+         "votes": 0,
+         "etm": 8,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "U R U R' L' U' L R U R'",
+         "votes": 0,
+         "etm": 9,
+         "stm": 10,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        },
+        {
+         "alg": "R U' R2' L R L2' U L",
+         "votes": 0,
+         "etm": 8,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 2
+        },
+        {
+         "alg": "U' L R' L' R2 U R' U' L' U L",
+         "votes": 0,
+         "etm": 10,
+         "stm": 11,
+         "faceMoves": "3GEN (R U L)",
+         "order": 3
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "L R U R' U L'",
+         "votes": 0,
+         "etm": 6,
+         "stm": 6,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "U' L U' R U R' U' L'",
+         "votes": 0,
+         "etm": 7,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "R' U' R' L R L2' U' L R",
+         "votes": 0,
+         "etm": 9,
+         "stm": 9,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "U' R2' L R L2' U' L U' R",
+         "votes": 0,
+         "etm": 8,
+         "stm": 9,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        }
+       ]
       }
      ],
      "image": {
@@ -1695,6 +3297,90 @@
        "order": 7
       }
      ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "R' L R L' U L' U L",
+         "votes": 2,
+         "etm": 8,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "U' L' U' L R U' R' L' U' L",
+         "votes": 0,
+         "etm": 9,
+         "stm": 10,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        },
+        {
+         "alg": "L' U L2 R' L' R2 U' R'",
+         "votes": 0,
+         "etm": 8,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 2
+        },
+        {
+         "alg": "U R' L R L2' U' L U R U' R'",
+         "votes": 0,
+         "etm": 10,
+         "stm": 11,
+         "faceMoves": "3GEN (R U L)",
+         "order": 3
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "L U L R' L' R2 U R' L'",
+         "votes": 0,
+         "etm": 9,
+         "stm": 9,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "U L2 R' L' R2 U R' U L'",
+         "votes": 0,
+         "etm": 8,
+         "stm": 9,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "R' L' U' L U' R",
+         "votes": 0,
+         "etm": 6,
+         "stm": 6,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "U R' U L' U' L U R",
+         "votes": 0,
+         "etm": 7,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        }
+       ]
+      }
+     ],
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/031_Bad_Hedge.png"
@@ -1737,6 +3423,50 @@
        "order": 2
       }
      ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "L' U' L U' R U' R'",
+         "votes": 1,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "U L2 R' L' R2 U' R' L'",
+         "votes": 0,
+         "etm": 7,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "R' L' U' L2 R' L' R2",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
+      }
+     ],
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/032_Bad_Sexy.png"
@@ -1772,6 +3502,50 @@
        "stm": 8,
        "faceMoves": "3GEN (R U L)",
        "order": 2
+      }
+     ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "R U R' U L' U L",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "L R U R2' L R L2'",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "U' R2' L R L2' U L R",
+         "votes": 0,
+         "etm": 7,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
       }
      ],
      "image": {
@@ -1827,6 +3601,66 @@
        "order": 4
       }
      ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "L' U L U' R U R'",
+         "votes": 4,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "R' L R L' U R' L R L'",
+         "votes": 0,
+         "etm": 9,
+         "stm": 9,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "L U' L R' L' R U' L'",
+         "votes": 0,
+         "etm": 8,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "U L U' L' U L R U' R' L'",
+         "votes": 0,
+         "etm": 9,
+         "stm": 10,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "R' U' L R' L' R U' R",
+         "votes": 0,
+         "etm": 8,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
+      }
+     ],
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/034_Bad_Righty.png"
@@ -1878,6 +3712,66 @@
        "stm": 10,
        "faceMoves": "3GEN (R U L)",
        "order": 4
+      }
+     ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "R U' R' U L' U' L",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "L R' L' R U' L R' L' R",
+         "votes": 0,
+         "etm": 9,
+         "stm": 9,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "L U R' L R L' U L'",
+         "votes": 0,
+         "etm": 8,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "R' U R' L R L' U R",
+         "votes": 0,
+         "etm": 8,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 0
+        },
+        {
+         "alg": "U' R' U R U' R' L' U L R",
+         "votes": 0,
+         "etm": 9,
+         "stm": 10,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        }
+       ]
       }
      ],
      "image": {
@@ -1949,6 +3843,81 @@
        "order": 6
       }
      ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "R U' R' U' R U R'",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "2GEN (R U)",
+         "order": 0
+        },
+        {
+         "alg": "L' U' L U R' L R L'",
+         "votes": 0,
+         "etm": 8,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        },
+        {
+         "alg": "U' R U' R' U R U R'",
+         "votes": 0,
+         "etm": 7,
+         "stm": 8,
+         "faceMoves": "2GEN (R U)",
+         "order": 2
+        },
+        {
+         "alg": "U R U R' U' R U' R'",
+         "votes": 0,
+         "etm": 7,
+         "stm": 8,
+         "faceMoves": "2GEN (R U)",
+         "order": 3
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "L U' L' U' L U L'",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "2GEN (U L)",
+         "order": 0
+        },
+        {
+         "alg": "U L U L' U' L U' L'",
+         "votes": 0,
+         "etm": 7,
+         "stm": 8,
+         "faceMoves": "2GEN (U L)",
+         "order": 1
+        },
+        {
+         "alg": "U' L U' L' U L U L'",
+         "votes": 0,
+         "etm": 7,
+         "stm": 8,
+         "faceMoves": "2GEN (U L)",
+         "order": 2
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": []
+      }
+     ],
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/036_Double_Sexy.png"
@@ -2016,6 +3985,81 @@
        "stm": 8,
        "faceMoves": "2GEN (R U)",
        "order": 6
+      }
+     ],
+     "orientations": [
+      {
+       "index": 0,
+       "name": "Front Slot",
+       "algorithms": [
+        {
+         "alg": "L' U L U L' U' L",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "2GEN (U L)",
+         "order": 0
+        },
+        {
+         "alg": "R U R' U' L R' L' R",
+         "votes": 0,
+         "etm": 8,
+         "stm": 8,
+         "faceMoves": "3GEN (R U L)",
+         "order": 1
+        },
+        {
+         "alg": "U L' U L U' L' U' L",
+         "votes": 0,
+         "etm": 7,
+         "stm": 8,
+         "faceMoves": "2GEN (U L)",
+         "order": 2
+        },
+        {
+         "alg": "U' L' U' L U L' U L",
+         "votes": 0,
+         "etm": 7,
+         "stm": 8,
+         "faceMoves": "2GEN (U L)",
+         "order": 3
+        }
+       ]
+      },
+      {
+       "index": 1,
+       "name": "Left Slot ML4E",
+       "algorithms": []
+      },
+      {
+       "index": 2,
+       "name": "Right Slot ML4E",
+       "algorithms": [
+        {
+         "alg": "R' U R U R' U' R",
+         "votes": 0,
+         "etm": 7,
+         "stm": 7,
+         "faceMoves": "2GEN (R U)",
+         "order": 0
+        },
+        {
+         "alg": "U R' U R U' R' U' R",
+         "votes": 0,
+         "etm": 7,
+         "stm": 8,
+         "faceMoves": "2GEN (R U)",
+         "order": 1
+        },
+        {
+         "alg": "U' R' U' R U R' U R",
+         "votes": 0,
+         "etm": 7,
+         "stm": 8,
+         "faceMoves": "2GEN (R U)",
+         "order": 2
+        }
+       ]
       }
      ],
      "image": {

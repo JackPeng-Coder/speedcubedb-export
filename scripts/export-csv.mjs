@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { sortAlgorithms } from './lib/site.mjs';
+import { normalizeAlg, sortAlgorithms } from './lib/site.mjs';
 import { DATA, ROOT, readJson } from './lib/util.mjs';
 
 const index = readJson(path.join(DATA, 'index.json'));
@@ -19,11 +19,11 @@ function csvLine(cells) {
 }
 
 const caseRows = [[
-  'puzzle', 'category', 'subset', 'subgroup', 'case', 'standard',
-  'alternative_count', 'top1_alg', 'top1_votes', 'top1_etm', 'image', 'source_url',
+  'puzzle', 'category', 'subset', 'subgroup', 'case', 'orientations', 'orientation_count',
+  'standard', 'alternative_count', 'top1_alg', 'top1_votes', 'top1_etm', 'image', 'source_url',
 ]];
 const algRows = [[
-  'puzzle', 'category', 'subset', 'subgroup', 'case', 'role', 'rank',
+  'puzzle', 'category', 'subset', 'subgroup', 'case', 'orientation', 'role', 'rank',
   'alg', 'votes', 'etm', 'stm', 'face_moves', 'source_url',
 ]];
 
@@ -34,6 +34,17 @@ function consumePage(puzzle, category, subset, page) {
   for (const group of page.subgroups || []) {
     for (const item of group.cases || []) {
       const sorted = sortAlgorithms(item.algorithms || []);
+      const orientationNames = (item.orientations || []).map((orientation) => orientation.name).filter(Boolean);
+      const orientationMap = new Map();
+      for (const orientation of item.orientations || []) {
+        for (const alg of orientation.algorithms || []) {
+          const key = normalizeAlg(alg.alg);
+          if (!key) continue;
+          const names = orientationMap.get(key) || [];
+          if (orientation.name && !names.includes(orientation.name)) names.push(orientation.name);
+          orientationMap.set(key, names);
+        }
+      }
       caseCount++;
       caseRows.push([
         puzzle.name,
@@ -41,6 +52,8 @@ function consumePage(puzzle, category, subset, page) {
         subset ? subset.name : '',
         group.name || '',
         item.name,
+        orientationNames.join('; '),
+        orientationNames.length,
         item.standard || '',
         sorted.length,
         sorted[0]?.alg || item.standard || '',
@@ -52,7 +65,7 @@ function consumePage(puzzle, category, subset, page) {
       let rank = 0;
       if (item.standard) {
         algRows.push([
-          puzzle.name, category.name, subset ? subset.name : '', group.name || '', item.name,
+          puzzle.name, category.name, subset ? subset.name : '', group.name || '', item.name, '',
           'standard', 0, item.standard, '', '', '', '', page.url || '',
         ]);
         algCount++;
@@ -61,6 +74,7 @@ function consumePage(puzzle, category, subset, page) {
         rank++;
         algRows.push([
           puzzle.name, category.name, subset ? subset.name : '', group.name || '', item.name,
+          (orientationMap.get(normalizeAlg(alg.alg)) || []).join('; '),
           'alternative', rank, alg.alg, alg.votes ?? '', alg.etm ?? '', alg.stm ?? '', alg.faceMoves || '', page.url || '',
         ]);
         algCount++;

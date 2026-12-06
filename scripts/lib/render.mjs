@@ -81,39 +81,45 @@ function metaText(alg) {
   return parts.join(' · ');
 }
 
-function renderCase(item, alts) {
-  const sorted = sortAlgorithms(item.algorithms);
-  const hasStandard = Boolean(item.standard);
-  const take = hasStandard ? alts : Math.max(alts, 1);
-  const shown = sorted.slice(0, take);
-  const hidden = Math.max(0, sorted.length - shown.length);
-  const lines = [];
+function renderCase(item, formulaCount = 4) {
+  const orientationGroups = (item.orientations || [])
+    .map((orientation) => ({
+      name: orientation.name || '',
+      algorithms: sortAlgorithms(orientation.algorithms || []),
+    }))
+    .filter((orientation) => orientation.name || orientation.algorithms.length);
 
+  const rows = [];
+  if (orientationGroups.length > 1) {
+    for (const orientation of orientationGroups.slice(0, formulaCount)) {
+      const top = orientation.algorithms[0];
+      rows.push(top
+        ? { label: orientation.name, alg: top.alg, votes: top.votes, etm: top.etm }
+        : { label: orientation.name, alg: '—', empty: true });
+    }
+  } else {
+    if (item.standard) rows.push({ alg: item.standard });
+    for (const alg of sortAlgorithms(item.algorithms)) {
+      if (rows.length >= formulaCount) break;
+      rows.push({ alg: alg.alg, votes: alg.votes, etm: alg.etm });
+    }
+  }
+
+  const lines = [];
   lines.push('<article class="case">');
   lines.push(imageHtml(item.image));
   lines.push('<div class="case-body">');
   lines.push(`<div class="case-title"><span class="case-name">${esc(item.name)}</span></div>`);
-
-  if (hasStandard) {
-    lines.push(`<div class="standard"><span class="label">标准</span><code>${esc(item.standard)}</code></div>`);
-  } else if (shown.length) {
-    const first = shown.shift();
-    lines.push(`<div class="standard"><span class="label">首选</span><code>${esc(first.alg)}</code>${metaText(first) ? `<span class="meta">${esc(metaText(first))}</span>` : ''}</div>`);
-  }
-
-  if (shown.length) {
-    lines.push('<ol class="alts">');
-    for (const alg of shown) {
-      const meta = metaText(alg);
-      lines.push(`<li><code>${esc(alg.alg)}</code>${meta ? `<span class="meta">${esc(meta)}</span>` : ''}</li>`);
-    }
-    lines.push('</ol>');
-  }
-
-  if (!hasStandard && !shown.length && !lines.some((line) => line.includes('class="standard"'))) {
+  if (!rows.length) {
     lines.push('<div class="empty">站点未提供公式</div>');
+  } else {
+    lines.push('<div class="formulas">');
+    for (const row of rows) {
+      const meta = row.empty ? '' : metaText(row);
+      lines.push(`<div class="formula-row${row.label ? ' orientation-row' : ''}">${row.label ? `<span class="ori-label">${esc(row.label)}</span>` : ''}<code>${esc(row.alg)}</code>${meta ? `<span class="meta">${esc(meta)}</span>` : ''}</div>`);
+    }
+    lines.push('</div>');
   }
-  if (hidden) lines.push(`<div class="more">另有 ${hidden} 条备选公式，完整列表见 data/ JSON</div>`);
   lines.push('</div></article>');
   return lines.join('');
 }
@@ -132,7 +138,7 @@ export function pageTitle(page) {
   return name;
 }
 
-export function renderSection(page, { level = 2, alts = 3, index = 1, id = '', hideTitle = false } = {}) {
+export function renderSection(page, { level = 2, formulaCount = 4, index = 1, id = '', hideTitle = false } = {}) {
   const groups = page.subgroups || [];
   const caseCount = groups.reduce((sum, group) => sum + group.cases.length, 0);
   const shownGroups = groups
@@ -154,7 +160,7 @@ export function renderSection(page, { level = 2, alts = 3, index = 1, id = '', h
       out.push(`<${headingTag(level + 1)} class="group-title" id="${esc(id)}-g${groupIndex + 1}">${esc(group.name || '其他')}<span data-count="${group.cases.length}"></span></${headingTag(level + 1)}>`);
     }
     out.push('<div class="cases">');
-    for (const item of group.cases) out.push(renderCase(item, alts));
+    for (const item of group.cases) out.push(renderCase(item, formulaCount));
     out.push('</div>');
   });
   out.push('</div>');
@@ -212,7 +218,7 @@ function sectionEntriesForVolume(volume, level = 2) {
   }));
 }
 
-export function renderDocument({ volumes, title, subtitle, mode = 'split', alts = 3, generatedAt, note }) {
+export function renderDocument({ volumes, title, subtitle, mode = 'split', formulaCount = 4, generatedAt, note }) {
   const allStats = statsForPages(volumes.flatMap((volume) => volume.pages));
   const sections = volumes.reduce((sum, volume) => sum + volume.pages.length, 0);
   const stats = { ...allStats, sections };
@@ -260,7 +266,7 @@ export function renderDocument({ volumes, title, subtitle, mode = 'split', alts 
         }
         body.push(renderSection(page, {
           level: hasSubsets ? 3 : 2,
-          alts,
+          formulaCount,
           index,
           id: `sec-${volume.key}-${index}`,
           hideTitle: !hasSubsets && index === 1,
@@ -296,7 +302,7 @@ export function renderDocument({ volumes, title, subtitle, mode = 'split', alts 
         body.push(pageBreak());
         pageOpen = false;
       }
-      body.push(renderSection(page, { level: 1, alts, index, id: `sec-${volume.key}-${index}` }));
+      body.push(renderSection(page, { level: 1, formulaCount, index, id: `sec-${volume.key}-${index}` }));
       pageOpen = true;
     }
   }
@@ -387,16 +393,13 @@ a { color: #0b6b5a; text-decoration: none; }
 .case-body { min-width: 0; }
 .case-title { display: flex; align-items: baseline; gap: 2mm; margin-bottom: 0.8mm; }
 .case-name { font-weight: 700; font-size: 9.8pt; }
-.standard { background: #fff9df; border-left: 2.2px solid #c99a00; padding: 1.1mm 2mm; margin: 0.8mm 0 1mm; break-inside: avoid; }
-.standard .label { font-size: 7pt; color: #7a5c00; font-weight: 700; margin-right: 2mm; letter-spacing: 0.05em; }
-.standard code { font-size: 9.4pt; font-weight: 600; }
-.standard .meta { margin-left: 2mm; }
+.formulas { display: flex; flex-direction: column; margin-top: 0.7mm; }
+.formula-row { display: flex; align-items: baseline; gap: 2mm; padding: 0.65mm 0; border-bottom: 1px dotted #e4eeeb; break-inside: avoid; }
+.formula-row:last-child { border-bottom: 0; }
+.formula-row code { flex: 1; min-width: 0; font-size: 9.1pt; }
+.ori-label { flex: 0 0 23mm; font-size: 6.7pt; color: #0b4f43; font-weight: 700; letter-spacing: 0.01em; line-height: 1.25; }
 code { font-family: "Cascadia Mono", "Consolas", "DejaVu Sans Mono", monospace; font-size: 8.6pt; overflow-wrap: anywhere; }
-.alts { list-style: none; margin: 0; padding: 0; }
-.alts li { display: flex; align-items: baseline; gap: 2mm; padding: 0.5mm 0; break-inside: avoid; }
-.alts li code { flex: 1; min-width: 0; }
 .meta { color: #7f918c; font-size: 6.9pt; white-space: nowrap; }
-.more { color: #80938e; font-size: 6.9pt; margin-top: 0.6mm; }
 .empty { color: #80938e; font-size: 8pt; }
 .source { font-size: 7pt; color: #80938e; }
 `;
