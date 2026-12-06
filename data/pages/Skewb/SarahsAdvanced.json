@@ -18,7 +18,8 @@
  "statistics": {
   "cases": 131,
   "subgroups": 20,
-  "algorithms": 493
+  "algorithms": 493,
+  "images": 131
  },
  "subgroups": [
   {
@@ -88,7 +89,10 @@
        "order": 6
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/001_1a.png"
+     },
      "setup": ""
     },
     {
@@ -147,7 +151,10 @@
        "order": 5
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/002_1b.png"
+     },
      "setup": ""
     },
     {
@@ -198,7 +205,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/003_2a.png"
+     },
      "setup": ""
     },
     {
@@ -249,7 +259,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/004_2b.png"
+     },
      "setup": ""
     },
     {
@@ -300,7 +313,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/005_1c.png"
+     },
      "setup": ""
     },
     {
@@ -351,7 +367,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/006_1d.png"
+     },
      "setup": ""
     },
     {
@@ -394,7 +413,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/007_2c.png"
+     },
      "setup": ""
     },
     {
@@ -445,7 +467,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/008_2d.png"
+     },
      "setup": ""
     }
    ]
@@ -493,7 +518,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/009_3a.png"
+     },
      "setup": ""
     },
     {
@@ -544,7 +572,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/010_3b.png"
+     },
      "setup": ""
     },
     {
@@ -579,7 +610,10 @@
        "order": 2
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/011_4a.png"
+     },
      "setup": ""
     },
     {
@@ -622,7 +656,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/012_4b.png"
+     },
      "setup": ""
     },
     {
@@ -673,7 +710,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/013_3c.png"
+     },
      "setup": ""
     },
     {
@@ -724,7 +764,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/014_3d.png"
+     },
      "setup": ""
     },
     {
@@ -767,7 +810,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/015_4c.png"
+     },
      "setup": ""
     },
     {
@@ -810,7 +856,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/016_4d.png"
+     },
      "setup": ""
     }
    ]
@@ -866,7 +915,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/017_5a.png"
+     },
      "setup": ""
     },
     {
@@ -917,7 +969,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/018_5b.png"
+     },
      "setup": ""
     },
     {
@@ -960,7 +1015,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/019_6a.png"
+     },
      "setup": ""
     },
     {
@@ -995,7 +1053,10 @@
        "order": 2
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/020_6b.png"
+     },
      "setup": ""
     },
     {
@@ -1046,7 +1107,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/021_5c.png"
+     },
      "setup": ""
     },
     {
@@ -1097,7 +1161,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/022_5d.png"
+     },
      "setup": ""
     },
     {
@@ -1140,7 +1207,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/023_6c.png"
+     },
      "setup": ""
     },
     {
@@ -1191,7 +1261,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/024_6d.png"
+     },
      "setup": ""
     }
    ]
@@ -1223,7 +1296,10 @@
        "order": 1
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/025_7a.png"
+     },
      "setup": ""
     },
     {
@@ -1258,7 +1334,10 @@
        "order": 2
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/026_7b.png"
+     },
      "setup": ""
     },
     {
@@ -1285,7 +1364,10 @@
        "order": 1
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/027_7c.png"
+     },
      "setup": ""
     },
     {
@@ -1320,7 +1402,10 @@
        "order": 2
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/028_7d.png"
+     },
      "setup": ""
     },
     {
@@ -1355,7 +1440,10 @@
        "order": 2
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/029_8a.png"
+     },
      "setup": ""
     },
     {
@@ -1406,7 +1494,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/030_8b.png"
+     },
      "setup": ""
     },
     {
@@ -1449,7 +1540,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/031_8c.png"
+     },
      "setup": ""
     },
     {
@@ -1500,7 +1594,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/032_8d.png"
+     },
      "setup": ""
     }
    ]
@@ -1564,7 +1661,10 @@
        "order": 5
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/033_9a.png"
+     },
      "setup": ""
     },
     {
@@ -1615,7 +1715,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/034_9b.png"
+     },
      "setup": ""
     },
     {
@@ -1650,7 +1753,10 @@
        "order": 2
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/035_10a.png"
+     },
      "setup": ""
     },
     {
@@ -1685,7 +1791,10 @@
        "order": 2
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/036_10b.png"
+     },
      "setup": ""
     }
    ]
@@ -1717,7 +1826,10 @@
        "order": 1
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/037_11a.png"
+     },
      "setup": ""
     },
     {
@@ -1744,7 +1856,10 @@
        "order": 1
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/038_11b.png"
+     },
      "setup": ""
     },
     {
@@ -1795,7 +1910,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/039_12a.png"
+     },
      "setup": ""
     },
     {
@@ -1838,7 +1956,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/040_12b.png"
+     },
      "setup": ""
     },
     {
@@ -1873,7 +1994,10 @@
        "order": 2
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/041_11c.png"
+     },
      "setup": ""
     },
     {
@@ -1908,7 +2032,10 @@
        "order": 2
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/042_11d.png"
+     },
      "setup": ""
     },
     {
@@ -1943,7 +2070,10 @@
        "order": 2
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/043_12c.png"
+     },
      "setup": ""
     },
     {
@@ -1978,7 +2108,10 @@
        "order": 2
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/044_12d.png"
+     },
      "setup": ""
     }
    ]
@@ -2018,7 +2151,10 @@
        "order": 2
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/045_13a.png"
+     },
      "setup": ""
     },
     {
@@ -2053,7 +2189,10 @@
        "order": 2
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/046_13b.png"
+     },
      "setup": ""
     },
     {
@@ -2080,7 +2219,10 @@
        "order": 1
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/047_13c.png"
+     },
      "setup": ""
     },
     {
@@ -2107,7 +2249,10 @@
        "order": 1
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/048_13d.png"
+     },
      "setup": ""
     },
     {
@@ -2158,7 +2303,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/049_14a.png"
+     },
      "setup": ""
     },
     {
@@ -2201,7 +2349,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/050_14b.png"
+     },
      "setup": ""
     },
     {
@@ -2252,7 +2403,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/051_14c.png"
+     },
      "setup": ""
     },
     {
@@ -2295,7 +2449,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/052_14d.png"
+     },
      "setup": ""
     }
    ]
@@ -2343,7 +2500,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/053_15a.png"
+     },
      "setup": ""
     },
     {
@@ -2386,7 +2546,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/054_15b.png"
+     },
      "setup": ""
     }
    ]
@@ -2434,7 +2597,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/055_16.png"
+     },
      "setup": ""
     },
     {
@@ -2469,7 +2635,10 @@
        "order": 2
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/056_17a.png"
+     },
      "setup": ""
     },
     {
@@ -2512,7 +2681,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/057_17b.png"
+     },
      "setup": ""
     }
    ]
@@ -2560,7 +2732,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/058_18a.png"
+     },
      "setup": ""
     },
     {
@@ -2603,7 +2778,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/059_18b.png"
+     },
      "setup": ""
     },
     {
@@ -2646,7 +2824,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/060_18c.png"
+     },
      "setup": ""
     },
     {
@@ -2689,7 +2870,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/061_18d.png"
+     },
      "setup": ""
     },
     {
@@ -2732,7 +2916,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/062_18e.png"
+     },
      "setup": ""
     },
     {
@@ -2775,7 +2962,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/063_18f.png"
+     },
      "setup": ""
     },
     {
@@ -2818,7 +3008,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/064_18g.png"
+     },
      "setup": ""
     },
     {
@@ -2861,7 +3054,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/065_18h.png"
+     },
      "setup": ""
     }
    ]
@@ -2909,7 +3105,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/066_19a.png"
+     },
      "setup": ""
     },
     {
@@ -2952,7 +3151,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/067_19b.png"
+     },
      "setup": ""
     },
     {
@@ -2995,7 +3197,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/068_19c.png"
+     },
      "setup": ""
     },
     {
@@ -3038,7 +3243,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/069_19d.png"
+     },
      "setup": ""
     },
     {
@@ -3089,7 +3297,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/070_19e.png"
+     },
      "setup": ""
     },
     {
@@ -3140,7 +3351,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/071_19f.png"
+     },
      "setup": ""
     },
     {
@@ -3191,7 +3405,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/072_19g.png"
+     },
      "setup": ""
     },
     {
@@ -3242,7 +3459,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/073_19h.png"
+     },
      "setup": ""
     }
    ]
@@ -3266,7 +3486,10 @@
        "order": 0
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/074_20a.png"
+     },
      "setup": ""
     },
     {
@@ -3285,7 +3508,10 @@
        "order": 0
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/075_20b.png"
+     },
      "setup": ""
     },
     {
@@ -3304,7 +3530,10 @@
        "order": 0
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/076_20c.png"
+     },
      "setup": ""
     },
     {
@@ -3331,7 +3560,10 @@
        "order": 1
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/077_20d.png"
+     },
      "setup": ""
     },
     {
@@ -3358,7 +3590,10 @@
        "order": 1
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/078_20e.png"
+     },
      "setup": ""
     },
     {
@@ -3385,7 +3620,10 @@
        "order": 1
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/079_20f.png"
+     },
      "setup": ""
     },
     {
@@ -3420,7 +3658,10 @@
        "order": 2
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/080_20g.png"
+     },
      "setup": ""
     },
     {
@@ -3455,7 +3696,10 @@
        "order": 2
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/081_20h.png"
+     },
      "setup": ""
     }
    ]
@@ -3495,7 +3739,10 @@
        "order": 2
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/082_21a.png"
+     },
      "setup": ""
     },
     {
@@ -3538,7 +3785,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/083_21b.png"
+     },
      "setup": ""
     },
     {
@@ -3581,7 +3831,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/084_21c.png"
+     },
      "setup": ""
     },
     {
@@ -3632,7 +3885,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/085_21d.png"
+     },
      "setup": ""
     },
     {
@@ -3675,7 +3931,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/086_21e.png"
+     },
      "setup": ""
     },
     {
@@ -3710,7 +3969,10 @@
        "order": 2
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/087_21f.png"
+     },
      "setup": ""
     },
     {
@@ -3761,7 +4023,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/088_21g.png"
+     },
      "setup": ""
     },
     {
@@ -3796,7 +4061,10 @@
        "order": 2
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/089_21h.png"
+     },
      "setup": ""
     }
    ]
@@ -3828,7 +4096,10 @@
        "order": 1
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/090_22a.png"
+     },
      "setup": ""
     },
     {
@@ -3863,7 +4134,10 @@
        "order": 2
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/091_22b.png"
+     },
      "setup": ""
     },
     {
@@ -3898,7 +4172,10 @@
        "order": 2
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/092_22c.png"
+     },
      "setup": ""
     },
     {
@@ -3933,7 +4210,10 @@
        "order": 2
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/093_22d.png"
+     },
      "setup": ""
     }
    ]
@@ -3965,7 +4245,10 @@
        "order": 1
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/094_23a.png"
+     },
      "setup": ""
     },
     {
@@ -4000,7 +4283,10 @@
        "order": 2
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/095_23b.png"
+     },
      "setup": ""
     },
     {
@@ -4027,7 +4313,10 @@
        "order": 1
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/096_23c.png"
+     },
      "setup": ""
     },
     {
@@ -4054,7 +4343,10 @@
        "order": 1
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/097_23d.png"
+     },
      "setup": ""
     },
     {
@@ -4089,7 +4381,10 @@
        "order": 2
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/098_23e.png"
+     },
      "setup": ""
     },
     {
@@ -4140,7 +4435,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/099_23f.png"
+     },
      "setup": ""
     },
     {
@@ -4183,7 +4481,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/100_23g.png"
+     },
      "setup": ""
     },
     {
@@ -4218,7 +4519,10 @@
        "order": 2
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/101_23h.png"
+     },
      "setup": ""
     }
    ]
@@ -4250,7 +4554,10 @@
        "order": 1
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/102_24a.png"
+     },
      "setup": ""
     },
     {
@@ -4301,7 +4608,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/103_24b.png"
+     },
      "setup": ""
     },
     {
@@ -4344,7 +4654,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/104_24c.png"
+     },
      "setup": ""
     },
     {
@@ -4387,7 +4700,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/105_24d.png"
+     },
      "setup": ""
     },
     {
@@ -4430,7 +4746,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/106_25a.png"
+     },
      "setup": ""
     },
     {
@@ -4457,7 +4776,10 @@
        "order": 1
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/107_25b.png"
+     },
      "setup": ""
     },
     {
@@ -4492,7 +4814,10 @@
        "order": 2
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/108_25c.png"
+     },
      "setup": ""
     },
     {
@@ -4527,7 +4852,10 @@
        "order": 2
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/109_25d.png"
+     },
      "setup": ""
     }
    ]
@@ -4559,7 +4887,10 @@
        "order": 1
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/110_26a.png"
+     },
      "setup": ""
     },
     {
@@ -4602,7 +4933,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/111_26b.png"
+     },
      "setup": ""
     },
     {
@@ -4629,7 +4963,10 @@
        "order": 1
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/112_26c.png"
+     },
      "setup": ""
     },
     {
@@ -4664,7 +5001,10 @@
        "order": 2
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/113_26d.png"
+     },
      "setup": ""
     }
    ]
@@ -4720,7 +5060,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/114_27.png"
+     },
      "setup": ""
     },
     {
@@ -4763,7 +5106,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/115_28.png"
+     },
      "setup": ""
     },
     {
@@ -4814,7 +5160,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/116_29a.png"
+     },
      "setup": ""
     },
     {
@@ -4857,7 +5206,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/117_29b.png"
+     },
      "setup": ""
     }
    ]
@@ -4913,7 +5265,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/118_30a.png"
+     },
      "setup": ""
     },
     {
@@ -4964,7 +5319,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/119_30b.png"
+     },
      "setup": ""
     },
     {
@@ -5015,7 +5373,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/120_31.png"
+     },
      "setup": ""
     },
     {
@@ -5050,7 +5411,10 @@
        "order": 2
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/121_U_Perm.png"
+     },
      "setup": ""
     },
     {
@@ -5101,7 +5465,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/122_32.png"
+     },
      "setup": ""
     },
     {
@@ -5152,7 +5519,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/123_33.png"
+     },
      "setup": ""
     },
     {
@@ -5171,7 +5541,10 @@
        "order": 0
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/124_34a.png"
+     },
      "setup": ""
     },
     {
@@ -5198,7 +5571,10 @@
        "order": 1
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/125_34b.png"
+     },
      "setup": ""
     }
    ]
@@ -5246,7 +5622,10 @@
        "order": 3
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/126_35a.png"
+     },
      "setup": ""
     },
     {
@@ -5297,7 +5676,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/127_35b.png"
+     },
      "setup": ""
     },
     {
@@ -5348,7 +5730,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/128_36a.png"
+     },
      "setup": ""
     },
     {
@@ -5399,7 +5784,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/129_36b.png"
+     },
      "setup": ""
     },
     {
@@ -5450,7 +5838,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/130_37a.png"
+     },
      "setup": ""
     },
     {
@@ -5501,7 +5892,10 @@
        "order": 4
       }
      ],
-     "image": null,
+     "image": {
+      "type": "png",
+      "path": "images/Skewb/SarahsAdvanced/131_37b.png"
+     },
      "setup": ""
     }
    ]

@@ -4,6 +4,8 @@
 
 每个 case 直接列出前 4 条公式；F2L / Advanced F2L 按四个方向（Front Right / Front Left / Back Left / Back Right）各列最多 4 条。完整备选公式见 [data/](../data/) 目录。
 
+Skewb 的 Sarah’s Advanced 配图为实验性生成（从原站 3D 查看器的 case 起始状态渲染），其余示意图为原站图片。
+
 ## 分册
 
 | 魔方 | 套系 | Case | 页数 | 大小 | 文件 |
@@ -52,10 +54,10 @@
 | Megaminx | Megaminx PLL | 151 | 12 | 1.2 MB | [PDF](Megaminx/MegaminxPLL.pdf) |
 | Pyraminx | Last Layer | 5 | 2 | 0.2 MB | [PDF](Pyraminx/L3E.pdf) |
 | Pyraminx | Last 4 Edges | 37 | 10 | 0.4 MB | [PDF](Pyraminx/L4E.pdf) |
-| Skewb | Sarah's Advanced | 131 | 10 | 0.5 MB | [PDF](Skewb/SarahsAdvanced.pdf) |
+| Skewb | Sarah's Advanced | 131 | 10 | 4.5 MB | [PDF](Skewb/SarahsAdvanced.pdf) |
 
 ## 合并版
 
-- [SpeedCubeDB 公式全集](SpeedCubeDB-Complete.pdf) — 2699 个 case，254 页，16.0 MB（不含 1LLL；1LLL 见上方 3x3 分册）
+- [SpeedCubeDB 公式全集](SpeedCubeDB-Complete.pdf) — 2699 个 case，254 页，20.0 MB（不含 1LLL；1LLL 见上方 3x3 分册）
 
 > 数据来源：speedcubedb.com（作者 Gil Zussman）。本项目为非官方离线备份，仅供学习与个人查阅；原站内容版权归原作者所有。

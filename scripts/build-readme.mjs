@@ -137,7 +137,7 @@ node scripts/build-pdf.mjs --list
 - **PDF 公式**：每个 case 直接列出前 4 条公式（默认 4，可用 \`--formulas\` 调整）。**F2L / Advanced F2L 按四个方向（Front Right / Front Left / Back Left / Back Right）各列最多 4 条**；Pyraminx L4E 等有方向标签的套系按实际方向数展示。
 - **合并版**：按要求排除 1LLL；1LLL 保留为单独分册（3,400 个 case）。
 - **完整备选**：页面内列表 + 站点 “More Algorithms” 接口返回的全部条目，按社区票数排序；完整列表始终保存在 JSON/CSV，PDF 只取前几条。
-- **示意图**：3x3/2x2/4x4/5x5/6x6/Square-1 为站点渲染的 SVG，Megaminx/Pyraminx 为 PNG。**Skewb 的 Sarah’s Advanced 在原站没有 case 示意图**，因此该套系没有图片。
+- **示意图**：3x3/2x2/4x4/5x5/6x6/Square-1 为站点渲染的 SVG，Megaminx/Pyraminx 为 PNG。**Skewb 的 Sarah’s Advanced 原站没有 2D 图；本项目用原站 3D 查看器的 case 起始状态渲染为平面等距 PNG（实验性生成）**。
 - **1LLL 20–27**：原站未发布这 8 个子集，本项目按原站实际存在的 49 个子集导出。
 - **Megaminx PLL “Skip”**：原站该子集有 0 个 case，保留在索引中。
 
@@ -210,6 +210,7 @@ puzzle（魔方）
 - \`orientations\` 只在有方向标签的套系出现（F2L、Advanced F2L、部分 Pyraminx L4E）。每项包含 \`index\`、\`name\`（如 Front Right）和该方向自己的 \`algorithms\`（该方向的全部公式，不限于 4 条）。\`algorithms\` 是这些方向公式的扁平合集。
 - \`order\` 是该公式在站点/接口中的原始顺序；PDF 展示时按票数、步数排序。
 - 图片路径相对于仓库根目录。
+- Skewb 的 131 张图为实验性生成：脚本读取原站 3D 查看器的 case 起始状态，渲染为平面等距 PNG；可用 \`npm run images:skewb\` 重新生成。
 
 ## CSV
 

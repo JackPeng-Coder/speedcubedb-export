@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-06T04:56:36.567Z",
+ "generatedAt": "2026-12-06T06:14:52.249Z",
  "source": "https://www.speedcubedb.com",
  "formulasPerCase": 4,
- "mode": "both",
+ "mode": "combined",
  "volumes": [
   {
    "puzzle": "3x3",
@@ -587,14 +587,14 @@
    "formulas": 493,
    "sections": 1,
    "pages": 10,
-   "bytes": 482040
+   "bytes": 4689573
   }
  ],
  "combined": {
   "file": "pdf/SpeedCubeDB-Complete.pdf",
   "cases": 2699,
   "pages": 254,
-  "bytes": 16810927,
+  "bytes": 21017225,
   "excludes": [
    "1LLL"
   ]

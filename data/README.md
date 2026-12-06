@@ -54,6 +54,7 @@ puzzle（魔方）
 - `orientations` 只在有方向标签的套系出现（F2L、Advanced F2L、部分 Pyraminx L4E）。每项包含 `index`、`name`（如 Front Right）和该方向自己的 `algorithms`（该方向的全部公式，不限于 4 条）。`algorithms` 是这些方向公式的扁平合集。
 - `order` 是该公式在站点/接口中的原始顺序；PDF 展示时按票数、步数排序。
 - 图片路径相对于仓库根目录。
+- Skewb 的 131 张图为实验性生成：脚本读取原站 3D 查看器的 case 起始状态，渲染为平面等距 PNG；可用 `npm run images:skewb` 重新生成。
 
 ## CSV
 
@@ -64,5 +65,5 @@ puzzle（魔方）
 
 - Case：6,099
 - 公式：21,948
-- 示意图：5,968
+- 示意图：6,099
 - 页面 JSON：223

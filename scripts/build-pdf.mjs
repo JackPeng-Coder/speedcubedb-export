@@ -414,6 +414,8 @@ function writePdfReadme(dir, data) {
   lines.push('');
   lines.push(`每个 case 直接列出前 ${data.formulasPerCase} 条公式；F2L / Advanced F2L 按四个方向（Front Right / Front Left / Back Left / Back Right）各列最多 ${data.formulasPerCase} 条。完整备选公式见 [data/](../data/) 目录。`);
   lines.push('');
+  lines.push('Skewb 的 Sarah’s Advanced 配图为实验性生成（从原站 3D 查看器的 case 起始状态渲染），其余示意图为原站图片。');
+  lines.push('');
   if (data.volumes.length) {
     lines.push('## 分册');
     lines.push('');
