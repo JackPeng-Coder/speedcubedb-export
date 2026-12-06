@@ -20,14 +20,14 @@ Skewb 的 Sarah’s Advanced 配图为实验性生成（从原站 3D 查看器�
 | 3x3 | Second Block Last Slot | 65 | 7 | 0.1 MB | [PDF](3x3/SBLS.pdf) |
 | 3x3 | Edge Orientation (4a) | 9 | 2 | 0.1 MB | [PDF](3x3/EO4A.pdf) |
 | 3x3 | Anti PLL | 22 | 4 | 0.2 MB | [PDF](3x3/AntiPLL.pdf) |
-| 3x3 | Summer Variation | 27 | 3 | 0.2 MB | [PDF](3x3/SV.pdf) |
+| 3x3 | Summer Variation | 27 | 3 | 0.1 MB | [PDF](3x3/SV.pdf) |
 | 3x3 | Edges of the Last Layer | 25 | 4 | 0.2 MB | [PDF](3x3/ELL.pdf) |
 | 3x3 | F <R,U> F' | 42 | 4 | 0.1 MB | [PDF](3x3/FRUF.pdf) |
-| 3x3 | Corners Last Slot | 97 | 9 | 0.2 MB | [PDF](3x3/CLS.pdf) |
-| 3x3 | 1LLL | 3400 | 224 | 6.4 MB | [PDF](3x3/1LLL.pdf) |
-| 3x3 | OLLCP | 342 | 39 | 2.1 MB | [PDF](3x3/OLLCP.pdf) |
-| 3x3 | Valk Last Slot (VLS) | 189 | 22 | 1.0 MB | [PDF](3x3/VLS.pdf) |
-| 3x3 | ZBLL | 472 | 55 | 3.0 MB | [PDF](3x3/ZBLL.pdf) |
+| 3x3 | Corners Last Slot | 97 | 9 | 0.1 MB | [PDF](3x3/CLS.pdf) |
+| 3x3 | 1LLL | 3400 | 219 | 4.7 MB | [PDF](3x3/1LLL.pdf) |
+| 3x3 | OLLCP | 342 | 36 | 1.8 MB | [PDF](3x3/OLLCP.pdf) |
+| 3x3 | Valk Last Slot (VLS) | 189 | 19 | 0.8 MB | [PDF](3x3/VLS.pdf) |
+| 3x3 | ZBLL | 472 | 55 | 2.8 MB | [PDF](3x3/ZBLL.pdf) |
 | 2x2 | Ortega OLL | 7 | 2 | 0.1 MB | [PDF](2x2/OrtegaOLL.pdf) |
 | 2x2 | Ortega PBL | 6 | 2 | 0.1 MB | [PDF](2x2/OrtegaPBL.pdf) |
 | 2x2 | CLL | 40 | 6 | 0.1 MB | [PDF](2x2/CLL.pdf) |
@@ -45,19 +45,19 @@ Skewb 的 Sarah’s Advanced 配图为实验性生成（从原站 3D 查看器�
 | Square-1 | Corner Permutation (CP) | 8 | 2 | 0.1 MB | [PDF](SQ1/SQ1CP.pdf) |
 | Square-1 | SQ1 Parity | 5 | 2 | 0.1 MB | [PDF](SQ1/SQ1Parity.pdf) |
 | Square-1 | Edge Permutation (EP) | 49 | 4 | 0.1 MB | [PDF](SQ1/SQ1EP.pdf) |
-| Square-1 | Lin | 115 | 10 | 0.2 MB | [PDF](SQ1/Lin.pdf) |
+| Square-1 | Lin | 115 | 10 | 0.1 MB | [PDF](SQ1/Lin.pdf) |
 | Megaminx | Megaminx Edge Orientation | 3 | 2 | 0.1 MB | [PDF](Megaminx/MegaminxEO.pdf) |
 | Megaminx | Megaminx Corner Orientation | 16 | 2 | 0.1 MB | [PDF](Megaminx/MegaminxCO.pdf) |
 | Megaminx | Megaminx Edge Permutation | 5 | 2 | 0.1 MB | [PDF](Megaminx/MegaminxEP.pdf) |
 | Megaminx | Megaminx Corner Permutation | 15 | 2 | 0.2 MB | [PDF](Megaminx/MegaminxCP.pdf) |
-| Megaminx | Megaminx OLL | 178 | 15 | 1.0 MB | [PDF](Megaminx/MegaminxOLL.pdf) |
-| Megaminx | Megaminx PLL | 151 | 13 | 0.9 MB | [PDF](Megaminx/MegaminxPLL.pdf) |
+| Megaminx | Megaminx OLL | 178 | 15 | 0.9 MB | [PDF](Megaminx/MegaminxOLL.pdf) |
+| Megaminx | Megaminx PLL | 151 | 12 | 0.9 MB | [PDF](Megaminx/MegaminxPLL.pdf) |
 | Pyraminx | Last Layer | 5 | 2 | 0.1 MB | [PDF](Pyraminx/L3E.pdf) |
 | Pyraminx | Last 4 Edges | 37 | 10 | 0.3 MB | [PDF](Pyraminx/L4E.pdf) |
 | Skewb | Sarah's Advanced | 131 | 11 | 4.2 MB | [PDF](Skewb/SarahsAdvanced.pdf) |
 
 ## 合并版
 
-- [SpeedCubeDB 公式全集](SpeedCubeDB-Complete.pdf) — 2699 个 case，291 页，16.3 MB（不含 1LLL；1LLL 见上方 3x3 分册）
+- [SpeedCubeDB 公式全集](SpeedCubeDB-Complete.pdf) — 2699 个 case，282 页，15.3 MB（不含 1LLL；1LLL 见上方 3x3 分册）
 
 > 数据来源：speedcubedb.com（作者 Gil Zussman）。本项目为非官方离线备份，仅供学习与个人查阅；原站内容版权归原作者所有。

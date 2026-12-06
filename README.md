@@ -14,7 +14,7 @@
 - **统一配色**：所有套系使用同一套色板；章节青绿、分组蓝、Setup 琥珀、公式深灰、票数/步数浅灰
 - **字体**：Bahnschrift（标题/数字）、MiSans（正文/中文）、Cascadia Mono（公式）、Monaspace Neon（标签/数据）
 
-已生成 **45 册分套系 PDF** + **1 个合并版**（291 页，不含 1LLL），入口见 [pdf/README.md](pdf/README.md)。
+已生成 **45 册分套系 PDF** + **1 个合并版**（282 页，不含 1LLL），入口见 [pdf/README.md](pdf/README.md)。
 
 ## 统计
 
