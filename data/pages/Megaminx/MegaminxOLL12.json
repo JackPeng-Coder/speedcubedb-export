@@ -46,7 +46,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxOLL12/001_12-.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 1,
@@ -75,7 +76,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxOLL12/002_12.png"
-     }
+     },
+     "setup": ""
     }
    ]
   }

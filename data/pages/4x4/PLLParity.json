@@ -203,7 +203,8 @@
      "image": {
       "type": "svg",
       "path": "images/4x4/PLLParity/001_OPP_Parity.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 1,
@@ -344,7 +345,8 @@
      "image": {
       "type": "svg",
       "path": "images/4x4/PLLParity/002_Adj_Parity.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 2,
@@ -445,7 +447,8 @@
      "image": {
       "type": "svg",
       "path": "images/4x4/PLLParity/003_CwO.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 3,
@@ -538,7 +541,8 @@
      "image": {
       "type": "svg",
       "path": "images/4x4/PLLParity/004_CcwO.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 4,
@@ -639,7 +643,8 @@
      "image": {
       "type": "svg",
       "path": "images/4x4/PLLParity/005_W.svg"
-     }
+     },
+     "setup": ""
     }
    ]
   },
@@ -745,7 +750,8 @@
      "image": {
       "type": "svg",
       "path": "images/4x4/PLLParity/006_Pj.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 6,
@@ -790,7 +796,8 @@
      "image": {
       "type": "svg",
       "path": "images/4x4/PLLParity/007_Ba.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 7,
@@ -835,7 +842,8 @@
      "image": {
       "type": "svg",
       "path": "images/4x4/PLLParity/008_Bb.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 8,
@@ -872,7 +880,8 @@
      "image": {
       "type": "svg",
       "path": "images/4x4/PLLParity/009_Ca.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 9,
@@ -917,7 +926,8 @@
      "image": {
       "type": "svg",
       "path": "images/4x4/PLLParity/010_Cb.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 10,
@@ -962,7 +972,8 @@
      "image": {
       "type": "svg",
       "path": "images/4x4/PLLParity/011_Da.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 11,
@@ -1007,7 +1018,8 @@
      "image": {
       "type": "svg",
       "path": "images/4x4/PLLParity/012_Db.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 12,
@@ -1044,7 +1056,8 @@
      "image": {
       "type": "svg",
       "path": "images/4x4/PLLParity/013_Ka.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 13,
@@ -1089,7 +1102,8 @@
      "image": {
       "type": "svg",
       "path": "images/4x4/PLLParity/014_Kb.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 14,
@@ -1118,7 +1132,8 @@
      "image": {
       "type": "svg",
       "path": "images/4x4/PLLParity/015_M.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 15,
@@ -1163,7 +1178,8 @@
      "image": {
       "type": "svg",
       "path": "images/4x4/PLLParity/016_Pa.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 16,
@@ -1200,7 +1216,8 @@
      "image": {
       "type": "svg",
       "path": "images/4x4/PLLParity/017_Pb.svg"
-     }
+     },
+     "setup": ""
     }
    ]
   },
@@ -1282,7 +1299,8 @@
      "image": {
       "type": "svg",
       "path": "images/4x4/PLLParity/018_Diag_C.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 18,
@@ -1327,7 +1345,8 @@
      "image": {
       "type": "svg",
       "path": "images/4x4/PLLParity/019_Q.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 19,
@@ -1356,7 +1375,8 @@
      "image": {
       "type": "svg",
       "path": "images/4x4/PLLParity/020_Sa.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 20,
@@ -1385,7 +1405,8 @@
      "image": {
       "type": "svg",
       "path": "images/4x4/PLLParity/021_Sb.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 21,
@@ -1430,7 +1451,8 @@
      "image": {
       "type": "svg",
       "path": "images/4x4/PLLParity/022_X.svg"
-     }
+     },
+     "setup": ""
     }
    ]
   }

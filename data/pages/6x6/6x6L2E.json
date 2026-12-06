@@ -51,7 +51,8 @@
      "image": {
       "type": "svg",
       "path": "images/6x6/6x6L2E/001_Wing_Parity.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 1,
@@ -80,7 +81,8 @@
      "image": {
       "type": "svg",
       "path": "images/6x6/6x6L2E/002_Middle_Parity.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 2,
@@ -117,7 +119,8 @@
      "image": {
       "type": "svg",
       "path": "images/6x6/6x6L2E/003_Swap_single_piece.svg"
-     }
+     },
+     "setup": ""
     }
    ]
   }

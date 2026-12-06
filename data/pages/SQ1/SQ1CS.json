@@ -43,7 +43,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/001_Kite_Kite.svg"
-     }
+     },
+     "setup": "/"
     }
    ]
   },
@@ -77,7 +78,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/002_Left_fist_Right_fist.svg"
-     }
+     },
+     "setup": "1,-1 / -3,0 /"
     },
     {
      "index": 2,
@@ -106,7 +108,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/003_Right_fist_Left_fist.svg"
-     }
+     },
+     "setup": "/ -3,0 /"
     },
     {
      "index": 3,
@@ -135,7 +138,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/004_Barrel_Barrel.svg"
-     }
+     },
+     "setup": "/ -3,-3 /"
     }
    ]
   },
@@ -161,7 +165,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/005_Muffin_Square.svg"
-     }
+     },
+     "setup": "/ -3,0 / -2,0 /"
     },
     {
      "index": 5,
@@ -182,7 +187,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/006_Square_Muffin.svg"
-     }
+     },
+     "setup": "/ 0,3 / 0,2 /"
     },
     {
      "index": 6,
@@ -203,7 +209,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/007_Shield_Square.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,0 /"
     },
     {
      "index": 7,
@@ -224,7 +231,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/008_Square_Shield.svg"
-     }
+     },
+     "setup": "/ 0,-3 / 0,-1 /"
     },
     {
      "index": 8,
@@ -245,7 +253,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/009_Right_paw_Left_paw.svg"
-     }
+     },
+     "setup": "/ 3,0 / -5,2 /"
     },
     {
      "index": 9,
@@ -266,7 +275,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/010_Left_paw_Right_paw.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,-4 /"
     },
     {
      "index": 10,
@@ -287,7 +297,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/011_Muffin_Muffin.svg"
-     }
+     },
+     "setup": "/ -3,-3 / 2,0 /"
     },
     {
      "index": 11,
@@ -308,7 +319,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/012_Shield_Shield.svg"
-     }
+     },
+     "setup": "/ 3,3 / -1,0 /"
     },
     {
      "index": 12,
@@ -337,7 +349,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/013_Scallop_Scallop.svg"
-     }
+     },
+     "setup": "/ -3,-3 / 2,1 /"
     },
     {
      "index": 13,
@@ -358,7 +371,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/014_Barrel_Kite.svg"
-     }
+     },
+     "setup": "/ 3,0 / 3,0 /"
     },
     {
      "index": 14,
@@ -379,7 +393,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/015_Kite_Barrel.svg"
-     }
+     },
+     "setup": "/ 0,-3 / 0,-3 /"
     },
     {
      "index": 15,
@@ -400,7 +415,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/016_Scallop_Kite.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,2 /"
     },
     {
      "index": 16,
@@ -421,7 +437,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/017_Kite_Scallop.svg"
-     }
+     },
+     "setup": "/ 0,-3 / -2,-1 /"
     }
    ]
   },
@@ -447,7 +464,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/018_Star_6-2.svg"
-     }
+     },
+     "setup": "/ 0,-3 / 4,-1 / -2,-4 /"
     },
     {
      "index": 18,
@@ -468,7 +486,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/019_6-2_Star.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,-4 / 4,2 /"
     },
     {
      "index": 19,
@@ -489,7 +508,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/020_Star_8.svg"
-     }
+     },
+     "setup": "/ 3,3 / -1,-2 / 4,2 /"
     },
     {
      "index": 20,
@@ -510,7 +530,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/021_8_Star.svg"
-     }
+     },
+     "setup": "/ -3,-3 / 2,1 / -2,-4 /"
     },
     {
      "index": 21,
@@ -531,7 +552,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/022_Star_4-4.svg"
-     }
+     },
+     "setup": "/ 3,3 / -1,0 / 2,2 /"
     },
     {
      "index": 22,
@@ -552,7 +574,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/023_4-4_Star.svg"
-     }
+     },
+     "setup": "/ -3,-3 / 0,1 / -2,-2 /"
     },
     {
      "index": 23,
@@ -573,7 +596,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/024_Left_4-2_Parallel_Edges.svg"
-     }
+     },
+     "setup": "1,-1 / 3,0 / 2,1 / -2,-3 /"
     },
     {
      "index": 24,
@@ -594,7 +618,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/025_Parallel_Edges_Left_4-2.svg"
-     }
+     },
+     "setup": "/ 0,3 / 1,2 / -3,-2 /"
     },
     {
      "index": 25,
@@ -615,7 +640,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/026_Right_4-2_Parallel_Edges.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,2 / 2,3 /"
     },
     {
      "index": 26,
@@ -636,7 +662,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/027_Parallel_Edges_Right_4-2.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,2 / -2,3 / -4,0 /"
     },
     {
      "index": 27,
@@ -657,7 +684,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/028_Right_5-1_Perpendicular_Edges.svg"
-     }
+     },
+     "setup": "/ 0,-3 / -2,-1 / 0,4 /"
     },
     {
      "index": 28,
@@ -678,7 +706,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/029_Perpendicular_Edges_Right_5-1.svg"
-     }
+     },
+     "setup": "1,-1 / 3,0 / 2,1 / 4,0 /"
     },
     {
      "index": 29,
@@ -699,7 +728,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/030_Left_5-1_Perpendicular_Edges.svg"
-     }
+     },
+     "setup": "1,-1 / 0,-3 / -1,-2 / 0,-4 /"
     },
     {
      "index": 30,
@@ -720,7 +750,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/031_Perpendicular_Edges_Left_5-1.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,2 / -4,0 /"
     },
     {
      "index": 31,
@@ -741,7 +772,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/032_4-1-1_Perpendicular_Edges.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,2 / -2,0 /"
     },
     {
      "index": 32,
@@ -762,7 +794,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/033_Perpendicular_Edges_4-1-1.svg"
-     }
+     },
+     "setup": "/ 0,-3 / -2,-1 / 0,2 /"
     },
     {
      "index": 33,
@@ -783,7 +816,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/034_3-2-1_Perpendicular_Edges.svg"
-     }
+     },
+     "setup": "/ 0,-3 / 0,-1 / 0,2 /"
     },
     {
      "index": 34,
@@ -804,7 +838,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/035_Perpendicular_Edges_3-2-1.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,0 / -2,-1 /"
     },
     {
      "index": 35,
@@ -825,7 +860,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/036_3-1-2_Perpendicular_Edges.svg"
-     }
+     },
+     "setup": "/ 0,-3 / 0,-1 / 1,2 /"
     },
     {
      "index": 36,
@@ -846,7 +882,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/037_Perpendicular_Edges_3-1-2.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,0 / -2,0 /"
     },
     {
      "index": 37,
@@ -867,7 +904,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/038_3-3_Perpendicular_Edges.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,-4 / 0,2 /"
     },
     {
      "index": 38,
@@ -888,7 +926,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/039_Perpendicular_Edges_3-3.svg"
-     }
+     },
+     "setup": "1,-1 / 0,-3 / 5,-2 / 2,0 /"
     },
     {
      "index": 39,
@@ -909,7 +948,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/040_Right_5-1_Pair.svg"
-     }
+     },
+     "setup": "/ 0,3 / 1,2 / -3,2 /"
     },
     {
      "index": 40,
@@ -930,7 +970,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/041_Pair_Right_5-1.svg"
-     }
+     },
+     "setup": "1,-1 / 3,0 / 2,1 / 2,-3 /"
     },
     {
      "index": 41,
@@ -951,7 +992,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/042_Left_5-1_Pair.svg"
-     }
+     },
+     "setup": "1,-1 / 0,3 / 2,1 / 3,-2 /"
     },
     {
      "index": 42,
@@ -972,7 +1014,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/043_Pair_Left_5-1.svg"
-     }
+     },
+     "setup": "1,-1 / 3,0 / 2,1 / 2,-3 /"
     },
     {
      "index": 43,
@@ -993,7 +1036,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/044_4-1-1_Pair.svg"
-     }
+     },
+     "setup": "1,-1 / 3,0 / -4,1 / 0,-4 /"
     },
     {
      "index": 44,
@@ -1014,7 +1058,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/045_Pair_4-1-1.svg"
-     }
+     },
+     "setup": "1,-1 / 3,0 / -4,1 / 4,0 /"
     },
     {
      "index": 45,
@@ -1035,7 +1080,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/046_2-2-2_Pair.svg"
-     }
+     },
+     "setup": "/ -3,-3 / 0,-1 / 2,0 /"
     },
     {
      "index": 46,
@@ -1056,7 +1102,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/047_Pair_2-2-2.svg"
-     }
+     },
+     "setup": "/ 3,3 / 1,0 / 0,-2 /"
     },
     {
      "index": 47,
@@ -1077,7 +1124,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/048_Left_4-2_Pair.svg"
-     }
+     },
+     "setup": "/ -3,-3 / 2,1 / -2,0 /"
     },
     {
      "index": 48,
@@ -1098,7 +1146,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/049_Pair_Left_4-2.svg"
-     }
+     },
+     "setup": "/ -3,-3 / -2,-1 / 0,-2 /"
     },
     {
      "index": 49,
@@ -1119,7 +1168,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/050_Right_4-2_Pair.svg"
-     }
+     },
+     "setup": "/ 3,3 / -1,0 / 0,-4 /"
     },
     {
      "index": 50,
@@ -1140,7 +1190,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/051_Pair_Right_4-2.svg"
-     }
+     },
+     "setup": "/ 3,3 / -1,-2 / 2,0 /"
     },
     {
      "index": 51,
@@ -1161,7 +1212,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/052_6_Pair.svg"
-     }
+     },
+     "setup": "/ 3,3 / -1,-2 / 0,-4 /"
     },
     {
      "index": 52,
@@ -1182,7 +1234,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/053_Pair_6.svg"
-     }
+     },
+     "setup": "/ -3,-3 / 2,1 / 4,0 /"
     },
     {
      "index": 53,
@@ -1203,7 +1256,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/054_Right_fist_Left_paw.svg"
-     }
+     },
+     "setup": "/ 0,-3 / 0,-1 / 0,4 /"
     },
     {
      "index": 54,
@@ -1224,7 +1278,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/055_Left_paw_Right_fist.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,0 / -4,0 /"
     },
     {
      "index": 55,
@@ -1245,7 +1300,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/056_Left_fist_Right_paw.svg"
-     }
+     },
+     "setup": "/ 0,-3 / 0,-1 / 1,0 /"
     },
     {
      "index": 56,
@@ -1266,7 +1322,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/057_Right_paw_Left_fist.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,0 / 0,-1 /"
     },
     {
      "index": 57,
@@ -1287,7 +1344,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/058_Right_paw_Right_paw.svg"
-     }
+     },
+     "setup": "/ -3,-3 / 0,1 / -2,-2 / 1,-2 /"
     },
     {
      "index": 58,
@@ -1308,7 +1366,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/059_Muffin_Shield.svg"
-     }
+     },
+     "setup": "/ 0,3 / 1,2 / -3,0 /"
     },
     {
      "index": 59,
@@ -1329,7 +1388,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/060_Shield_Muffin.svg"
-     }
+     },
+     "setup": "/ -3,0 / -2,-1 / 0,3 /"
     },
     {
      "index": 60,
@@ -1350,7 +1410,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/061_Scallop_Barrel.svg"
-     }
+     },
+     "setup": "/ 3,3 / 1,0 / -4,0 /"
     },
     {
      "index": 61,
@@ -1371,7 +1432,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/062_Barrel_Scallop.svg"
-     }
+     },
+     "setup": "/ -3,-3 / 0,-1 / 0,4 /"
     }
    ]
   },
@@ -1397,7 +1459,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/063_Right_paw_Square.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,2 / 2,0 / -1,0 / 0,1"
     },
     {
      "index": 63,
@@ -1418,7 +1481,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/064_Square_Right_paw.svg"
-     }
+     },
+     "setup": "/ 0,-3 / -2,-1 / 0,-2 / 0,1 / -1,0"
     },
     {
      "index": 64,
@@ -1439,7 +1503,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/065_Left_paw_Square.svg"
-     }
+     },
+     "setup": "1,-1 / 3,0 / 2,1 / 2,0 / -2,3 /"
     },
     {
      "index": 65,
@@ -1460,7 +1525,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/066_Square_Left_paw.svg"
-     }
+     },
+     "setup": "1,-1 / 0,-3 / -1,-2 / 0,-2 / -3,2 /"
     },
     {
      "index": 66,
@@ -1481,7 +1547,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/067_Scallop_Square.svg"
-     }
+     },
+     "setup": "1,-1 / -3,0 / -1,-2 / 4,0 / -2,0 /"
     },
     {
      "index": 67,
@@ -1502,7 +1569,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/068_Square_Scallop.svg"
-     }
+     },
+     "setup": "1,-1 / 0,3 / 2,1 / 0,-4 / 0,2 /"
     },
     {
      "index": 68,
@@ -1523,7 +1591,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/069_4-1-1_Parallel_Edges.svg"
-     }
+     },
+     "setup": "1,-1 / 0,-3 / -1,-2 / 0,-4 / -3,2 /"
     },
     {
      "index": 69,
@@ -1544,7 +1613,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/070_Parallel_Edges_4-1-1.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,2 / -4,0 / 2,-3 /"
     },
     {
      "index": 70,
@@ -1565,7 +1635,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/071_6_Parallel_Edges.svg"
-     }
+     },
+     "setup": "/ 3,3 / -1,-2 / -2,-4 / -3,-2 /"
     },
     {
      "index": 71,
@@ -1586,7 +1657,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/072_Parallel_Edges_6.svg"
-     }
+     },
+     "setup": "/ 3,3 / -1,-2 / -2,-4 / -3,-2 /"
     },
     {
      "index": 72,
@@ -1607,7 +1679,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/073_3-2-1_Parallel_Edges.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,0 / -4,0 / 2,3 /"
     },
     {
      "index": 73,
@@ -1628,7 +1701,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/074_Parallel_Edges_3-2-1.svg"
-     }
+     },
+     "setup": "/ 3,3 / 1,2 / -2,0 / -4,1 /"
     },
     {
      "index": 74,
@@ -1649,7 +1723,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/075_3-1-2_Parallel_Edges.svg"
-     }
+     },
+     "setup": "/ 3,3 / -1,-2 / 2,0 / 4,-1 /"
     },
     {
      "index": 75,
@@ -1670,7 +1745,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/076_Parallel_Edges_3-1-2.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,0 / 0,-1 / -2,-3 /"
     },
     {
      "index": 76,
@@ -1691,7 +1767,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/077_3-3_Parallel_Edges.svg"
-     }
+     },
+     "setup": "/ 3,3 / -1,-2 / 2,0 / 2,-1 /"
     },
     {
      "index": 77,
@@ -1712,7 +1789,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/078_Parallel_Edges_3-3.svg"
-     }
+     },
+     "setup": "/ 3,3 / 1,2 / 0,2 / -1,2 /"
     },
     {
      "index": 78,
@@ -1733,7 +1811,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/079_Left_5-1_Parallel_Edges.svg"
-     }
+     },
+     "setup": "/ 0,3 / 1,2 / 0,4 / 3,0 /"
     },
     {
      "index": 79,
@@ -1754,7 +1833,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/080_Parallel_Edges_Left_5-1.svg"
-     }
+     },
+     "setup": "/ -3,-3 / 0,1 / 0,4 / 4,-1 /"
     },
     {
      "index": 80,
@@ -1775,7 +1855,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/081_Right_5-1_Parallel_Edges.svg"
-     }
+     },
+     "setup": "1,-1 / 0,-3 / -1,-2 / 0,-4 / -3,0 /"
     },
     {
      "index": 81,
@@ -1796,7 +1877,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/082_Parallel_Edges_Right_5-1.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,2 / -4,0 / 0,-3 /"
     },
     {
      "index": 82,
@@ -1817,7 +1899,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/083_Right_4-2_Perpendicular_Edges.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,2 / 2,-3 / 3,-4 /"
     },
     {
      "index": 83,
@@ -1838,7 +1921,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/084_Perpendicular_Edges_Right_4-2.svg"
-     }
+     },
+     "setup": "/ 0,3 / 1,2 / 3,-2 / 4,-3 /"
     },
     {
      "index": 84,
@@ -1859,7 +1943,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/085_Right_4-2_Perpendicular_Edges.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,2 / 2,-3 / 3,-4 /"
     },
     {
      "index": 85,
@@ -1880,7 +1965,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/086_Perpendicular_Edges_Left_4-2.svg"
-     }
+     },
+     "setup": "1,-1 / 3,0 / 2,1 / 4,-3 / 0,3 /"
     },
     {
      "index": 86,
@@ -1901,7 +1987,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/087_6_Perpendicular_Edges.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,2 / 2,-3 / 3,4 /"
     },
     {
      "index": 87,
@@ -1922,7 +2009,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/088_Perpendicular_Edges_6.svg"
-     }
+     },
+     "setup": "1,-1 / 3,0 / 2,1 / -2,3 / 3,2 /"
     },
     {
      "index": 88,
@@ -1943,7 +2031,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/089_3-2-1_Pair.svg"
-     }
+     },
+     "setup": "/ 0,3 / 1,2 / 3,-2 / 0,-5 /"
     },
     {
      "index": 89,
@@ -1964,7 +2053,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/090_Pair_3-2-1.svg"
-     }
+     },
+     "setup": "/ -3,0 / -2,-1 / 2,-3 / 5,0 /"
     },
     {
      "index": 90,
@@ -1985,7 +2075,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/091_3-1-2_Pair.svg"
-     }
+     },
+     "setup": "/ 0,3 / 1,2 / 3,-4 / 0,5 /"
     },
     {
      "index": 91,
@@ -2006,7 +2097,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/092_Pair_3-1-2.svg"
-     }
+     },
+     "setup": "/ 0,-3 / -2,-1 / 0,4 / 2,-2 / 0,-2"
     },
     {
      "index": 92,
@@ -2027,7 +2119,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/093_3-3_Pair.svg"
-     }
+     },
+     "setup": "/ 0,3 / 1,2 / -3,0 / 0,2 /"
     },
     {
      "index": 93,
@@ -2048,7 +2141,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/094_Pair_3-3.svg"
-     }
+     },
+     "setup": "/ -3,0 / -2,-1 / 0,3 / -2,0 /"
     },
     {
      "index": 94,
@@ -2069,7 +2163,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/095_Left_paw_Left_paw.svg"
-     }
+     },
+     "setup": "/ 3,3 / 1,2 / 2,2 / -1,0 /"
     },
     {
      "index": 95,
@@ -2090,7 +2185,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/096_Left_fist_Left_paw.svg"
-     }
+     },
+     "setup": "/ 3,0 / -5,2 / 0,4 / 0,-2 /"
     },
     {
      "index": 96,
@@ -2111,7 +2207,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/097_Left_paw_Left_fist.svg"
-     }
+     },
+     "setup": "/ 0,-3 / -2,5 / -4,0 / 2,0 /"
     },
     {
      "index": 97,
@@ -2132,7 +2229,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/098_Right_fist_Right_paw.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,0 / 2,0 /"
     },
     {
      "index": 98,
@@ -2153,7 +2251,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/099_Right_paw_Right_fist.svg"
-     }
+     },
+     "setup": "/ 0,-3 / 0,-1 / 0,-2 /"
     },
     {
      "index": 99,
@@ -2174,7 +2273,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/100_Right_paw_Muffin.svg"
-     }
+     },
+     "setup": "/ -3,-3 / 2,1 / -2,0 / 1,0 /"
     },
     {
      "index": 100,
@@ -2195,7 +2295,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/101_Muffin_Right_paw.svg"
-     }
+     },
+     "setup": "/ 3,3 / -1,-2 / 0,-2 / 1,0 /"
     },
     {
      "index": 101,
@@ -2216,7 +2317,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/102_Left_paw_Muffin.svg"
-     }
+     },
+     "setup": "/ -3,-3 / -2,-1 / 2,0 / -1,0 /"
     },
     {
      "index": 102,
@@ -2237,7 +2339,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/103_Muffin_Left_paw.svg"
-     }
+     },
+     "setup": "/ 3,3 / 1,2 / 0,-2 / 0,1 /"
     },
     {
      "index": 103,
@@ -2258,7 +2361,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/104_Left_paw_Shield.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,2 / -2,3 / 0,1 /"
     },
     {
      "index": 104,
@@ -2279,7 +2383,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/105_Shield_Left_paw.svg"
-     }
+     },
+     "setup": "/ 0,-3 / -2,-1 / -3,2 / -1,0 /"
     },
     {
      "index": 105,
@@ -2300,7 +2405,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/106_Right_paw_Shield.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,2 / 2,-3 / -1,0 /"
     },
     {
      "index": 106,
@@ -2321,7 +2427,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/107_Shield_Right_paw.svg"
-     }
+     },
+     "setup": "/ 0,-3 / -2,-1 / 3,-2 / 0,1 /"
     },
     {
      "index": 107,
@@ -2342,7 +2449,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/108_Right_fist_Shield.svg"
-     }
+     },
+     "setup": "1,-1 / 0,-3 / 5,-2 / 0,-2 / 1,2 /"
     },
     {
      "index": 108,
@@ -2363,7 +2471,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/109_Shield_Right_fist.svg"
-     }
+     },
+     "setup": "1,-1 / 0,-3 / 5,-2 / 0,-2 / 1,2 /"
     },
     {
      "index": 109,
@@ -2384,7 +2493,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/110_Left_fist_Shield.svg"
-     }
+     },
+     "setup": "1,-1 / 0,-3 / 5,-2 / 0,-2 / 1,0 /"
     },
     {
      "index": 110,
@@ -2405,7 +2515,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/111_Shield_Left_fist.svg"
-     }
+     },
+     "setup": "1,-1 / 3,0 / 2,-5 / 2,0 / 0,-1 /"
     },
     {
      "index": 111,
@@ -2426,7 +2537,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/112_Muffin_Scallop.svg"
-     }
+     },
+     "setup": "1,-1 / 0,-3 / -1,-2 / 3,-4 / 0,-2 /"
     },
     {
      "index": 112,
@@ -2447,7 +2559,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/113_Scallop_Muffin.svg"
-     }
+     },
+     "setup": "1,-1 / 3,0 / 2,1 / 4,-3 / 2,0 /"
     },
     {
      "index": 113,
@@ -2468,7 +2581,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/114_Left_fist_Scallop.svg"
-     }
+     },
+     "setup": "/ 0,3 / 1,-4 / 0,4 / -1,0 /"
     },
     {
      "index": 114,
@@ -2489,7 +2603,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/115_Scallop_Left_fist.svg"
-     }
+     },
+     "setup": "/ -3,0 / 4,-1 / -4,0 / 0,1 /"
     },
     {
      "index": 115,
@@ -2510,7 +2625,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/116_Right_fist_Scallop.svg"
-     }
+     },
+     "setup": "1,-1 / 0,-3 / -1,4 / 0,-4 / 1,0 /"
     },
     {
      "index": 116,
@@ -2531,7 +2647,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/117_Scallop_Right_fist.svg"
-     }
+     },
+     "setup": "1,-1 / 3,0 / -4,1 / 4,0 / 0,-1 /"
     },
     {
      "index": 117,
@@ -2552,7 +2669,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/118_Left_paw_Scallop.svg"
-     }
+     },
+     "setup": "1,-1 / 0,-3 / -1,-2 / 3,-2 / -3,-2 /"
     },
     {
      "index": 118,
@@ -2573,7 +2691,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/119_Scallop_Left_paw.svg"
-     }
+     },
+     "setup": "1,-1 / 3,0 / 2,1 / 2,-3 / 2,3 /"
     },
     {
      "index": 119,
@@ -2594,7 +2713,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/120_Right_paw_Scallop.svg"
-     }
+     },
+     "setup": "/ 0,3 / 1,2 / -3,2 / 3,2 /"
     },
     {
      "index": 120,
@@ -2615,7 +2735,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/121_Scallop_Right_paw.svg"
-     }
+     },
+     "setup": "/ -3,0 / -2,-1 / -2,3 / -2,-3 /"
     },
     {
      "index": 121,
@@ -2636,7 +2757,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/122_Shield_Scallop.svg"
-     }
+     },
+     "setup": "/ 3,3 / 1,2 / 0,4 / 0,-2 /"
     },
     {
      "index": 122,
@@ -2657,7 +2779,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/123_Scallop_Shield.svg"
-     }
+     },
+     "setup": "/ -3,-3 / -2,-1 / -4,0 / 2,0 /"
     },
     {
      "index": 123,
@@ -2678,7 +2801,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/124_Left_paw_Barrel.svg"
-     }
+     },
+     "setup": "1,-1 / 3,0 / 2,1 / 4,-3 / -2,1 /"
     },
     {
      "index": 124,
@@ -2699,7 +2823,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/125_Barrel_Left_paw.svg"
-     }
+     },
+     "setup": "1,-1 / 0,-3 / -1,-2 / 3,-4 / -1,2 /"
     },
     {
      "index": 125,
@@ -2720,7 +2845,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/126_Right_paw_Barrel.svg"
-     }
+     },
+     "setup": "1,-1 / 0,-3 / -1,-2 / -3,4 / -2,1 /"
     },
     {
      "index": 126,
@@ -2741,7 +2867,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/127_Barrel_Right_paw.svg"
-     }
+     },
+     "setup": "1,-1 / 3,0 / 2,1 / -4,3 / -1,2 /"
     },
     {
      "index": 127,
@@ -2762,7 +2889,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/128_Shield_Barrel.svg"
-     }
+     },
+     "setup": "/ 3,3 / 1,0 / -2,0 / 2,0 /"
     },
     {
      "index": 128,
@@ -2783,7 +2911,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/129_Barrel_Shield.svg"
-     }
+     },
+     "setup": "/ -3,-3 / 0,-1 / 0,2 / 0,-2 /"
     },
     {
      "index": 129,
@@ -2804,7 +2933,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/130_Left_paw_Kite.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,0 / -2,0 / 0,-1 /"
     },
     {
      "index": 130,
@@ -2825,7 +2955,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/131_Kite_Left_paw.svg"
-     }
+     },
+     "setup": "/ 0,-3 / 0,-1 / 1,2 / -1,0 /"
     },
     {
      "index": 131,
@@ -2846,7 +2977,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/132_Shield_Kite.svg"
-     }
+     },
+     "setup": "/ 0,-3 / 0,-1 / 1,2 / 0,2 /"
     },
     {
      "index": 132,
@@ -2867,7 +2999,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/133_Kite_Shield.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,0 / -2,0 / 2,0 /"
     },
     {
      "index": 133,
@@ -2888,7 +3021,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/134_Right_paw_Kite.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,0 / -2,-1 / 0,1 /"
     },
     {
      "index": 134,
@@ -2909,7 +3043,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/135_Kite_Right_paw.svg"
-     }
+     },
+     "setup": "/ 0,-3 / 0,-1 / 0,2 / 1,0 /"
     }
    ]
   },
@@ -2935,7 +3070,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/136_Left_fist_Square.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,2 / 2,0 / -1,-2 / 4,0 /"
     },
     {
      "index": 136,
@@ -2956,7 +3092,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/137_Square_Left_fist.svg"
-     }
+     },
+     "setup": "/ 0,-3 / -2,-1 / 0,-2 / 2,1 / 0,-4 /"
     },
     {
      "index": 137,
@@ -2977,7 +3114,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/138_Right_fist_Square.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,2 / -2,0 / 2,1 / -4,0 / 0,-1"
     },
     {
      "index": 138,
@@ -2998,7 +3136,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/139_Square_Right_fist.svg"
-     }
+     },
+     "setup": "/ 0,-3 / -2,-1 / 0,2 / -1,-2 / 0,4 / 1,0"
     },
     {
      "index": 139,
@@ -3019,7 +3158,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/140_Barrel_Square.svg"
-     }
+     },
+     "setup": "/ 3,3 / 1,0 / -2,-2 / 2,1 / -2,-2 /"
     },
     {
      "index": 140,
@@ -3040,7 +3180,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/141_Square_Barrel.svg"
-     }
+     },
+     "setup": "/ -3,-3 / 0,1 / -2,-2 / 1,-2 / -2,-2 /"
     },
     {
      "index": 141,
@@ -3061,7 +3202,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/142_Star_7-1.svg"
-     }
+     },
+     "setup": "/ 0,3 / 1,2 / 3,-2 / 2,1 / 2,0 /"
     },
     {
      "index": 142,
@@ -3082,7 +3224,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/143_7-1_Star.svg"
-     }
+     },
+     "setup": "1,-1 / 3,0 / 2,1 / -2,3 / 1,2 / 0,2 / -1,0"
     },
     {
      "index": 143,
@@ -3103,7 +3246,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/144_Star_5-3.svg"
-     }
+     },
+     "setup": "/ 0,-3 / -2,-1 / 3,-2 / 2,1 / 4,0 / 0,-3"
     },
     {
      "index": 144,
@@ -3124,7 +3268,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/145_5-3_Star.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,2 / 2,-3 / -1,-2 / 0,-4 /"
     },
     {
      "index": 145,
@@ -3145,7 +3290,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/146_2-2-2_Parallel_Edges.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,0 / -2,-1 / -2,0 / -6,3 /"
     },
     {
      "index": 146,
@@ -3166,7 +3312,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/147_Parallel_Edges_2-2-2.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,0 / -2,-1 / -2,0 / 0,-3 /"
     },
     {
      "index": 147,
@@ -3187,7 +3334,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/148_2-2-2_Perpendicular_Edges.svg"
-     }
+     },
+     "setup": "/ 0,-3 / 0,-1 / 0,2 / -2,0 / 1,0 /"
     },
     {
      "index": 148,
@@ -3208,7 +3356,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/149_Perpendicular_Edges_2-2-2.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,0 / -2,-1 / 0,-2 / 0,1 /"
     },
     {
      "index": 149,
@@ -3229,7 +3378,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/150_Left_fist_Left_fist.svg"
-     }
+     },
+     "setup": "/ 0,-3 / 0,-1 / 0,2 / 0,-2 / 0,2 /"
     },
     {
      "index": 150,
@@ -3250,7 +3400,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/151_Right_fist_Right_fist.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,0 / -2,0 / 2,0 / -2,0 /"
     },
     {
      "index": 151,
@@ -3271,7 +3422,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/152_Right_fist_Muffin.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,-4 / -2,0 / 2,1 / -4,0 /"
     },
     {
      "index": 152,
@@ -3292,7 +3444,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/153_Muffin_Right_fist.svg"
-     }
+     },
+     "setup": "/ 0,-3 / 4,-1 / 0,2 / -1,-2 / 0,4 /"
     },
     {
      "index": 153,
@@ -3313,7 +3466,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/154_Left_fist_Muffin.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,-4 / -2,0 / 0,1 / -4,0 /"
     },
     {
      "index": 154,
@@ -3334,7 +3488,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/155_Muffin_Left_fist.svg"
-     }
+     },
+     "setup": "/ 0,-3 / 4,-1 / 0,2 / -1,0 / 0,4 /"
     },
     {
      "index": 155,
@@ -3355,7 +3510,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/156_Right_fist_Barrel.svg"
-     }
+     },
+     "setup": "/ 3,3 / -1,-2 / -2,0 / 1,0 / 2,0 /"
     },
     {
      "index": 156,
@@ -3376,7 +3532,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/157_Barrel_Right_fist.svg"
-     }
+     },
+     "setup": "/ -3,-3 / 2,1 / 0,2 / 0,-1 / 0,-2 /"
     },
     {
      "index": 157,
@@ -3397,7 +3554,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/158_Left_fist_Barrel.svg"
-     }
+     },
+     "setup": "/ 3,3 / 1,2 / 2,0 / -1,0 / -2,0 /"
     },
     {
      "index": 158,
@@ -3418,7 +3576,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/159_Barrel_Left_fist.svg"
-     }
+     },
+     "setup": "/ -3,-3 / -2,-1 / 0,-2 / 0,1 / 0,2 /"
     },
     {
      "index": 159,
@@ -3439,7 +3598,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/160_Muffin_Barrel.svg"
-     }
+     },
+     "setup": "1,-1 / -3,0 / -1,0 / 2,0 / -2,0 / -2,-3 /"
     },
     {
      "index": 160,
@@ -3460,7 +3620,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/161_Barrel_Muffin.svg"
-     }
+     },
+     "setup": "1,-1 / 0,3 / 0,1 / 0,-2 / 0,2 / 3,2 /"
     },
     {
      "index": 161,
@@ -3481,7 +3642,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/162_Left_fist_Kite.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,2 / -2,0 / 0,1 / 2,0 /"
     },
     {
      "index": 162,
@@ -3502,7 +3664,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/163_Kite_Left_fist.svg"
-     }
+     },
+     "setup": "/ 0,3 / 1,2 / 0,2 / -1,0 / 0,-2 /"
     },
     {
      "index": 163,
@@ -3523,7 +3686,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/164_Right_fist_Kite.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,2 / -2,0 / 0,1 / 2,0 /"
     },
     {
      "index": 164,
@@ -3544,7 +3708,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/165_Kite_Right_fist.svg"
-     }
+     },
+     "setup": "/ 0,-3 / -2,-1 / 0,2 / -1,0 / 0,-2 /"
     },
     {
      "index": 165,
@@ -3565,7 +3730,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/166_Muffin_Kite.svg"
-     }
+     },
+     "setup": "/ 3,3 / 1,0 / -2,0 / 2,0 / -2,-3 /"
     },
     {
      "index": 166,
@@ -3586,7 +3752,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/167_Kite_Muffin.svg"
-     }
+     },
+     "setup": "/ -3,-3 / 0,1 / 0,-2 / 0,2 / -3,-2 /"
     }
    ]
   },
@@ -3612,7 +3779,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/168_Kite_Square.svg"
-     }
+     },
+     "setup": "/ 3,0 / 1,0 / -2,0 / 2,0 / -2,0 / 1,0 /"
     },
     {
      "index": 168,
@@ -3633,7 +3801,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/169_Square_Kite.svg"
-     }
+     },
+     "setup": "/ 0,-3 / 0,-1 / 0,2 / 0,-2 / 0,2 / 0,-1 /"
     }
    ]
   },
@@ -3650,7 +3819,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CS/170_Square_Square.svg"
-     }
+     },
+     "setup": ""
     }
    ]
   }

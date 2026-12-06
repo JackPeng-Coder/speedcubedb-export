@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T03:52:45.822Z",
+ "generatedAt": "2026-12-06T04:10:09.291Z",
  "source": "https://www.speedcubedb.com",
  "formulasPerCase": 4,
  "mode": "both",
@@ -14,8 +14,8 @@
    "cases": 41,
    "formulas": 1834,
    "sections": 1,
-   "pages": 8,
-   "bytes": 627483
+   "pages": 13,
+   "bytes": 578955
   },
   {
    "puzzle": "3x3",
@@ -27,8 +27,8 @@
    "cases": 54,
    "formulas": 889,
    "sections": 1,
-   "pages": 10,
-   "bytes": 794179
+   "pages": 16,
+   "bytes": 710110
   },
   {
    "puzzle": "3x3",
@@ -40,8 +40,8 @@
    "cases": 57,
    "formulas": 2103,
    "sections": 1,
-   "pages": 11,
-   "bytes": 1096516
+   "pages": 7,
+   "bytes": 735109
   },
   {
    "puzzle": "3x3",
@@ -53,8 +53,8 @@
    "cases": 21,
    "formulas": 1567,
    "sections": 1,
-   "pages": 5,
-   "bytes": 458006
+   "pages": 4,
+   "bytes": 325401
   },
   {
    "puzzle": "3x3",
@@ -66,8 +66,8 @@
    "cases": 40,
    "formulas": 441,
    "sections": 1,
-   "pages": 8,
-   "bytes": 791068
+   "pages": 6,
+   "bytes": 538123
   },
   {
    "puzzle": "3x3",
@@ -79,8 +79,8 @@
    "cases": 27,
    "formulas": 186,
    "sections": 1,
-   "pages": 5,
-   "bytes": 527761
+   "pages": 3,
+   "bytes": 366951
   },
   {
    "puzzle": "3x3",
@@ -92,8 +92,8 @@
    "cases": 42,
    "formulas": 604,
    "sections": 1,
-   "pages": 9,
-   "bytes": 829730
+   "pages": 6,
+   "bytes": 564114
   },
   {
    "puzzle": "3x3",
@@ -105,8 +105,8 @@
    "cases": 65,
    "formulas": 311,
    "sections": 1,
-   "pages": 11,
-   "bytes": 778885
+   "pages": 7,
+   "bytes": 426713
   },
   {
    "puzzle": "3x3",
@@ -118,8 +118,8 @@
    "cases": 9,
    "formulas": 60,
    "sections": 1,
-   "pages": 3,
-   "bytes": 193416
+   "pages": 2,
+   "bytes": 138390
   },
   {
    "puzzle": "3x3",
@@ -131,8 +131,8 @@
    "cases": 22,
    "formulas": 122,
    "sections": 1,
-   "pages": 4,
-   "bytes": 440195
+   "pages": 3,
+   "bytes": 310783
   },
   {
    "puzzle": "3x3",
@@ -144,8 +144,8 @@
    "cases": 27,
    "formulas": 76,
    "sections": 1,
-   "pages": 4,
-   "bytes": 347454
+   "pages": 3,
+   "bytes": 260285
   },
   {
    "puzzle": "3x3",
@@ -157,8 +157,8 @@
    "cases": 25,
    "formulas": 280,
    "sections": 1,
-   "pages": 5,
-   "bytes": 514060
+   "pages": 3,
+   "bytes": 356882
   },
   {
    "puzzle": "3x3",
@@ -170,8 +170,8 @@
    "cases": 42,
    "formulas": 125,
    "sections": 1,
-   "pages": 6,
-   "bytes": 402689
+   "pages": 4,
+   "bytes": 244389
   },
   {
    "puzzle": "3x3",
@@ -183,8 +183,8 @@
    "cases": 97,
    "formulas": 195,
    "sections": 1,
-   "pages": 13,
-   "bytes": 529423
+   "pages": 7,
+   "bytes": 341649
   },
   {
    "puzzle": "3x3",
@@ -196,8 +196,8 @@
    "cases": 3400,
    "formulas": 4377,
    "sections": 49,
-   "pages": 383,
-   "bytes": 13091944
+   "pages": 162,
+   "bytes": 9425509
   },
   {
    "puzzle": "3x3",
@@ -209,8 +209,8 @@
    "cases": 342,
    "formulas": 1390,
    "sections": 57,
-   "pages": 50,
-   "bytes": 5311400
+   "pages": 30,
+   "bytes": 3554140
   },
   {
    "puzzle": "3x3",
@@ -222,8 +222,8 @@
    "cases": 189,
    "formulas": 686,
    "sections": 7,
-   "pages": 30,
-   "bytes": 2827684
+   "pages": 16,
+   "bytes": 1888527
   },
   {
    "puzzle": "3x3",
@@ -235,8 +235,8 @@
    "cases": 472,
    "formulas": 3786,
    "sections": 7,
-   "pages": 68,
-   "bytes": 8131023
+   "pages": 43,
+   "bytes": 5271763
   },
   {
    "puzzle": "2x2",
@@ -249,7 +249,7 @@
    "formulas": 63,
    "sections": 1,
    "pages": 2,
-   "bytes": 181029
+   "bytes": 136590
   },
   {
    "puzzle": "2x2",
@@ -262,7 +262,7 @@
    "formulas": 158,
    "sections": 1,
    "pages": 2,
-   "bytes": 149681
+   "bytes": 112199
   },
   {
    "puzzle": "2x2",
@@ -274,8 +274,8 @@
    "cases": 40,
    "formulas": 429,
    "sections": 1,
-   "pages": 8,
-   "bytes": 687911
+   "pages": 5,
+   "bytes": 432569
   },
   {
    "puzzle": "2x2",
@@ -287,8 +287,8 @@
    "cases": 40,
    "formulas": 177,
    "sections": 1,
-   "pages": 8,
-   "bytes": 616469
+   "pages": 5,
+   "bytes": 381140
   },
   {
    "puzzle": "2x2",
@@ -300,8 +300,8 @@
    "cases": 40,
    "formulas": 191,
    "sections": 1,
-   "pages": 8,
-   "bytes": 649934
+   "pages": 5,
+   "bytes": 408749
   },
   {
    "puzzle": "4x4",
@@ -314,7 +314,7 @@
    "formulas": 45,
    "sections": 1,
    "pages": 2,
-   "bytes": 148552
+   "bytes": 126296
   },
   {
    "puzzle": "4x4",
@@ -326,8 +326,8 @@
    "cases": 22,
    "formulas": 139,
    "sections": 1,
-   "pages": 6,
-   "bytes": 576216
+   "pages": 5,
+   "bytes": 428797
   },
   {
    "puzzle": "5x5",
@@ -339,8 +339,8 @@
    "cases": 13,
    "formulas": 37,
    "sections": 1,
-   "pages": 3,
-   "bytes": 395396
+   "pages": 2,
+   "bytes": 295149
   },
   {
    "puzzle": "5x5",
@@ -352,8 +352,8 @@
    "cases": 18,
    "formulas": 40,
    "sections": 1,
-   "pages": 3,
-   "bytes": 494105
+   "pages": 2,
+   "bytes": 369763
   },
   {
    "puzzle": "6x6",
@@ -366,7 +366,7 @@
    "formulas": 7,
    "sections": 1,
    "pages": 2,
-   "bytes": 176929
+   "bytes": 149115
   },
   {
    "puzzle": "6x6",
@@ -378,8 +378,8 @@
    "cases": 33,
    "formulas": 35,
    "sections": 1,
-   "pages": 5,
-   "bytes": 986873
+   "pages": 3,
+   "bytes": 756513
   },
   {
    "puzzle": "SQ1",
@@ -391,8 +391,8 @@
    "cases": 170,
    "formulas": 173,
    "sections": 1,
-   "pages": 20,
-   "bytes": 318203
+   "pages": 9,
+   "bytes": 273726
   },
   {
    "puzzle": "SQ1",
@@ -405,7 +405,7 @@
    "formulas": 14,
    "sections": 1,
    "pages": 2,
-   "bytes": 110734
+   "bytes": 95804
   },
   {
    "puzzle": "SQ1",
@@ -418,7 +418,7 @@
    "formulas": 10,
    "sections": 1,
    "pages": 2,
-   "bytes": 96019
+   "bytes": 88952
   },
   {
    "puzzle": "SQ1",
@@ -431,7 +431,7 @@
    "formulas": 19,
    "sections": 1,
    "pages": 2,
-   "bytes": 126988
+   "bytes": 102837
   },
   {
    "puzzle": "SQ1",
@@ -444,7 +444,7 @@
    "formulas": 5,
    "sections": 1,
    "pages": 2,
-   "bytes": 81918
+   "bytes": 82878
   },
   {
    "puzzle": "SQ1",
@@ -456,8 +456,8 @@
    "cases": 49,
    "formulas": 52,
    "sections": 1,
-   "pages": 6,
-   "bytes": 139982
+   "pages": 4,
+   "bytes": 130347
   },
   {
    "puzzle": "SQ1",
@@ -469,8 +469,8 @@
    "cases": 115,
    "formulas": 115,
    "sections": 3,
-   "pages": 16,
-   "bytes": 202121
+   "pages": 9,
+   "bytes": 201297
   },
   {
    "puzzle": "Megaminx",
@@ -483,7 +483,7 @@
    "formulas": 3,
    "sections": 1,
    "pages": 2,
-   "bytes": 92619
+   "bytes": 92694
   },
   {
    "puzzle": "Megaminx",
@@ -495,8 +495,8 @@
    "cases": 16,
    "formulas": 32,
    "sections": 1,
-   "pages": 3,
-   "bytes": 177232
+   "pages": 2,
+   "bytes": 168730
   },
   {
    "puzzle": "Megaminx",
@@ -509,7 +509,7 @@
    "formulas": 5,
    "sections": 1,
    "pages": 2,
-   "bytes": 110329
+   "bytes": 110386
   },
   {
    "puzzle": "Megaminx",
@@ -521,8 +521,8 @@
    "cases": 15,
    "formulas": 15,
    "sections": 1,
-   "pages": 3,
-   "bytes": 187932
+   "pages": 2,
+   "bytes": 187136
   },
   {
    "puzzle": "Megaminx",
@@ -534,8 +534,8 @@
    "cases": 178,
    "formulas": 254,
    "sections": 37,
-   "pages": 25,
-   "bytes": 1131676
+   "pages": 13,
+   "bytes": 1080602
   },
   {
    "puzzle": "Megaminx",
@@ -547,8 +547,8 @@
    "cases": 151,
    "formulas": 203,
    "sections": 25,
-   "pages": 20,
-   "bytes": 1042237
+   "pages": 11,
+   "bytes": 1008575
   },
   {
    "puzzle": "Pyraminx",
@@ -561,7 +561,7 @@
    "formulas": 16,
    "sections": 1,
    "pages": 2,
-   "bytes": 107668
+   "bytes": 103469
   },
   {
    "puzzle": "Pyraminx",
@@ -573,8 +573,8 @@
    "cases": 37,
    "formulas": 186,
    "sections": 1,
-   "pages": 7,
-   "bytes": 324852
+   "pages": 9,
+   "bytes": 330799
   },
   {
    "puzzle": "Skewb",
@@ -586,14 +586,17 @@
    "cases": 131,
    "formulas": 493,
    "sections": 1,
-   "pages": 19,
-   "bytes": 510069
+   "pages": 10,
+   "bytes": 360272
   }
  ],
  "combined": {
   "file": "pdf/SpeedCubeDB-Complete.pdf",
-  "cases": 6099,
-  "pages": 760,
-  "bytes": 43778968
+  "cases": 2699,
+  "pages": 236,
+  "bytes": 21082154,
+  "excludes": [
+   "1LLL"
+  ]
  }
 }

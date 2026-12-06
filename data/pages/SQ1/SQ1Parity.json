@@ -43,7 +43,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1Parity/001_Adj_Parity.svg"
-     }
+     },
+     "setup": "0,-3 / 0,3 / 1,-4 / 0,-2 / 0,2 / -4,0 / 2,0 / 0,-2 / -2,0 / 0,-3 / 0,3 / 0,-3 / 3,0 /"
     },
     {
      "index": 1,
@@ -64,7 +65,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1Parity/002_Opp_Parity.svg"
-     }
+     },
+     "setup": "-3,0 / -3,-3 / -3,0 / -1,5 / 4,-2 / 0,2 / -4,2 / -2,4 / 1,0 / -3,-3 /"
     },
     {
      "index": 2,
@@ -85,7 +87,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1Parity/003_O_Parity.svg"
-     }
+     },
+     "setup": "-3,-3 / -3,-3 / 0,1 / -2,-2 / 0,2 / 2,2 / 0,-1 / 3,3 / -2,0 / 2,2 / 0,1"
     },
     {
      "index": 3,
@@ -106,7 +109,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1Parity/004_O-_Parity.svg"
-     }
+     },
+     "setup": "3,2 / -2,-2 / 2,0 / -3,-3 / 0,1 / -2,-2 / 0,-2 / 2,2 / 0,-1 / 3,3 /"
     },
     {
      "index": 4,
@@ -127,7 +131,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1Parity/005_W_Parity.svg"
-     }
+     },
+     "setup": "3,0 / 0,3 / 1,0 / 2,-2 / 4,0 / 4,0 / -3,2 / -1,0 / 0,-3 / 4,0 / -1,2 / 0,1"
     }
    ]
   }

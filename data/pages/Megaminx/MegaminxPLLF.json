@@ -46,7 +46,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxPLLF/001_F1-.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 1,
@@ -67,7 +68,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxPLLF/002_F1.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 2,
@@ -88,7 +90,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxPLLF/003_F2-.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 3,
@@ -109,7 +112,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxPLLF/004_F2.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 4,
@@ -130,7 +134,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxPLLF/005_F3-.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 5,
@@ -151,7 +156,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxPLLF/006_F3.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 6,
@@ -172,7 +178,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxPLLF/007_F4-.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 7,
@@ -193,7 +200,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxPLLF/008_F4.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 8,
@@ -214,7 +222,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxPLLF/009_F5-.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 9,
@@ -235,7 +244,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxPLLF/010_F5.png"
-     }
+     },
+     "setup": ""
     }
    ]
   }

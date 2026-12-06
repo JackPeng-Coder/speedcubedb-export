@@ -46,7 +46,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxOLL36/001_36A-.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 1,
@@ -67,7 +68,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxOLL36/002_36A.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 2,
@@ -96,7 +98,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxOLL36/003_36B-.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 3,
@@ -125,7 +128,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxOLL36/004_36B.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 4,
@@ -154,7 +158,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxOLL36/005_36C-.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 5,
@@ -175,7 +180,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxOLL36/006_36C.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 6,
@@ -196,7 +202,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxOLL36/007_36D-.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 7,
@@ -217,7 +224,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxOLL36/008_36D.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 8,
@@ -238,7 +246,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxOLL36/009_36E-.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 9,
@@ -267,7 +276,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxOLL36/010_36E.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 10,
@@ -288,7 +298,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxOLL36/011_36F-.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 11,
@@ -333,7 +344,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxOLL36/012_36F.png"
-     }
+     },
+     "setup": ""
     }
    ]
   }

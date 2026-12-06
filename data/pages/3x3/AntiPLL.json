@@ -75,7 +75,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/AntiPLL/001_Aa.svg"
-     }
+     },
+     "setup": "M' U L' r' U2' r U R' U2' L U' R M"
     },
     {
      "index": 1,
@@ -120,7 +121,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/AntiPLL/002_Ab.svg"
-     }
+     },
+     "setup": "L R' F' R2' U2' R' F' L F2' R' F L2' R"
     },
     {
      "index": 2,
@@ -189,7 +191,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/AntiPLL/003_E.svg"
-     }
+     },
+     "setup": "M' U R U' r' U2' F U2' r U r' U2' R' F' R"
     },
     {
      "index": 3,
@@ -266,7 +269,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/AntiPLL/004_F.svg"
-     }
+     },
+     "setup": "M' U' r' L' U2' L r U' R' U r' F2' R F' R U'"
     },
     {
      "index": 4,
@@ -311,7 +315,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/AntiPLL/005_Ga.svg"
-     }
+     },
+     "setup": "F' U2' F U R U' R2' D' r U r' D R U"
     },
     {
      "index": 5,
@@ -348,7 +353,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/AntiPLL/006_Gb.svg"
-     }
+     },
+     "setup": "R' D' r U' r' D R2' U R' U' F' U2' F U'"
     },
     {
      "index": 6,
@@ -385,7 +391,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/AntiPLL/007_Gc.svg"
-     }
+     },
+     "setup": "F2' r U r' F R U r R2' F' U' F M"
     },
     {
      "index": 7,
@@ -430,7 +437,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/AntiPLL/008_Gd.svg"
-     }
+     },
+     "setup": "F R' F R F' R' D' r U r' D R2' U R' F' U'"
     },
     {
      "index": 8,
@@ -483,7 +491,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/AntiPLL/009_H.svg"
-     }
+     },
+     "setup": "r U R' U' M2' U R U' R' U' M'"
     },
     {
      "index": 9,
@@ -544,7 +553,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/AntiPLL/010_Ja.svg"
-     }
+     },
+     "setup": "F R' F' U' F U R U' R' U' R2' U' R2' U2' R U' F' U2'"
     },
     {
      "index": 10,
@@ -589,7 +599,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/AntiPLL/011_Jb.svg"
-     }
+     },
+     "setup": "R D' F2' R2' U' r U' r' U R2' F2' D R' U"
     },
     {
      "index": 11,
@@ -658,7 +669,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/AntiPLL/012_Na.svg"
-     }
+     },
+     "setup": "L' F U2' L2' F L' F2' L F' L2' U2' F' L"
     },
     {
      "index": 12,
@@ -751,7 +763,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/AntiPLL/013_Nb.svg"
-     }
+     },
+     "setup": "R' F2' L F L2' U2' L U2' L' U2' L2' F' L' F2' R U"
     },
     {
      "index": 13,
@@ -836,7 +849,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/AntiPLL/014_Pure.svg"
-     }
+     },
+     "setup": "U' M' U2' M U2' M' U M U2' M' U2' M"
     },
     {
      "index": 14,
@@ -881,7 +895,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/AntiPLL/015_Ra.svg"
-     }
+     },
+     "setup": "U' F' U F2' R2' U F' R F U' R2' F2' U' F U"
     },
     {
      "index": 15,
@@ -926,7 +941,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/AntiPLL/016_Rb.svg"
-     }
+     },
+     "setup": "R U' R2' F2' U' R F R' U F2' R2' U R' U2'"
     },
     {
      "index": 16,
@@ -947,7 +963,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/AntiPLL/017_T.svg"
-     }
+     },
+     "setup": "F' r U r' U F2' U R U' R2' F' R F'"
     },
     {
      "index": 17,
@@ -1024,7 +1041,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/AntiPLL/018_Ua.svg"
-     }
+     },
+     "setup": "R U R' U M' U' R U' r' U2' M' U' M U"
     },
     {
      "index": 18,
@@ -1093,7 +1111,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/AntiPLL/019_Ub.svg"
-     }
+     },
+     "setup": "R' U' R U' M U R' U r U2' M U M' U"
     },
     {
      "index": 19,
@@ -1146,7 +1165,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/AntiPLL/020_V.svg"
-     }
+     },
+     "setup": "x' z' D R2' F2' D R' F' U' F D' F' U2' F' U' R2' D' z x U2'"
     },
     {
      "index": 20,
@@ -1207,7 +1227,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/AntiPLL/021_Y.svg"
-     }
+     },
+     "setup": "L R' F2' U' L' U L U' L F L' U F2' R U2' L'"
     },
     {
      "index": 21,
@@ -1284,7 +1305,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/AntiPLL/022_Z.svg"
-     }
+     },
+     "setup": "r' U M2' U' r U2' r' U M2' U' r"
     }
    ]
   }

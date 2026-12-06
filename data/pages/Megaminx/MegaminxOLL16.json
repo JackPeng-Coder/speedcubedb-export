@@ -54,7 +54,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxOLL16/001_16A-.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 1,
@@ -75,7 +76,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxOLL16/002_16A.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 2,
@@ -104,7 +106,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxOLL16/003_16B-.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 3,
@@ -125,7 +128,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxOLL16/004_16B.png"
-     }
+     },
+     "setup": ""
     }
    ]
   }

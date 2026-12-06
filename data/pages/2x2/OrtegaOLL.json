@@ -115,7 +115,8 @@
      "image": {
       "type": "svg",
       "path": "images/2x2/OrtegaOLL/001_Sune.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 1,
@@ -208,7 +209,8 @@
      "image": {
       "type": "svg",
       "path": "images/2x2/OrtegaOLL/002_Anti_Sune.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 2,
@@ -309,7 +311,8 @@
      "image": {
       "type": "svg",
       "path": "images/2x2/OrtegaOLL/003_Pi.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 3,
@@ -362,7 +365,8 @@
      "image": {
       "type": "svg",
       "path": "images/2x2/OrtegaOLL/004_P.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 4,
@@ -479,7 +483,8 @@
      "image": {
       "type": "svg",
       "path": "images/2x2/OrtegaOLL/005_L.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 5,
@@ -548,7 +553,8 @@
      "image": {
       "type": "svg",
       "path": "images/2x2/OrtegaOLL/006_T.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 6,
@@ -617,7 +623,8 @@
      "image": {
       "type": "svg",
       "path": "images/2x2/OrtegaOLL/007_H.svg"
-     }
+     },
+     "setup": ""
     }
    ]
   }

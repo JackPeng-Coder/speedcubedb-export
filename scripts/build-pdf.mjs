@@ -142,7 +142,7 @@ async function interactiveSelection() {
       }
     }
 
-    const formulaText = await ask('\n每个 case 显示几条公式？(1-8)', '4');
+    const formulaText = await ask('\n每个 case（有方向时每个方向）显示几条公式？(1-8)', '4');
     const formulaCount = Math.max(1, Math.min(8, Number(formulaText) || 4));
     console.log('\n输出方式：1 = 分册  2 = 合并  3 = 两者');
     const modeText = await ask('选择', '3');
@@ -214,7 +214,12 @@ if (!volumes.length) {
 }
 
 const totalCases = volumes.reduce((sum, volume) => sum + volume.caseCount, 0);
+const combinedVolumes = volumes.filter((volume) => !(volume.puzzle.slug === '3x3' && volume.category.id === '1LLL'));
+const combinedCases = combinedVolumes.reduce((sum, volume) => sum + volume.caseCount, 0);
 console.log(`\n已选择 ${volumes.length} 个套系，${totalCases.toLocaleString('en-US')} 个 case，每例公式数 ${formulaCount}，输出方式 ${mode}。`);
+if (combinedVolumes.length !== volumes.length) {
+  console.log(`合并版将排除 1LLL（${(totalCases - combinedCases).toLocaleString('en-US')} 个 case），合并版共 ${combinedCases.toLocaleString('en-US')} 个 case。`);
+}
 if (dryRun) {
   for (const volume of volumes) console.log(`  ${volume.puzzle.slug}/${volume.category.id} — ${volume.caseCount} cases · ${volume.sections} sections`);
   process.exit(0);
@@ -362,26 +367,29 @@ try {
     }
   }
 
-  if (mode === 'combined' || mode === 'both') {
+  if ((mode === 'combined' || mode === 'both') && combinedVolumes.length) {
     const file = path.join(outDir, 'SpeedCubeDB-Complete.pdf');
     const html = renderDocument({
-      volumes,
+      volumes: combinedVolumes,
       title: 'SpeedCubeDB 公式全集',
-      subtitle: `${new Set(volumes.map((volume) => volume.puzzle.slug)).size} 个魔方项目 · ${totalCases.toLocaleString('en-US')} 个 case · 完整层级`,
+      subtitle: `${new Set(combinedVolumes.map((volume) => volume.puzzle.slug)).size} 个魔方项目 · ${combinedCases.toLocaleString('en-US')} 个 case · 不含 1LLL`,
       mode: 'combined',
       formulaCount,
       generatedAt: index.generatedAt,
-      note: `合并版收录 ${totalCases.toLocaleString('en-US')} 个 case，覆盖全部已抓取的算法套系。每个 case 直接列出前 ${formulaCount} 条公式（F2L / Advanced F2L 按四个方向各列一条）；完整备选公式保存在 data/ JSON 中。`,
+      note: `合并版收录 ${combinedCases.toLocaleString('en-US')} 个 case，按要求排除 1LLL（1LLL 单独成册）。每个 case 直接列出公式（F2L / Advanced F2L 每个方向各列最多 ${formulaCount} 条）；完整备选公式保存在 data/ JSON 中。`,
     });
-    console.log(`\n生成合并版 SpeedCubeDB-Complete.pdf ...`);
+    console.log(`\n生成合并版 SpeedCubeDB-Complete.pdf（不含 1LLL）...`);
     const result = await generate(html, file, 'SpeedCubeDB · Complete');
     manifest.combined = {
       file: path.relative(ROOT, file).split(path.sep).join('/'),
-      cases: totalCases,
+      cases: combinedCases,
       pages: result.pages,
       bytes: result.bytes,
+      excludes: ['1LLL'],
     };
     console.log(`      ${result.pages} pages · ${(result.bytes / 1024 / 1024).toFixed(1)} MB`);
+  } else if (mode === 'combined' || mode === 'both') {
+    console.log('\n合并版已排除 1LLL，当前没有可合并的套系。');
   }
 } finally {
   if (mergeManifest && previousManifest) {
@@ -404,7 +412,7 @@ function writePdfReadme(dir, data) {
   lines.push('');
   lines.push(`生成日期：${data.generatedAt.slice(0, 10)}`);
   lines.push('');
-  lines.push(`每个 case 直接列出前 ${data.formulasPerCase} 条公式；F2L / Advanced F2L 按四个方向（Front Right / Front Left / Back Left / Back Right）各列一条。完整备选公式见 [data/](../data/) 目录。`);
+  lines.push(`每个 case 直接列出前 ${data.formulasPerCase} 条公式；F2L / Advanced F2L 按四个方向（Front Right / Front Left / Back Left / Back Right）各列最多 ${data.formulasPerCase} 条。完整备选公式见 [data/](../data/) 目录。`);
   lines.push('');
   if (data.volumes.length) {
     lines.push('## 分册');
@@ -419,7 +427,7 @@ function writePdfReadme(dir, data) {
     lines.push('');
     lines.push('## 合并版');
     lines.push('');
-    lines.push(`- [SpeedCubeDB 公式全集](${encodeURI(data.combined.file.replace(/^pdf\//, ''))}) — ${data.combined.cases} 个 case，${data.combined.pages} 页，${formatBytes(data.combined.bytes)}`);
+    lines.push(`- [SpeedCubeDB 公式全集](${encodeURI(data.combined.file.replace(/^pdf\//, ''))}) — ${data.combined.cases} 个 case，${data.combined.pages} 页，${formatBytes(data.combined.bytes)}（不含 1LLL；1LLL 见上方 3x3 分册）`);
   }
   lines.push('');
   lines.push('> 数据来源：speedcubedb.com（作者 Gil Zussman）。本项目为非官方离线备份，仅供学习与个人查阅；原站内容版权归原作者所有。');

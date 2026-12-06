@@ -120,6 +120,14 @@ export function parseCases(html) {
     const name = cleanText(row.attr('data-alg'));
     const subgroup = cleanText(row.attr('data-subgroup'));
     const href = row.find('a[data-alg-filter]').first().attr('href') || '';
+    const setupElement = row.find('.setup-case').first();
+    let setup = '';
+    if (setupElement.length) {
+      const clone = setupElement.clone();
+      clone.find('div').first().remove();
+      setup = cleanText(clone.text()).replace(/^setup:\s*/i, '');
+    }
+
     const standard = parseStandard(row);
     const algorithms = [];
     row.find('li.list-group-item').each((_, li) => {
@@ -159,6 +167,7 @@ export function parseCases(html) {
       name,
       subgroup,
       href,
+      setup,
       standard,
       algorithms,
       ...(orientations.length ? { orientations } : {}),

@@ -46,7 +46,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxPLLW/001_W.png"
-     }
+     },
+     "setup": ""
     }
    ]
   }

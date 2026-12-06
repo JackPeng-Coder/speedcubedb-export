@@ -46,7 +46,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxPLLI/001_I1-.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 1,
@@ -67,7 +68,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxPLLI/002_I1.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 2,
@@ -88,7 +90,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxPLLI/003_I2-.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 3,
@@ -109,7 +112,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxPLLI/004_I2.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 4,
@@ -138,7 +142,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxPLLI/005_I3-.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 5,
@@ -167,7 +172,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxPLLI/006_I3.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 6,
@@ -188,7 +194,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxPLLI/007_I4-.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 7,
@@ -217,7 +224,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxPLLI/008_I4.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 8,
@@ -238,7 +246,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxPLLI/009_I5-.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 9,
@@ -267,7 +276,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxPLLI/010_I5.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 10,
@@ -296,7 +306,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxPLLI/011_I6-.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 11,
@@ -317,7 +328,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxPLLI/012_I6.png"
-     }
+     },
+     "setup": ""
     }
    ]
   }

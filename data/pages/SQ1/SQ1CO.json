@@ -43,7 +43,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CO/001_2-2.svg"
-     }
+     },
+     "setup": "1,0 / -1,0"
     },
     {
      "index": 1,
@@ -88,7 +89,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CO/002_3-1.svg"
-     }
+     },
+     "setup": "1,0 / -3,0 / -1,0"
     },
     {
      "index": 2,
@@ -117,7 +119,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CO/003_Opp_Opp.svg"
-     }
+     },
+     "setup": "1,0 / -3,-3 / -1,0"
     },
     {
      "index": 3,
@@ -146,7 +149,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CO/004_Adj_Opp.svg"
-     }
+     },
+     "setup": "1,0 / 0,-3 / 0,-3 / -1,0"
     },
     {
      "index": 4,
@@ -175,7 +179,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CO/005_Opp_Adj.svg"
-     }
+     },
+     "setup": "1,0 / -3,0 / -3,0 / -1,0"
     },
     {
      "index": 5,
@@ -204,7 +209,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CO/006_1-3.svg"
-     }
+     },
+     "setup": "1,0 / -3,-6 / -1,0"
     },
     {
      "index": 6,
@@ -225,7 +231,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CO/007_0-4.svg"
-     }
+     },
+     "setup": "1,-1 / -6,-6 /"
     }
    ]
   }

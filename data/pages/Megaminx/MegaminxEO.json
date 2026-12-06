@@ -43,7 +43,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxEO/001_EO1.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 1,
@@ -64,7 +65,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxEO/002_EO2.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 2,
@@ -85,7 +87,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxEO/003_EO3.png"
-     }
+     },
+     "setup": ""
     }
    ]
   }

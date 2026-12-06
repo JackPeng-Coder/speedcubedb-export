@@ -67,7 +67,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/001_Sune.png"
-     }
+     },
+     "setup": "L' U' L U' L' U' L"
     },
     {
      "index": 1,
@@ -112,7 +113,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/002_AntiSune.png"
-     }
+     },
+     "setup": "R U R' U R U R'"
     },
     {
      "index": 2,
@@ -141,7 +143,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/003_Lefty_Bars.png"
-     }
+     },
+     "setup": "R' L' U' L U R"
     },
     {
      "index": 3,
@@ -170,7 +173,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/004_Righty_Bars.png"
-     }
+     },
+     "setup": "L R U R' U' L'"
     }
    ]
   },
@@ -288,7 +292,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/005_Sledge.png"
-     }
+     },
+     "setup": "L R' L' R"
     },
     {
      "index": 5,
@@ -401,7 +406,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/006_Hedge.png"
-     }
+     },
+     "setup": "R' L R L'"
     },
     {
      "index": 6,
@@ -562,7 +568,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/007_Clockwise.png"
-     }
+     },
+     "setup": "L' U L U R U R'"
     },
     {
      "index": 7,
@@ -723,7 +730,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/008_Counterclockwise.png"
-     }
+     },
+     "setup": "R U' R' U' L' U' L"
     },
     {
      "index": 8,
@@ -787,7 +795,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/009_Righty.png"
-     }
+     },
+     "setup": "U' R U R'"
     },
     {
      "index": 9,
@@ -851,7 +860,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/010_Lefty.png"
-     }
+     },
+     "setup": "U L' U' L"
     },
     {
      "index": 10,
@@ -915,7 +925,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/011_Sexy.png"
-     }
+     },
+     "setup": "R U' R' U"
     },
     {
      "index": 11,
@@ -979,7 +990,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/012_Left_Sexy.png"
-     }
+     },
+     "setup": "L' U L U'"
     }
    ]
   },
@@ -1079,7 +1091,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/013_2_Flip.png"
-     }
+     },
+     "setup": "U' R' U L' U L U' R"
     },
     {
      "index": 13,
@@ -1208,7 +1221,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/014_DR_Flip.png"
-     }
+     },
+     "setup": "U' R U R' U L' U' L"
     },
     {
      "index": 14,
@@ -1337,7 +1351,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/015_DL_Flip.png"
-     }
+     },
+     "setup": "U L' U' L U' R U R'"
     },
     {
      "index": 15,
@@ -1434,7 +1449,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/016_DB_Flip.png"
-     }
+     },
+     "setup": "U L' U L U' R U' R'"
     },
     {
      "index": 16,
@@ -1531,7 +1547,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/017_4_Flip.png"
-     }
+     },
+     "setup": "L' U' L R U R' L' U' L R U R'"
     }
    ]
   },
@@ -1665,7 +1682,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/018_Right_Polish_Flip.png"
-     }
+     },
+     "setup": "U L' U L R U R'"
     },
     {
      "index": 18,
@@ -1794,7 +1812,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/019_Left_Polish_Flip.png"
-     }
+     },
+     "setup": "U' R U' R' L' U' L"
     },
     {
      "index": 19,
@@ -1907,7 +1926,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/020_SUS.png"
-     }
+     },
+     "setup": "U' L R' L' R U L R' L' R"
     },
     {
      "index": 20,
@@ -2020,7 +2040,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/021_Anti_SUS.png"
-     }
+     },
+     "setup": "U R' L R L' U' R' L R L'"
     }
    ]
   },
@@ -2154,7 +2175,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/022_Good_Niky.png"
-     }
+     },
+     "setup": "L' U' L R U R'"
     },
     {
      "index": 22,
@@ -2283,7 +2305,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/023_Good_Sochi.png"
-     }
+     },
+     "setup": "R U R' L' U' L"
     },
     {
      "index": 23,
@@ -2428,7 +2451,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/024_Super_Sledge.png"
-     }
+     },
+     "setup": "U' L R' L' R2 U R'"
     },
     {
      "index": 24,
@@ -2557,7 +2581,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/025_Super_Hedge.png"
-     }
+     },
+     "setup": "R' U' L' U L2 R L'"
     },
     {
      "index": 25,
@@ -2654,7 +2679,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/026_Bad_Niky.png"
-     }
+     },
+     "setup": "U' L' U' L U R U R'"
     },
     {
      "index": 26,
@@ -2751,7 +2777,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/027_Bad_Sochi.png"
-     }
+     },
+     "setup": "U R U R' U' L' U' L"
     }
    ]
   },
@@ -2901,7 +2928,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/028_Right_Spam.png"
-     }
+     },
+     "setup": "R U R' L' U' L R U R' U'"
     },
     {
      "index": 28,
@@ -3062,7 +3090,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/029_Left_Spam.png"
-     }
+     },
+     "setup": "L' U' L R U R' L' U' L U"
     },
     {
      "index": 29,
@@ -3223,7 +3252,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/030_Bad_Sledge.png"
-     }
+     },
+     "setup": "U R U R' U R' L R L'"
     },
     {
      "index": 30,
@@ -3384,7 +3414,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/031_Bad_Hedge.png"
-     }
+     },
+     "setup": "U' L' U L R U R' L' U L U"
     }
    ]
   },
@@ -3470,7 +3501,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/032_Bad_Sexy.png"
-     }
+     },
+     "setup": "R U R' U L' U L"
     },
     {
      "index": 32,
@@ -3551,7 +3583,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/033_Bad_Ugly.png"
-     }
+     },
+     "setup": "L' U' L U' R U' R'"
     },
     {
      "index": 33,
@@ -3664,7 +3697,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/034_Bad_Righty.png"
-     }
+     },
+     "setup": "U R U' R' U L' U' L"
     },
     {
      "index": 34,
@@ -3777,7 +3811,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/035_Bad_Lefty.png"
-     }
+     },
+     "setup": "U' L' U L U' R U R'"
     },
     {
      "index": 35,
@@ -3921,7 +3956,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/036_Double_Sexy.png"
-     }
+     },
+     "setup": "U' R U' R' U R U R'"
     },
     {
      "index": 36,
@@ -4065,7 +4101,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L4E/037_Double_Ugly.png"
-     }
+     },
+     "setup": "U L' U L U' L' U' L"
     }
    ]
   }

@@ -67,7 +67,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L3E/001_Sune.png"
-     }
+     },
+     "setup": "L' U' L U' L' U' L"
     },
     {
      "index": 1,
@@ -112,7 +113,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L3E/002_AntiSune.png"
-     }
+     },
+     "setup": "R U R' U R U R'"
     },
     {
      "index": 2,
@@ -141,7 +143,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L3E/003_Lefty_Bars.png"
-     }
+     },
+     "setup": "R' L' U' L U R"
     },
     {
      "index": 3,
@@ -170,7 +173,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L3E/004_Righty_Bars.png"
-     }
+     },
+     "setup": "L R U R' U' L'"
     },
     {
      "index": 4,
@@ -215,7 +219,8 @@
      "image": {
       "type": "png",
       "path": "images/Pyraminx/L3E/005_2_Flip.png"
-     }
+     },
+     "setup": "U' R' U L' U L U' R"
     }
    ]
   }

@@ -43,7 +43,8 @@
      "image": {
       "type": "svg",
       "path": "images/5x5/L2E/001_L2E_1.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 1,
@@ -72,7 +73,8 @@
      "image": {
       "type": "svg",
       "path": "images/5x5/L2E/002_L2E_2.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 2,
@@ -109,7 +111,8 @@
      "image": {
       "type": "svg",
       "path": "images/5x5/L2E/003_L2E_3.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 3,
@@ -154,7 +157,8 @@
      "image": {
       "type": "svg",
       "path": "images/5x5/L2E/004_L2E_4.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 4,
@@ -183,7 +187,8 @@
      "image": {
       "type": "svg",
       "path": "images/5x5/L2E/005_L2E_5.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 5,
@@ -276,7 +281,8 @@
      "image": {
       "type": "svg",
       "path": "images/5x5/L2E/006_L2E_6.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 6,
@@ -305,7 +311,8 @@
      "image": {
       "type": "svg",
       "path": "images/5x5/L2E/007_L2E_7.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 7,
@@ -342,7 +349,8 @@
      "image": {
       "type": "svg",
       "path": "images/5x5/L2E/008_L2E_8.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 8,
@@ -387,7 +395,8 @@
      "image": {
       "type": "svg",
       "path": "images/5x5/L2E/009_L2E_9.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 9,
@@ -408,7 +417,8 @@
      "image": {
       "type": "svg",
       "path": "images/5x5/L2E/010_L2E_10.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 10,
@@ -429,7 +439,8 @@
      "image": {
       "type": "svg",
       "path": "images/5x5/L2E/011_L2E_11.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 11,
@@ -458,7 +469,8 @@
      "image": {
       "type": "svg",
       "path": "images/5x5/L2E/012_L2E_12.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 12,
@@ -487,7 +499,8 @@
      "image": {
       "type": "svg",
       "path": "images/5x5/L2E/013_L2E_13.svg"
-     }
+     },
+     "setup": ""
     }
    ]
   }

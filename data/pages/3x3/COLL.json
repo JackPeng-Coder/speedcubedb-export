@@ -91,7 +91,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/001_AS_1.svg"
-     }
+     },
+     "setup": "R' U2' R U R' U R"
     },
     {
      "index": 1,
@@ -184,7 +185,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/002_AS_2.svg"
-     }
+     },
+     "setup": "R2' D' R U' R' D R U' R U R' U R y'"
     },
     {
      "index": 2,
@@ -293,7 +295,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/003_AS_3.svg"
-     }
+     },
+     "setup": "R' U2' R U2' L U' R' U R L'"
     },
     {
      "index": 3,
@@ -378,7 +381,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/004_AS_4.svg"
-     }
+     },
+     "setup": "R2' F R U R U' R' F' R U' R' U R"
     },
     {
      "index": 4,
@@ -447,7 +451,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/005_AS_5.svg"
-     }
+     },
+     "setup": "L U' R' U L' U' R"
     },
     {
      "index": 5,
@@ -572,7 +577,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/006_AS_6.svg"
-     }
+     },
+     "setup": "R' D' R U' R' D R U2' R U R' U2' R U R'"
     }
    ]
   },
@@ -630,7 +636,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/007_S_1.svg"
-     }
+     },
+     "setup": "R U2' R' U' R U' R'"
     },
     {
      "index": 7,
@@ -731,7 +738,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/008_S_2.svg"
-     }
+     },
+     "setup": "R L' U' L U R' U2' L' U2' L"
     },
     {
      "index": 8,
@@ -816,7 +824,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/009_S_3.svg"
-     }
+     },
+     "setup": "R U2' R' U2' L' U R U' R' L"
     },
     {
      "index": 9,
@@ -885,7 +894,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/010_S_4.svg"
-     }
+     },
+     "setup": "R2' D R' U R D' R' U R' U' R U' R' y"
     },
     {
      "index": 10,
@@ -962,7 +972,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/011_S_5.svg"
-     }
+     },
+     "setup": "L' U R U' L U R'"
     },
     {
      "index": 11,
@@ -1063,7 +1074,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/012_S_6.svg"
-     }
+     },
+     "setup": "F R U R' U' R' F2' R U2' R U2' R' F"
     }
    ]
   },
@@ -1185,7 +1197,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/013_L_1.svg"
-     }
+     },
+     "setup": "R U R' U R U' R' U R U' R' U R U2' R' y"
     },
     {
      "index": 13,
@@ -1230,7 +1243,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/014_L_2.svg"
-     }
+     },
+     "setup": "R2' D' R U2' R' D R U2' R"
     },
     {
      "index": 14,
@@ -1299,7 +1313,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/015_L_3.svg"
-     }
+     },
+     "setup": "R2' D R' U2' R D' R' U2' R' y'"
     },
     {
      "index": 15,
@@ -1416,7 +1431,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/016_L_4.svg"
-     }
+     },
+     "setup": "R U R D R' U' R D' R2' y2'"
     },
     {
      "index": 16,
@@ -1557,7 +1573,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/017_L_5.svg"
-     }
+     },
+     "setup": "R' F' r U R U' r' F y2'"
     },
     {
      "index": 17,
@@ -1658,7 +1675,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/018_L_6.svg"
-     }
+     },
+     "setup": "R2' F' R U R U' R' F R U' R' U R y"
     }
    ]
   },
@@ -1764,7 +1782,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/019_U_1.svg"
-     }
+     },
+     "setup": "R U2' R' U' R U' R2' U2' R U R' U R"
     },
     {
      "index": 19,
@@ -1985,7 +2004,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/020_U_2.svg"
-     }
+     },
+     "setup": "R' F R' F' R U R U' R' F R U' R' U R U R' F' R"
     },
     {
      "index": 20,
@@ -2078,7 +2098,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/021_U_3.svg"
-     }
+     },
+     "setup": "R U2' R D R' U2' R D' R2' y2'"
     },
     {
      "index": 21,
@@ -2163,7 +2184,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/022_U_4.svg"
-     }
+     },
+     "setup": "F R U R' U' R U' R' U' R U R' F'"
     },
     {
      "index": 22,
@@ -2216,7 +2238,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/023_U_5.svg"
-     }
+     },
+     "setup": "R' U2' R' D' R U2' R' D R2'"
     },
     {
      "index": 23,
@@ -2333,7 +2356,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/024_U_6.svg"
-     }
+     },
+     "setup": "F U' R' U R U F' R' U2' R"
     }
    ]
   },
@@ -2479,7 +2503,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/025_T_1.svg"
-     }
+     },
+     "setup": "R' U' R U' R' U2' R2' U R' U R U2' R'"
     },
     {
      "index": 25,
@@ -2604,7 +2629,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/026_T_2.svg"
-     }
+     },
+     "setup": "L' U R' U' L R U2' R' U' R"
     },
     {
      "index": 26,
@@ -2721,7 +2747,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/027_T_3.svg"
-     }
+     },
+     "setup": "F' r U R' U' L' U l y'"
     },
     {
      "index": 27,
@@ -2854,7 +2881,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/028_T_4.svg"
-     }
+     },
+     "setup": "F R U' R' U R U R' U R U' R' F' y2'"
     },
     {
      "index": 28,
@@ -2955,7 +2983,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/029_T_5.svg"
-     }
+     },
+     "setup": "F R' F' r U R U' r' y"
     },
     {
      "index": 29,
@@ -3056,7 +3085,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/030_T_6.svg"
-     }
+     },
+     "setup": "R' U R2' D r' U2' r D' R2' U' R"
     }
    ]
   },
@@ -3122,7 +3152,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/031_Pi_1.svg"
-     }
+     },
+     "setup": "R' U2' R2' U R2' U R2' U2' R'"
     },
     {
      "index": 31,
@@ -3223,7 +3254,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/032_Pi_2.svg"
-     }
+     },
+     "setup": "R U R' U F2' R U2' R' U2' R' F2' R"
     },
     {
      "index": 32,
@@ -3300,7 +3332,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/033_Pi_3.svg"
-     }
+     },
+     "setup": "R' U2' R U2' R2' F' R U R U' R' F U R"
     },
     {
      "index": 33,
@@ -3385,7 +3418,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/034_Pi_4.svg"
-     }
+     },
+     "setup": "F U R U' R' U R U' R2' F' R U R U' R'"
     },
     {
      "index": 34,
@@ -3502,7 +3536,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/035_Pi_5.svg"
-     }
+     },
+     "setup": "L' U' L U' L' U' R U' L U R'"
     },
     {
      "index": 35,
@@ -3707,7 +3742,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/036_Pi_6.svg"
-     }
+     },
+     "setup": "R' U2' R2' U R U R2' D' R U' R' D U' R'"
     }
    ]
   },
@@ -3805,7 +3841,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/037_H_1.svg"
-     }
+     },
+     "setup": "R U2' R' U' R U R' U' R U' R'"
     },
     {
      "index": 37,
@@ -3898,7 +3935,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/038_H_2.svg"
-     }
+     },
+     "setup": "F U R U' R' U R U2' R' U' R U R' F'"
     },
     {
      "index": 38,
@@ -3975,7 +4013,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/039_H_3.svg"
-     }
+     },
+     "setup": "L' U R U' L U' R' U' R U' R'"
     },
     {
      "index": 39,
@@ -4100,7 +4139,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/COLL/040_H_4.svg"
-     }
+     },
+     "setup": "F U R U' R' U R U' R' U R U' R' F' y'"
     }
    ]
   }

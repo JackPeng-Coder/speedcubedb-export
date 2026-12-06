@@ -19,7 +19,7 @@ function csvLine(cells) {
 }
 
 const caseRows = [[
-  'puzzle', 'category', 'subset', 'subgroup', 'case', 'orientations', 'orientation_count',
+  'puzzle', 'category', 'subset', 'subgroup', 'case', 'setup', 'orientations', 'orientation_count',
   'standard', 'alternative_count', 'top1_alg', 'top1_votes', 'top1_etm', 'image', 'source_url',
 ]];
 const algRows = [[
@@ -52,6 +52,7 @@ function consumePage(puzzle, category, subset, page) {
         subset ? subset.name : '',
         group.name || '',
         item.name,
+        item.setup || '',
         orientationNames.join('; '),
         orientationNames.length,
         item.standard || '',

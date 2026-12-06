@@ -81,6 +81,16 @@ function metaText(alg) {
   return parts.join(' · ');
 }
 
+function formulaRow(alg) {
+  const meta = alg?.empty ? '' : metaText(alg || {});
+  return `<div class="formula-row"><code>${esc(alg?.alg || '—')}</code>${meta ? `<span class="meta">${esc(meta)}</span>` : ''}</div>`;
+}
+
+function setupHtml(item) {
+  if (!item.setup) return '';
+  return `<div class="setup"><span class="setup-label">Setup</span><code>${esc(item.setup)}</code></div>`;
+}
+
 function renderCase(item, formulaCount = 4) {
   const orientationGroups = (item.orientations || [])
     .map((orientation) => ({
@@ -89,35 +99,51 @@ function renderCase(item, formulaCount = 4) {
     }))
     .filter((orientation) => orientation.name || orientation.algorithms.length);
 
-  const rows = [];
+  const title = `<div class="case-title"><span class="case-name">${esc(item.name)}</span></div>`;
+  const setup = setupHtml(item);
+
   if (orientationGroups.length > 1) {
-    for (const orientation of orientationGroups.slice(0, formulaCount)) {
-      const top = orientation.algorithms[0];
-      rows.push(top
-        ? { label: orientation.name, alg: top.alg, votes: top.votes, etm: top.etm }
-        : { label: orientation.name, alg: '—', empty: true });
+    const lines = [];
+    lines.push('<article class="case orientation-case">');
+    lines.push('<div class="case-header">');
+    lines.push(imageHtml(item.image));
+    lines.push('<div class="case-body">');
+    lines.push(title, setup);
+    lines.push('</div></div>');
+    lines.push('<div class="orientation-grid">');
+    for (const orientation of orientationGroups.slice(0, 4)) {
+      const algorithms = orientation.algorithms.slice(0, formulaCount);
+      lines.push('<div class="orientation-block">');
+      lines.push(`<div class="ori-title">${esc(orientation.name || '方向')}</div>`);
+      lines.push('<div class="formulas">');
+      if (algorithms.length) {
+        for (const alg of algorithms) lines.push(formulaRow(alg));
+      } else {
+        lines.push(formulaRow({ alg: '—', empty: true }));
+      }
+      lines.push('</div></div>');
     }
-  } else {
-    if (item.standard) rows.push({ alg: item.standard });
-    for (const alg of sortAlgorithms(item.algorithms)) {
-      if (rows.length >= formulaCount) break;
-      rows.push({ alg: alg.alg, votes: alg.votes, etm: alg.etm });
-    }
+    lines.push('</div></article>');
+    return lines.join('');
+  }
+
+  const rows = [];
+  if (item.standard) rows.push({ alg: item.standard });
+  for (const alg of sortAlgorithms(item.algorithms)) {
+    if (rows.length >= formulaCount) break;
+    rows.push(alg);
   }
 
   const lines = [];
   lines.push('<article class="case">');
   lines.push(imageHtml(item.image));
   lines.push('<div class="case-body">');
-  lines.push(`<div class="case-title"><span class="case-name">${esc(item.name)}</span></div>`);
+  lines.push(title, setup);
   if (!rows.length) {
     lines.push('<div class="empty">站点未提供公式</div>');
   } else {
     lines.push('<div class="formulas">');
-    for (const row of rows) {
-      const meta = row.empty ? '' : metaText(row);
-      lines.push(`<div class="formula-row${row.label ? ' orientation-row' : ''}">${row.label ? `<span class="ori-label">${esc(row.label)}</span>` : ''}<code>${esc(row.alg)}</code>${meta ? `<span class="meta">${esc(meta)}</span>` : ''}</div>`);
-    }
+    for (const row of rows) lines.push(formulaRow(row));
     lines.push('</div>');
   }
   lines.push('</div></article>');
@@ -144,8 +170,10 @@ export function renderSection(page, { level = 2, formulaCount = 4, index = 1, id
   const shownGroups = groups
     .map((group, groupIndex) => ({ group, groupIndex }))
     .filter(({ group }) => group.cases.length);
+  const orientationMode = shownGroups.some(({ group }) =>
+    group.cases.some((item) => (item.orientations?.length || 0) > 1));
   const out = [];
-  out.push(`<div class="section" id="${esc(id)}">`);
+  out.push(`<div class="section${orientationMode ? ' orientation-section' : ''}" id="${esc(id)}">`);
   if (!hideTitle) {
     out.push(`<${headingTag(level)} class="section-title"><span class="section-no" data-no="${String(index).padStart(2, '0')}"></span>${esc(pageTitle(page))}<span class="section-count" data-count="${caseCount}"></span></${headingTag(level)}>`);
   }
@@ -227,12 +255,19 @@ export function renderDocument({ volumes, title, subtitle, mode = 'split', formu
   const pageBreak = () => '<div class="section-break"></div>';
   if (mode === 'combined') {
     body.push(renderCover({ title, subtitle, stats, generatedAt, note }));
+    const puzzleStats = new Map();
+    for (const volume of volumes) {
+      const current = puzzleStats.get(volume.puzzle.slug) || { caseCount: 0, categories: new Set() };
+      current.caseCount += volume.caseCount;
+      current.categories.add(volume.category.id);
+      puzzleStats.set(volume.puzzle.slug, current);
+    }
     const entries = [];
     let lastPuzzle = null;
     for (const volume of volumes) {
       if (volume.puzzle.slug !== lastPuzzle) {
         lastPuzzle = volume.puzzle.slug;
-        entries.push({ kind: 'group', name: volume.puzzle.name, count: volume.puzzle.caseCount });
+        entries.push({ kind: 'group', name: volume.puzzle.name, count: puzzleStats.get(volume.puzzle.slug).caseCount });
       }
       entries.push({
         id: `vol-${volume.key}`,
@@ -249,7 +284,8 @@ export function renderDocument({ volumes, title, subtitle, mode = 'split', formu
       if (volume.puzzle.slug !== puzzle?.slug) {
         if (pageOpen) body.push(pageBreak());
         puzzle = volume.puzzle;
-        body.push(`<div class="puzzle-divider" id="puzzle-${esc(puzzle.slug)}"><h1>${esc(puzzle.name)}</h1><div>${esc(puzzle.categories.length)} 个套系 · ${puzzle.caseCount.toLocaleString('en-US')} 个 case</div></div>`);
+        const statsForPuzzle = puzzleStats.get(puzzle.slug);
+        body.push(`<div class="puzzle-divider" id="puzzle-${esc(puzzle.slug)}"><h1>${esc(puzzle.name)}</h1><div>${esc(statsForPuzzle.categories.size)} 个套系 · ${statsForPuzzle.caseCount.toLocaleString('en-US')} 个 case</div></div>`);
         pageOpen = false;
       }
       if (pageOpen) body.push(pageBreak());
@@ -321,7 +357,7 @@ ${body.join('\n')}
 }
 
 const PDF_CSS = `
-@page { size: A4; margin: 17mm 13mm 15mm 13mm; }
+@page { size: A4; margin: 15mm 12mm 13mm 12mm; }
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; }
 body {
@@ -341,7 +377,7 @@ a { color: #0b6b5a; text-decoration: none; }
   break-after: page;
 }
 .cover-band {
-  margin: -17mm -13mm 0;
+  margin: -15mm -12mm 0;
   padding: 24mm 16mm 18mm;
   background: linear-gradient(135deg, #0d2d28 0%, #12463c 62%, #1a6b58 100%);
   color: #fff;
@@ -375,7 +411,7 @@ a { color: #0b6b5a; text-decoration: none; }
 .volume-head div { color: #6a7c77; font-size: 8.5pt; margin-top: 1mm; }
 .section { margin-bottom: 7mm; }
 .section-break { break-after: page; height: 0; margin: 0; }
-.section-title { font-size: 15pt; margin: 0 0 2mm; padding-left: 3mm; border-left: 4px solid #0b6b5a; line-height: 1.2; }
+.section-title { font-size: 15pt; margin: 0 0 2mm; padding-left: 3mm; border-left: 4px solid #0b6b5a; line-height: 1.2; break-after: avoid; }
 .section-no { color: #9db5ae; font-size: 10pt; margin-right: 2mm; }
 .section-no::after { content: attr(data-no); }
 .section-count { font-size: 8pt; color: #6a7c77; font-weight: 400; margin-left: 3mm; white-space: nowrap; }
@@ -385,21 +421,32 @@ a { color: #0b6b5a; text-decoration: none; }
 .group-title { font-size: 10.5pt; margin: 5mm 0 1.5mm; color: #0b4f43; border-bottom: 1px solid #cfded9; padding-bottom: 1mm; break-after: avoid; }
 .group-title span { float: right; font-size: 7.5pt; font-weight: 400; color: #80938e; }
 .group-title span::after { content: attr(data-count); }
-.cases { display: flex; flex-direction: column; }
-.case { display: grid; grid-template-columns: 23mm 1fr; gap: 3mm; padding: 2.4mm 0; border-bottom: 1px solid #dbe5e2; break-inside: avoid; }
-.diagram { width: 23mm; height: 23mm; display: flex; align-items: center; justify-content: center; background: #fbfcfc; border: 1px solid #e3ece9; border-radius: 1.2mm; overflow: hidden; }
-.diagram svg, .diagram img { width: 21mm; height: 21mm; display: block; }
-.diagram.placeholder span { font-size: 6.5pt; color: #9aaba6; text-align: center; padding: 1mm; }
+.cases { columns: 2; column-gap: 6mm; }
+.orientation-section .cases { columns: 1; }
+.case { display: grid; grid-template-columns: 16mm 1fr; gap: 2.5mm; padding: 2mm 0; border-bottom: 1px solid #dbe5e2; break-inside: avoid; width: 100%; }
+.orientation-case { display: block; padding: 2.4mm 0; }
+.case-header { display: grid; grid-template-columns: 16mm 1fr; gap: 2.5mm; }
+.orientation-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2mm 5mm; margin-top: 1mm; }
+.orientation-block { break-inside: avoid; border-top: 1px dotted #e4eeeb; padding-top: 0.8mm; }
+.ori-title { font-size: 6.9pt; color: #0b4f43; font-weight: 700; letter-spacing: 0.01em; margin-bottom: 0.2mm; }
+.orientation-block .formula-row { border-bottom: 0; padding: 0.28mm 0; }
+.orientation-block .formula-row code { font-size: 7.9pt; }
+.orientation-block .meta { font-size: 6.1pt; }
+.diagram { width: 16mm; height: 16mm; display: flex; align-items: center; justify-content: center; background: #fbfcfc; border: 1px solid #e3ece9; border-radius: 1.2mm; overflow: hidden; }
+.diagram svg, .diagram img { width: 14.5mm; height: 14.5mm; display: block; }
+.diagram.placeholder span { font-size: 6pt; color: #9aaba6; text-align: center; padding: 1mm; }
 .case-body { min-width: 0; }
-.case-title { display: flex; align-items: baseline; gap: 2mm; margin-bottom: 0.8mm; }
-.case-name { font-weight: 700; font-size: 9.8pt; }
-.formulas { display: flex; flex-direction: column; margin-top: 0.7mm; }
-.formula-row { display: flex; align-items: baseline; gap: 2mm; padding: 0.65mm 0; border-bottom: 1px dotted #e4eeeb; break-inside: avoid; }
+.case-title { display: flex; align-items: baseline; gap: 2mm; margin-bottom: 0.3mm; }
+.case-name { font-weight: 700; font-size: 9.2pt; }
+.setup { display: flex; align-items: baseline; gap: 1.5mm; margin: 0.2mm 0 0.9mm; color: #5f746e; }
+.setup-label { flex: 0 0 auto; font-size: 6.1pt; color: #0b4f43; font-weight: 700; letter-spacing: 0.03em; }
+.setup code { font-size: 7.2pt; color: #4a5f59; overflow-wrap: anywhere; }
+.formulas { display: flex; flex-direction: column; margin-top: 0.4mm; }
+.formula-row { display: flex; align-items: baseline; gap: 2mm; padding: 0.4mm 0; border-bottom: 1px dotted #e4eeeb; break-inside: avoid; }
 .formula-row:last-child { border-bottom: 0; }
-.formula-row code { flex: 1; min-width: 0; font-size: 9.1pt; }
-.ori-label { flex: 0 0 23mm; font-size: 6.7pt; color: #0b4f43; font-weight: 700; letter-spacing: 0.01em; line-height: 1.25; }
-code { font-family: "Cascadia Mono", "Consolas", "DejaVu Sans Mono", monospace; font-size: 8.6pt; overflow-wrap: anywhere; }
-.meta { color: #7f918c; font-size: 6.9pt; white-space: nowrap; }
+.formula-row code { flex: 1; min-width: 0; font-size: 8.1pt; }
+code { font-family: "Cascadia Mono", "Consolas", "DejaVu Sans Mono", monospace; font-size: 8.4pt; overflow-wrap: anywhere; }
+.meta { color: #7f918c; font-size: 6.2pt; white-space: nowrap; }
 .empty { color: #80938e; font-size: 8pt; }
 .source { font-size: 7pt; color: #80938e; }
 `;
@@ -407,7 +454,7 @@ code { font-family: "Cascadia Mono", "Consolas", "DejaVu Sans Mono", monospace; 
 export function pdfHeaderFooter(title) {
   const safe = esc(title).replace(/[<>]/g, '');
   return {
-    headerTemplate: `<div style="width:100%;font-family:Segoe UI,Arial,sans-serif;font-size:7px;color:#8a9a95;padding:0 13mm;display:flex;justify-content:space-between;"><span>${safe}</span><span>SpeedCubeDB · Offline Export</span></div>`,
-    footerTemplate: `<div style="width:100%;font-family:Segoe UI,Arial,sans-serif;font-size:7px;color:#8a9a95;padding:0 13mm;display:flex;justify-content:space-between;"><span>speedcubedb.com</span><span>Page <span class="pageNumber"></span> / <span class="totalPages"></span></span></div>`,
+    headerTemplate: `<div style="width:100%;font-family:Segoe UI,Arial,sans-serif;font-size:7px;color:#8a9a95;padding:0 12mm;display:flex;justify-content:space-between;"><span>${safe}</span><span>SpeedCubeDB · Offline Export</span></div>`,
+    footerTemplate: `<div style="width:100%;font-family:Segoe UI,Arial,sans-serif;font-size:7px;color:#8a9a95;padding:0 12mm;display:flex;justify-content:space-between;"><span>speedcubedb.com</span><span>Page <span class="pageNumber"></span> / <span class="totalPages"></span></span></div>`,
   };
 }

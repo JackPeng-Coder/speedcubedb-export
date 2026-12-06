@@ -779,7 +779,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/PLL/001_Aa.svg"
-     }
+     },
+     "setup": "x R2' D2' R U R' D2' R U' R x'"
     },
     {
      "index": 1,
@@ -1464,7 +1465,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/PLL/002_Ab.svg"
-     }
+     },
+     "setup": "x R' U R' D2' R U' R' D2' R2' x'"
     },
     {
      "index": 3,
@@ -2029,7 +2031,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/PLL/004_F.svg"
-     }
+     },
+     "setup": "R' U' R U' R' U R U R2' F' R U R U' R' F U R y'"
     },
     {
      "index": 4,
@@ -2418,7 +2421,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/PLL/005_Ga.svg"
-     }
+     },
+     "setup": "R' U' R D' U R2' U R' U R U' R U' R2' D"
     },
     {
      "index": 5,
@@ -2871,7 +2875,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/PLL/006_Gb.svg"
-     }
+     },
+     "setup": "R2' U R' U R' U' R U' R2' D U' R' U R D'"
     },
     {
      "index": 6,
@@ -3332,7 +3337,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/PLL/007_Gc.svg"
-     }
+     },
+     "setup": "D' R U R' U' D R2' U' R U' R' U R' U R2'"
     },
     {
      "index": 7,
@@ -3721,7 +3727,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/PLL/008_Gd.svg"
-     }
+     },
+     "setup": "R2' U' R U' R U R' U R2' D' U R U' R' D"
     },
     {
      "index": 9,
@@ -4798,7 +4805,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/PLL/010_Ja.svg"
-     }
+     },
+     "setup": "L' R' U2' R U R' U2' L U' R y'"
     },
     {
      "index": 10,
@@ -5291,7 +5299,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/PLL/011_Jb.svg"
-     }
+     },
+     "setup": "R U R2' F' R U R U' R' F R U' R'"
     },
     {
      "index": 13,
@@ -5664,7 +5673,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/PLL/014_Ra.svg"
-     }
+     },
+     "setup": "R U2' R D R' U R D' R' U' R' U R U R' y'"
     },
     {
      "index": 14,
@@ -5997,7 +6007,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/PLL/015_Rb.svg"
-     }
+     },
+     "setup": "R' U R U R' U' R' D' R U R' D R U2' R"
     },
     {
      "index": 15,
@@ -6346,7 +6357,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/PLL/016_T.svg"
-     }
+     },
+     "setup": "F R U' R' U R U R2' F' R U R U' R'"
     }
    ]
   },
@@ -7148,7 +7160,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/PLL/003_E.svg"
-     }
+     },
+     "setup": "x' D R U R' D' R U' R' D R U' R' D' R U R' x y'"
     },
     {
      "index": 11,
@@ -7657,7 +7670,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/PLL/012_Na.svg"
-     }
+     },
+     "setup": "R U R' U2' R U R2' F' R U R U' R' F R U' R' U' R U' R'"
     },
     {
      "index": 12,
@@ -8510,7 +8524,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/PLL/013_Nb.svg"
-     }
+     },
+     "setup": "F r' F' r U r U' r2' D' F r U r' F' D r"
     },
     {
      "index": 18,
@@ -9227,7 +9242,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/PLL/019_V.svg"
-     }
+     },
+     "setup": "D2' R' U R D' R2' U' R' U R' U R' D' R U2' R'"
     },
     {
      "index": 19,
@@ -9768,7 +9784,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/PLL/020_Y.svg"
-     }
+     },
+     "setup": "F R' F' R U R U' R' F R U' R' U R U R' F'"
     }
    ]
   },
@@ -10538,7 +10555,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/PLL/009_H.svg"
-     }
+     },
+     "setup": "M2' U' M2' U2' M2' U' M2'"
     },
     {
      "index": 16,
@@ -11103,7 +11121,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/PLL/017_Ua.svg"
-     }
+     },
+     "setup": "M2' U' M' U2' M U' M2'"
     },
     {
      "index": 17,
@@ -11660,7 +11679,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/PLL/018_Ub.svg"
-     }
+     },
+     "setup": "M2' U M' U2' M U M2'"
     },
     {
      "index": 20,
@@ -12673,7 +12693,8 @@
      "image": {
       "type": "svg",
       "path": "images/3x3/PLL/021_Z.svg"
-     }
+     },
+     "setup": "M U2' M2' U2' M U' M2' U' M2'"
     }
    ]
   }

@@ -46,7 +46,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxPLLT/001_T1.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 1,
@@ -75,7 +76,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxPLLT/002_T2-.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 2,
@@ -96,7 +98,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxPLLT/003_T2.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 3,
@@ -117,7 +120,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxPLLT/004_T3-.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 4,
@@ -138,7 +142,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxPLLT/005_T3.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 5,
@@ -167,7 +172,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxPLLT/006_T4-.png"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 6,
@@ -204,7 +210,8 @@
      "image": {
       "type": "png",
       "path": "images/Megaminx/MegaminxPLLT/007_T4.png"
-     }
+     },
+     "setup": ""
     }
    ]
   }

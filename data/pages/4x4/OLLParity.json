@@ -235,7 +235,8 @@
      "image": {
       "type": "svg",
       "path": "images/4x4/OLLParity/001_Basic.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 1,
@@ -368,7 +369,8 @@
      "image": {
       "type": "svg",
       "path": "images/4x4/OLLParity/002_Pure.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 2,
@@ -421,7 +423,8 @@
      "image": {
       "type": "svg",
       "path": "images/4x4/OLLParity/003_M.svg"
-     }
+     },
+     "setup": ""
     }
    ]
   }

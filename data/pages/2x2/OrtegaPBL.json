@@ -427,7 +427,8 @@
      "image": {
       "type": "svg",
       "path": "images/2x2/OrtegaPBL/001_Adj.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 1,
@@ -640,7 +641,8 @@
      "image": {
       "type": "svg",
       "path": "images/2x2/OrtegaPBL/002_Opp.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 2,
@@ -765,7 +767,8 @@
      "image": {
       "type": "svg",
       "path": "images/2x2/OrtegaPBL/003_Opp_Opp.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 3,
@@ -962,7 +965,8 @@
      "image": {
       "type": "svg",
       "path": "images/2x2/OrtegaPBL/004_Adj_Adj.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 4,
@@ -1111,7 +1115,8 @@
      "image": {
       "type": "svg",
       "path": "images/2x2/OrtegaPBL/005_Adj_Opp.svg"
-     }
+     },
+     "setup": ""
     },
     {
      "index": 5,
@@ -1364,7 +1369,8 @@
      "image": {
       "type": "svg",
       "path": "images/2x2/OrtegaPBL/006_Opp_Adj.svg"
-     }
+     },
+     "setup": ""
     }
    ]
   }

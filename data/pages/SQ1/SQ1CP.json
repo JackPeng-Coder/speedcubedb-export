@@ -51,7 +51,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CP/001_Adj_Solved.svg"
-     }
+     },
+     "setup": "/ 0,-3 / 0,3 / 0,-3 / 3,0 / -3,3 /"
     },
     {
      "index": 1,
@@ -88,7 +89,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CP/002_Opp_Solved.svg"
-     }
+     },
+     "setup": "/ 3,3 / -3,0 / 3,3 / -3,0 / 3,3 /"
     },
     {
      "index": 2,
@@ -117,7 +119,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CP/003_Solved_Adj.svg"
-     }
+     },
+     "setup": "/ 3,0 / -3,0 / 3,0 / 0,-3 / -3,3 /"
     },
     {
      "index": 3,
@@ -162,7 +165,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CP/004_Solved_Opp.svg"
-     }
+     },
+     "setup": "/ 3,3 / 0,3 / 3,3 / 0,3 / 3,3 /"
     },
     {
      "index": 4,
@@ -191,7 +195,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CP/005_Adj_Adj.svg"
-     }
+     },
+     "setup": "/ 0,-3 / 3,3 / -3,0 /"
     },
     {
      "index": 5,
@@ -220,7 +225,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CP/006_Opp_Adj.svg"
-     }
+     },
+     "setup": "/ 3,0 / -3,0 / 3,0 / -3,0 /"
     },
     {
      "index": 6,
@@ -249,7 +255,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CP/007_Adj_Opp.svg"
-     }
+     },
+     "setup": "/ 0,3 / 0,-3 / 0,3 / 0,-3 /"
     },
     {
      "index": 7,
@@ -278,7 +285,8 @@
      "image": {
       "type": "svg",
       "path": "images/SQ1/SQ1CP/008_Opp_Opp.svg"
-     }
+     },
+     "setup": "/ 3,-3 / -3,3 /"
     }
    ]
   }
