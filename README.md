@@ -11,8 +11,9 @@
 - **6,099 个 case**
 - **21,948 条公式**（标准公式 + 全部备选公式）
 - **5,968 张示意图**（SVG/PNG 原样提取）
+- **按魔方项目配色**：3x3 青绿、2x2 橙、4x4 蓝、5x5 紫、6x6 玫红、SQ1 琥珀、Megaminx 粉、Pyraminx 绿、Skewb 青
 
-已生成 **45 册分套系 PDF** + **1 个合并版**（236 页，不含 1LLL），入口见 [pdf/README.md](pdf/README.md)。
+已生成 **45 册分套系 PDF** + **1 个合并版**（254 页，不含 1LLL），入口见 [pdf/README.md](pdf/README.md)。
 
 ## 统计
 

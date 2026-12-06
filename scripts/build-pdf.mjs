@@ -345,7 +345,7 @@ try {
         mode: 'split',
         formulaCount,
         generatedAt: index.generatedAt,
-        note: `本册收录 ${volume.caseCount} 个 case。每个 case 直接列出前 ${formulaCount} 条公式（F2L / Advanced F2L 按四个方向各列一条）；完整备选公式保存在 data/ JSON 中。`,
+        note: `本册收录 ${volume.caseCount} 个 case。每个 case 直接列出前 ${formulaCount} 条公式（F2L / Advanced F2L 每个方向各列最多 ${formulaCount} 条）；完整备选公式保存在 data/ JSON 中。`,
       });
       if (preview && n === 1) await previewHtml(html, path.join(ROOT, 'tmp', 'preview.png'));
       console.log(`[${n}/${volumes.length}] ${volume.puzzle.name} / ${volume.category.name} ...`);

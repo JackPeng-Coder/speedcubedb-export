@@ -68,6 +68,7 @@ const readme = `# SpeedCubeDB 公式全集 · 离线导出
 - **${totals.cases.toLocaleString('en-US')} 个 case**
 - **${totals.algorithms.toLocaleString('en-US')} 条公式**（标准公式 + 全部备选公式）
 - **${totals.images.toLocaleString('en-US')} 张示意图**（SVG/PNG 原样提取）
+- **按魔方项目配色**：3x3 青绿、2x2 橙、4x4 蓝、5x5 紫、6x6 玫红、SQ1 琥珀、Megaminx 粉、Pyraminx 绿、Skewb 青
 
 ${pdfLine}
 
