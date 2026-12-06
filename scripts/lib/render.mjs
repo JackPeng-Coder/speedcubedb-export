@@ -217,25 +217,73 @@ export function renderSection(page, { level = 2, formulaCount = 4, index = 1, id
   return out.join('\n');
 }
 
-function statBox(label, value, index = 1) {
-  return `<div class="stat stat-${index}"><div class="stat-value">${esc(value)}</div><div class="stat-label">${esc(label)}</div></div>`;
+function coverCubeSvg() {
+  const colors = {
+    U: '#F4F7FA',
+    D: '#FFD400',
+    F: '#22C55E',
+    B: '#2563EB',
+    R: '#EF4444',
+    L: '#F97316',
+  };
+  const faces = {
+    U: [27, 0],
+    L: [0, 27],
+    F: [27, 27],
+    R: [54, 27],
+    B: [81, 27],
+    D: [27, 54],
+  };
+  let stickers = '';
+  for (const [face, [x, y]] of Object.entries(faces)) {
+    for (let row = 0; row < 3; row++) {
+      for (let col = 0; col < 3; col++) {
+        stickers += `<rect x="${x + col * 9 + 0.55}" y="${y + row * 9 + 0.55}" width="7.9" height="7.9" rx="0.8" fill="${colors[face]}"/>`;
+      }
+    }
+  }
+  return `<svg class="cube-net" viewBox="-4 -4 116 89" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">${stickers}</svg>`;
+}
+
+function coverTitleClass(value) {
+  if (value.length > 18) return 'cover-title xs';
+  if (value.length > 12) return 'cover-title sm';
+  return 'cover-title';
+}
+
+function coverStat(value, label) {
+  return `<div class="cover-stat"><div class="cs-value">${esc(value)}</div><div class="cs-label">${esc(label)}</div></div>`;
 }
 
 function renderCover({ title, subtitle, stats, generatedAt, note }) {
   const date = generatedAt ? new Date(generatedAt).toISOString().slice(0, 10) : '';
+  const isCombined = title.includes('SpeedCubeDB');
+  const mainTitle = isCombined ? 'SpeedCubeDB' : title;
   return `
 <section class="cover">
   <div class="cover-band">
-    <div class="cover-kicker">SPEEDCUBEDB · OFFLINE ARCHIVE</div>
-    <div class="cover-title">${esc(title)}</div>
-    <div class="cover-subtitle">${esc(subtitle)}</div>
+    <div class="cover-grid">
+      <div class="cover-copy">
+        <div class="cover-kicker">SPEEDCUBEDB · OFFLINE ARCHIVE</div>
+        <div class="${coverTitleClass(mainTitle)}">${esc(mainTitle)}</div>
+        ${isCombined ? '<div class="cover-title-cn">公式全集</div>' : ''}
+        <div class="cover-subtitle">${esc(subtitle)}</div>
+        <div class="cover-tags">
+          <span class="cover-tag">STANDARD + ALTERNATIVES</span>
+          <span class="cover-tag">SETUP</span>
+          <span class="cover-tag">DIAGRAMS</span>
+        </div>
+      </div>
+      <div class="cover-art">${coverCubeSvg()}</div>
+    </div>
+    <div class="cover-algo">R U R' U' · R U2 R' U' R U' R' · F R U R' U' F' · y R U R' U' R' F R F'</div>
   </div>
   <div class="cover-body">
-    <div class="stats">
-      ${statBox('Case 总数', stats.cases.toLocaleString('en-US'), 1)}
-      ${statBox('公式总数', stats.formulas.toLocaleString('en-US'), 2)}
-      ${statBox('章节数', String(stats.sections), 3)}
-      ${statBox('生成日期', date, 4)}
+    <div class="cover-stats">
+      ${coverStat(stats.cases.toLocaleString('en-US'), 'CASES')}
+      ${coverStat(stats.formulas.toLocaleString('en-US'), 'FORMULAS')}
+      ${coverStat(String(stats.sections), 'SECTIONS')}
+      ${coverStat(date, 'DATE')}
     </div>
     <div class="cover-note">${note}</div>
   </div>
@@ -384,17 +432,18 @@ const PDF_CSS = `
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; }
 body {
-  --accent: #0f766e;
+  --accent: #0e6e64;
   --accent-2: #14b8a6;
-  --accent-soft: #e6fffb;
-  --accent-ink: #115e59;
-  --secondary: #1d4ed8;
-  --secondary-soft: #eef4ff;
+  --accent-soft: #e9f7f4;
+  --accent-ink: #0b4f4a;
+  --secondary: #2447a8;
+  --secondary-soft: #eef2ff;
   --warm: #b45309;
-  --ink: #17201e;
+  --ink: #111827;
   --body-ink: #334155;
-  --muted: #6b7280;
-  --row: #f7fbfa;
+  --muted: #667085;
+  --row: #f7faf9;
+  background: #fcfdfc;
   font-family: "Segoe UI", "Microsoft YaHei", "Noto Sans SC", "PingFang SC", sans-serif;
   color: var(--ink);
   font-size: 9.4pt;
@@ -402,38 +451,46 @@ body {
   -webkit-print-color-adjust: exact;
   print-color-adjust: exact;
 }
-a { color: var(--accent, #0d9488); text-decoration: none; }
+a { color: var(--accent, #0e6e64); text-decoration: none; }
 .cover {
   height: 258mm;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   break-after: page;
+  background: #fcfdfc;
 }
 .cover-band {
   margin: -15mm -12mm 0;
-  padding: 24mm 16mm 18mm;
-  background: linear-gradient(135deg, #0b1220 0%, #134e4a 55%, #0f766e 100%);
+  padding: 18mm 16mm 10mm;
+  min-height: 152mm;
+  background: radial-gradient(120% 130% at 84% 30%, #123c3a 0%, #0b1d2a 46%, #08111f 100%);
   color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
-.cover-kicker { font-size: 8pt; letter-spacing: 0.22em; color: #5eead4; margin-bottom: 8mm; }
-.cover-title { font-size: 34pt; line-height: 1.06; margin: 0 0 5mm; font-weight: 800; letter-spacing: -0.01em; }
-.cover-subtitle { font-size: 13pt; color: #d9e9e6; }
-.cover-body { padding: 10mm 2mm 0; }
-.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; }
-.stat { border: 0; border-radius: 2.5mm; padding: 3mm; }
-.stat-1 { background: #e6fffb; }
-.stat-2 { background: #fff3e8; }
-.stat-3 { background: #eef4ff; }
-.stat-4 { background: #f3edff; }
-.stat-1 .stat-value { color: #0f766e; }
-.stat-2 .stat-value { color: #c2410c; }
-.stat-3 .stat-value { color: #1d4ed8; }
-.stat-4 .stat-value { color: #6d28d9; }
-.stat-value { font-size: 18pt; font-weight: 800; }
-.stat-label { font-size: 8pt; color: #5d6f6a; margin-top: 1mm; }
-.cover-note { margin-top: 9mm; padding: 4mm 5mm; background: var(--accent-soft, #e6fffb); border: 0; font-size: 9.2pt; color: #33514a; }
-.cover-foot { border: 0; padding-top: 3mm; font-size: 8pt; color: #6a7c77; display: flex; flex-direction: column; gap: 1mm; }
+.cover-grid { flex: 1; display: grid; grid-template-columns: 1fr 76mm; gap: 6mm; align-items: center; align-content: center; }
+.cover-kicker { font-family: "Cascadia Mono", "Consolas", monospace; font-size: 7pt; letter-spacing: 0.18em; color: #ffd400; margin-bottom: 7mm; }
+.cover-title { font-family: Bahnschrift, "Arial Black", "Segoe UI", sans-serif; font-size: 46pt; line-height: 0.92; margin: 0; font-weight: 700; letter-spacing: -0.025em; color: #fff; }
+.cover-title.sm { font-size: 27pt; letter-spacing: -0.02em; }
+.cover-title.xs { font-size: 21pt; letter-spacing: -0.015em; }
+.cover-title-cn { font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif; font-size: 27pt; font-weight: 800; color: #e8f2ef; margin-top: 2mm; letter-spacing: 0.02em; }
+.cover-subtitle { font-size: 9.5pt; color: #a8c0bb; margin-top: 4mm; max-width: 104mm; line-height: 1.55; }
+.cover-tags { display: flex; flex-wrap: wrap; gap: 2mm 4mm; margin-top: 6mm; }
+.cover-tag { display: flex; align-items: center; gap: 1.5mm; font-family: "Cascadia Mono", "Consolas", monospace; font-size: 6.2pt; letter-spacing: 0.1em; color: #9fb8b3; }
+.cover-tag::before { content: ""; width: 1.3mm; height: 1.3mm; border-radius: 0.2mm; background: #ffd400; flex: 0 0 1.3mm; }
+.cover-art { display: flex; justify-content: flex-end; align-items: center; }
+.cube-net { width: 76mm; height: auto; filter: drop-shadow(0 7mm 10mm rgba(0, 0, 0, 0.38)); }
+.cover-algo { margin-top: 8mm; font-family: "Cascadia Mono", "Consolas", monospace; font-size: 6.5pt; letter-spacing: 0.05em; color: rgba(255, 212, 0, 0.48); white-space: nowrap; overflow: hidden; }
+.cover-body { padding: 11mm 1mm 0; }
+.cover-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8mm; }
+.cover-stat { padding: 0; }
+.cs-value { font-family: Bahnschrift, "Segoe UI", sans-serif; font-size: 25pt; font-weight: 700; line-height: 1; color: #111827; letter-spacing: -0.02em; }
+.cs-label { display: flex; align-items: center; gap: 1.5mm; margin-top: 2mm; font-family: "Cascadia Mono", "Consolas", monospace; font-size: 6.8pt; letter-spacing: 0.13em; color: #667085; }
+.cs-label::before { content: ""; width: 1.5mm; height: 1.5mm; border-radius: 50%; background: var(--accent, #0e6e64); flex: 0 0 1.5mm; }
+.cover-note { margin-top: 10mm; padding: 4mm 5mm; background: var(--accent-soft, #e9f7f4); border: 0; border-radius: 2.5mm; font-size: 9pt; color: #33514a; }
+.cover-foot { border: 0; padding-top: 3mm; font-size: 7.5pt; color: #667085; display: flex; flex-direction: column; gap: 1mm; }
 .toc { break-after: page; }
 .toc-title { font-size: 24pt; margin: 0 0 2mm; padding-bottom: 2mm; color: #17201e; }
 .toc-note { font-size: 8.5pt; color: #6a7c77; margin-bottom: 5mm; }
