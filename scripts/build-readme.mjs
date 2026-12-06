@@ -134,8 +134,8 @@ node scripts/build-pdf.mjs --list
 ## 关于公式范围
 
 - **Setup**：每个 case 标题下会显示原站提供的 setup 打乱公式；没有则为空。
-- **标准公式**：取自页面上的 “Standard Alg”。部分套系（如 ZBLL、1LLL、Megaminx、SQ1、Pyraminx）站点本身不标注标准公式；此时 JSON 中 \`standard\` 为空。PDF **不单独突出**标准公式，存在时它就是前 4 条中的第 1 条。
-- **PDF 公式**：每个 case 直接列出前 4 条公式（默认 4，可用 \`--formulas\` 调整）。**F2L / Advanced F2L 按四个方向（Front Right / Front Left / Back Left / Back Right）各列最多 4 条**；Pyraminx L4E 等有方向标签的套系按实际方向数展示。
+- **标准公式**：取自页面上的 “Standard Alg”，只保留在 JSON/CSV 中，**PDF 不再显示**。部分套系（如 ZBLL、1LLL、Megaminx、SQ1、Pyraminx）站点本身不标注标准公式；此时 JSON 中 \`standard\` 为空。
+- **PDF 公式**：每个 case 按社区票数从高到低列出 **4 条备选公式**（默认 4，可用 \`--formulas\` 调整），不再混入标准公式；不足 4 条时列出全部。**F2L / Advanced F2L 按四个方向（Front Right / Front Left / Back Left / Back Right）各列最多 4 条**；Pyraminx L4E 等有方向标签的套系按实际方向数展示。
 - **合并版**：按要求排除 1LLL；1LLL 保留为单独分册（3,400 个 case）。
 - **完整备选**：页面内列表 + 站点 “More Algorithms” 接口返回的全部条目，按社区票数排序；完整列表始终保存在 JSON/CSV，PDF 只取前几条。
 - **示意图**：3x3/2x2/4x4/5x5/6x6/Square-1 为站点渲染的 SVG，Megaminx/Pyraminx 为 PNG。**Skewb 的 Sarah’s Advanced 原站没有 2D 图；本项目用原站 3D 查看器的 case 起始状态渲染为平面等距 PNG（实验性生成）**。

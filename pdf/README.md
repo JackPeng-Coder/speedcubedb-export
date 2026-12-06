@@ -2,7 +2,7 @@
 
 生成日期：2026-12-06
 
-每个 case 直接列出前 4 条公式；F2L / Advanced F2L 按四个方向（Front Right / Front Left / Back Left / Back Right）各列最多 4 条。完整备选公式见 [data/](../data/) 目录。
+每个 case 按社区票数从高到低列出 4 条备选公式（不显示标准公式）；F2L / Advanced F2L 按四个方向（Front Right / Front Left / Back Left / Back Right）各列最多 4 条。完整备选公式见 [data/](../data/) 目录。
 
 Skewb 的 Sarah’s Advanced 配图为实验性生成（从原站 3D 查看器的 case 起始状态渲染），其余示意图为原站图片。
 

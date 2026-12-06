@@ -385,7 +385,7 @@ try {
         mode: 'split',
         formulaCount,
         generatedAt: index.generatedAt,
-        note: `本册收录 ${volume.caseCount} 个 case。每个 case 直接列出前 ${formulaCount} 条公式（F2L / Advanced F2L 每个方向各列最多 ${formulaCount} 条）；完整备选公式保存在 data/ JSON 中。`,
+        note: `本册收录 ${volume.caseCount} 个 case。每个 case 按社区票数从高到低列出 ${formulaCount} 条备选公式，不显示标准公式（F2L / Advanced F2L 每个方向各列最多 ${formulaCount} 条）；完整备选公式保存在 data/ JSON 中。`,
       };
       let html = renderDocument(base);
       if (volume.pages.length > 1) {
@@ -424,7 +424,7 @@ try {
       mode: 'combined',
       formulaCount,
       generatedAt: index.generatedAt,
-      note: `合并版收录 ${combinedCases.toLocaleString('en-US')} 个 case，按要求排除 1LLL（1LLL 单独成册）。每个 case 直接列出公式（F2L / Advanced F2L 每个方向各列最多 ${formulaCount} 条）；完整备选公式保存在 data/ JSON 中。`,
+      note: `合并版收录 ${combinedCases.toLocaleString('en-US')} 个 case，按要求排除 1LLL（1LLL 单独成册）。每个 case 按社区票数从高到低列出备选公式，不显示标准公式（F2L / Advanced F2L 每个方向各列最多 ${formulaCount} 条）；完整备选公式保存在 data/ JSON 中。`,
     };
     let html = renderDocument(base);
     const measure = path.join(outDir, '.toc-measure.pdf');
@@ -466,7 +466,7 @@ function writePdfReadme(dir, data) {
   lines.push('');
   lines.push(`生成日期：${data.generatedAt.slice(0, 10)}`);
   lines.push('');
-  lines.push(`每个 case 直接列出前 ${data.formulasPerCase} 条公式；F2L / Advanced F2L 按四个方向（Front Right / Front Left / Back Left / Back Right）各列最多 ${data.formulasPerCase} 条。完整备选公式见 [data/](../data/) 目录。`);
+  lines.push(`每个 case 按社区票数从高到低列出 ${data.formulasPerCase} 条备选公式（不显示标准公式）；F2L / Advanced F2L 按四个方向（Front Right / Front Left / Back Left / Back Right）各列最多 ${data.formulasPerCase} 条。完整备选公式见 [data/](../data/) 目录。`);
   lines.push('');
   lines.push('Skewb 的 Sarah’s Advanced 配图为实验性生成（从原站 3D 查看器的 case 起始状态渲染），其余示意图为原站图片。');
   lines.push('');

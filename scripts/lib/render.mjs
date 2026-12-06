@@ -136,12 +136,7 @@ function renderCase(item, formulaCount = 4) {
     return lines.join('');
   }
 
-  const rows = [];
-  if (item.standard) rows.push({ alg: item.standard });
-  for (const alg of sortAlgorithms(item.algorithms)) {
-    if (rows.length >= formulaCount) break;
-    rows.push(alg);
-  }
+  const rows = sortAlgorithms(item.algorithms).slice(0, formulaCount);
 
   const lines = [];
   lines.push('<article class="case">');
