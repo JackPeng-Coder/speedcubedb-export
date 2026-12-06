@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T07:29:35.644Z",
+ "generatedAt": "2026-12-06T07:39:05.754Z",
  "source": "https://www.speedcubedb.com",
  "formulasPerCase": 4,
  "mode": "both",
@@ -28,7 +28,7 @@
    "formulas": 889,
    "sections": 1,
    "pages": 16,
-   "bytes": 219952
+   "bytes": 219950
   },
   {
    "puzzle": "3x3",
@@ -80,7 +80,7 @@
    "formulas": 186,
    "sections": 1,
    "pages": 4,
-   "bytes": 213194
+   "bytes": 213197
   },
   {
    "puzzle": "3x3",
@@ -106,7 +106,7 @@
    "formulas": 311,
    "sections": 1,
    "pages": 7,
-   "bytes": 135019
+   "bytes": 135010
   },
   {
    "puzzle": "3x3",
@@ -158,7 +158,7 @@
    "formulas": 280,
    "sections": 1,
    "pages": 4,
-   "bytes": 222404
+   "bytes": 222403
   },
   {
    "puzzle": "3x3",
@@ -184,7 +184,7 @@
    "formulas": 195,
    "sections": 1,
    "pages": 9,
-   "bytes": 145957
+   "bytes": 145961
   },
   {
    "puzzle": "3x3",
@@ -197,7 +197,7 @@
    "formulas": 4377,
    "sections": 49,
    "pages": 219,
-   "bytes": 4911336
+   "bytes": 4911344
   },
   {
    "puzzle": "3x3",
@@ -210,7 +210,7 @@
    "formulas": 1390,
    "sections": 57,
    "pages": 36,
-   "bytes": 1860568
+   "bytes": 1860649
   },
   {
    "puzzle": "3x3",
@@ -223,7 +223,7 @@
    "formulas": 686,
    "sections": 7,
    "pages": 19,
-   "bytes": 853369
+   "bytes": 853383
   },
   {
    "puzzle": "3x3",
@@ -236,7 +236,7 @@
    "formulas": 3786,
    "sections": 7,
    "pages": 55,
-   "bytes": 2958367
+   "bytes": 2958369
   },
   {
    "puzzle": "2x2",
@@ -249,7 +249,7 @@
    "formulas": 63,
    "sections": 1,
    "pages": 2,
-   "bytes": 67412
+   "bytes": 67408
   },
   {
    "puzzle": "2x2",
@@ -275,7 +275,7 @@
    "formulas": 429,
    "sections": 1,
    "pages": 6,
-   "bytes": 114365
+   "bytes": 114360
   },
   {
    "puzzle": "2x2",
@@ -288,7 +288,7 @@
    "formulas": 177,
    "sections": 1,
    "pages": 5,
-   "bytes": 106811
+   "bytes": 106809
   },
   {
    "puzzle": "2x2",
@@ -327,7 +327,7 @@
    "formulas": 139,
    "sections": 1,
    "pages": 5,
-   "bytes": 339858
+   "bytes": 339854
   },
   {
    "puzzle": "5x5",
@@ -431,7 +431,7 @@
    "formulas": 19,
    "sections": 1,
    "pages": 2,
-   "bytes": 72463
+   "bytes": 72464
   },
   {
    "puzzle": "SQ1",
@@ -483,7 +483,7 @@
    "formulas": 3,
    "sections": 1,
    "pages": 2,
-   "bytes": 75194
+   "bytes": 75192
   },
   {
    "puzzle": "Megaminx",
@@ -496,7 +496,7 @@
    "formulas": 32,
    "sections": 1,
    "pages": 2,
-   "bytes": 141679
+   "bytes": 141681
   },
   {
    "puzzle": "Megaminx",
@@ -509,7 +509,7 @@
    "formulas": 5,
    "sections": 1,
    "pages": 2,
-   "bytes": 92077
+   "bytes": 92076
   },
   {
    "puzzle": "Megaminx",
@@ -522,7 +522,7 @@
    "formulas": 15,
    "sections": 1,
    "pages": 2,
-   "bytes": 166366
+   "bytes": 166361
   },
   {
    "puzzle": "Megaminx",
@@ -535,7 +535,7 @@
    "formulas": 254,
    "sections": 37,
    "pages": 15,
-   "bytes": 949554
+   "bytes": 949252
   },
   {
    "puzzle": "Megaminx",
@@ -547,8 +547,8 @@
    "cases": 151,
    "formulas": 203,
    "sections": 25,
-   "pages": 12,
-   "bytes": 906740
+   "pages": 13,
+   "bytes": 907859
   },
   {
    "puzzle": "Pyraminx",
@@ -574,7 +574,7 @@
    "formulas": 186,
    "sections": 1,
    "pages": 10,
-   "bytes": 266402
+   "bytes": 266404
   },
   {
    "puzzle": "Skewb",
@@ -593,8 +593,8 @@
  "combined": {
   "file": "pdf/SpeedCubeDB-Complete.pdf",
   "cases": 2699,
-  "pages": 282,
-  "bytes": 16055663,
+  "pages": 283,
+  "bytes": 16056421,
   "excludes": [
    "1LLL"
   ]

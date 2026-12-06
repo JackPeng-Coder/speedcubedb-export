@@ -51,13 +51,13 @@ Skewb 的 Sarah’s Advanced 配图为实验性生成（从原站 3D 查看器�
 | Megaminx | Megaminx Edge Permutation | 5 | 2 | 0.1 MB | [PDF](Megaminx/MegaminxEP.pdf) |
 | Megaminx | Megaminx Corner Permutation | 15 | 2 | 0.2 MB | [PDF](Megaminx/MegaminxCP.pdf) |
 | Megaminx | Megaminx OLL | 178 | 15 | 0.9 MB | [PDF](Megaminx/MegaminxOLL.pdf) |
-| Megaminx | Megaminx PLL | 151 | 12 | 0.9 MB | [PDF](Megaminx/MegaminxPLL.pdf) |
+| Megaminx | Megaminx PLL | 151 | 13 | 0.9 MB | [PDF](Megaminx/MegaminxPLL.pdf) |
 | Pyraminx | Last Layer | 5 | 2 | 0.1 MB | [PDF](Pyraminx/L3E.pdf) |
 | Pyraminx | Last 4 Edges | 37 | 10 | 0.3 MB | [PDF](Pyraminx/L4E.pdf) |
 | Skewb | Sarah's Advanced | 131 | 11 | 4.2 MB | [PDF](Skewb/SarahsAdvanced.pdf) |
 
 ## 合并版
 
-- [SpeedCubeDB 公式全集](SpeedCubeDB-Complete.pdf) — 2699 个 case，282 页，15.3 MB（不含 1LLL；1LLL 见上方 3x3 分册）
+- [SpeedCubeDB 公式全集](SpeedCubeDB-Complete.pdf) — 2699 个 case，283 页，15.3 MB（不含 1LLL；1LLL 见上方 3x3 分册）
 
 > 数据来源：speedcubedb.com（作者 Gil Zussman）。本项目为非官方离线备份，仅供学习与个人查阅；原站内容版权归原作者所有。

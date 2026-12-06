@@ -486,9 +486,9 @@ a { color: var(--accent, #0e6e64); text-decoration: none; }
 .section-no::after { content: attr(data-no); }
 .section-count { margin-left: auto; padding: 0; background: transparent; font-family: var(--font-mono); font-size: 7.2pt; color: #667085; font-weight: 400; white-space: nowrap; }
 .section-count::after { content: attr(data-count) " cases"; }
-.volume-intro { margin: 0 0 4mm; max-width: 168mm; color: #475467; font-size: 8.9pt; line-height: 1.55; }
+.volume-intro { margin: 0 0 4mm; max-width: 168mm; color: #475467; font-size: 8.9pt; line-height: 1.55; break-after: avoid; }
 .section-desc { margin: 0 0 1.5mm; color: #445a54; font-size: 8.8pt; }
-.section-meta { font-family: "Cascadia Mono", Consolas, monospace; font-size: 7pt; color: #80938e; margin-bottom: 2.5mm; }
+.section-meta { font-family: "Cascadia Mono", Consolas, monospace; font-size: 7pt; color: #80938e; margin-bottom: 2.5mm; break-after: avoid; }
 .group-title { font-family: var(--font-display); font-size: 10.5pt; font-weight: 600; margin: 5mm 0 1.5mm; color: var(--secondary, #1d4ed8); padding-bottom: 1mm; break-after: avoid; display: flex; align-items: center; gap: 2mm; }
 .group-title::before { content: ""; width: 2mm; height: 2mm; border-radius: 50%; background: var(--secondary, #1d4ed8); flex: 0 0 2mm; }
 .group-title span { margin-left: auto; font-family: var(--font-mono); font-size: 7.2pt; font-weight: 400; color: #80938e; }
@@ -496,7 +496,9 @@ a { color: var(--accent, #0e6e64); text-decoration: none; }
 .cases { display: flex; flex-direction: column; }
 .case-rows { display: flex; flex-direction: column; }
 .case-row { display: flex; gap: 5mm; align-items: stretch; break-inside: avoid; padding: 1mm 2mm; border-radius: 2mm; }
+.case-row:first-child { break-before: avoid; }
 .case-row:nth-child(even) { background: transparent; }
+.cases > .case:first-child { break-before: avoid; }
 .case-row > .case { flex: 1 1 0; width: auto; min-width: 0; }
 .case-row > .case-placeholder { flex: 1 1 0; }
 .case { display: grid; grid-template-columns: 18mm 1fr; gap: 2.5mm; padding: 2mm 0; break-inside: avoid; width: 100%; }
