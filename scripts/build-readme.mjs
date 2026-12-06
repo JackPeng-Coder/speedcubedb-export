@@ -69,6 +69,7 @@ const readme = `# SpeedCubeDB 公式全集 · 离线导出
 - **${totals.algorithms.toLocaleString('en-US')} 条公式**（标准公式 + 全部备选公式）
 - **${totals.images.toLocaleString('en-US')} 张示意图**（SVG/PNG 原样提取）
 - **统一配色**：所有套系使用同一套色板；章节青绿、分组蓝、Setup 琥珀、公式深灰、票数/步数浅灰
+- **字体**：Bahnschrift（标题/数字）、MiSans（正文/中文）、Cascadia Mono（公式）、Monaspace Neon（标签/数据）
 
 ${pdfLine}
 

@@ -419,8 +419,11 @@ body {
   --body-ink: #334155;
   --muted: #667085;
   --row: #f7faf9;
+  --font-display: Bahnschrift, "Noto Sans SC", "Segoe UI", sans-serif;
+  --font-body: MiSans, "Noto Sans SC", "Segoe UI", sans-serif;
+  --font-mono: "Monaspace Neon", "Cascadia Mono", Consolas, monospace;
   background: #fff;
-  font-family: "Segoe UI", "Microsoft YaHei", "Noto Sans SC", "PingFang SC", sans-serif;
+  font-family: var(--font-body);
   color: var(--ink);
   font-size: 9.4pt;
   line-height: 1.38;
@@ -438,51 +441,51 @@ a { color: var(--accent, #0e6e64); text-decoration: none; }
 }
 .cover-top { display: flex; align-items: center; gap: 3mm; }
 .cover-logo { width: 11mm; height: 11mm; display: block; }
-.cover-brand { font-family: Bahnschrift, "Segoe UI", sans-serif; font-size: 15pt; font-weight: 700; letter-spacing: -0.01em; color: #111827; }
+.cover-brand { font-family: var(--font-display); font-size: 15pt; font-weight: 700; letter-spacing: -0.01em; color: #111827; }
 .cover-hero { flex: 1; display: flex; flex-direction: column; justify-content: center; padding-bottom: 8mm; }
-.cover-eyebrow { font-family: "Cascadia Mono", "Consolas", monospace; font-size: 8pt; letter-spacing: 0.16em; color: #667085; text-transform: uppercase; margin-bottom: 5mm; }
-.cover-title { font-family: Bahnschrift, "Microsoft YaHei", "Segoe UI", sans-serif; font-size: 64pt; line-height: 0.94; letter-spacing: -0.03em; color: #111827; font-weight: 700; margin: 0; }
+.cover-eyebrow { font-family: var(--font-mono); font-size: 8pt; letter-spacing: 0.16em; color: #667085; text-transform: uppercase; margin-bottom: 5mm; }
+.cover-title { font-family: var(--font-display); font-size: 64pt; line-height: 0.94; letter-spacing: -0.03em; color: #111827; font-weight: 700; margin: 0; }
 .cover-title.sm { font-size: 40pt; letter-spacing: -0.02em; }
 .cover-title.xs { font-size: 30pt; letter-spacing: -0.015em; }
 .cover-numbers { display: flex; gap: 18mm; padding-bottom: 8mm; }
 .cover-number { min-width: 0; }
-.cn-value { font-family: Bahnschrift, "Segoe UI", sans-serif; font-size: 36pt; font-weight: 700; line-height: 1; letter-spacing: -0.02em; color: #111827; }
-.cn-label { display: flex; align-items: center; gap: 1.5mm; margin-top: 2mm; font-family: "Cascadia Mono", "Consolas", monospace; font-size: 7pt; letter-spacing: 0.14em; color: #667085; }
+.cn-value { font-family: var(--font-display); font-size: 36pt; font-weight: 700; line-height: 1; letter-spacing: -0.02em; color: #111827; }
+.cn-label { display: flex; align-items: center; gap: 1.5mm; margin-top: 2mm; font-family: var(--font-mono); font-size: 7pt; letter-spacing: 0.14em; color: #667085; }
 .cn-label::before { content: ""; width: 1.5mm; height: 1.5mm; border-radius: 50%; background: #0e6e64; flex: 0 0 1.5mm; }
-.cover-foot { display: flex; justify-content: space-between; font-family: "Cascadia Mono", "Consolas", monospace; font-size: 7pt; letter-spacing: 0.08em; color: #98a2b3; padding-top: 4mm; }
+.cover-foot { display: flex; justify-content: space-between; font-family: var(--font-mono); font-size: 7pt; letter-spacing: 0.08em; color: #98a2b3; padding-top: 4mm; }
 .toc { break-after: page; }
-.toc-title { font-size: 24pt; margin: 0 0 2mm; padding-bottom: 2mm; color: #17201e; }
+.toc-title { font-family: var(--font-display); font-size: 24pt; font-weight: 700; margin: 0 0 2mm; padding-bottom: 2mm; color: #17201e; }
 .toc-note { font-size: 8.5pt; color: #6a7c77; margin-bottom: 5mm; }
 .toc-list { list-style: none; padding: 0; margin: 0; }
 .toc-list li { padding: 1.8mm 0; }
-.toc-group { font-weight: 800; color: var(--accent, #0d9488); font-size: 10.5pt; margin-top: 3mm; display: flex; align-items: center; gap: 2mm; }
+.toc-group { font-family: var(--font-display); font-weight: 600; color: var(--accent, #0d9488); font-size: 10.5pt; margin-top: 3mm; display: flex; align-items: center; gap: 2mm; }
 .toc-group::before { content: ""; width: 2mm; height: 2mm; border-radius: 50%; background: var(--accent, #0d9488); flex: 0 0 2mm; }
-.toc-group span { margin-left: auto; color: #6a7c77; font-weight: 400; font-size: 8pt; }
+.toc-group span { margin-left: auto; color: #6a7c77; font-family: var(--font-mono); font-weight: 400; font-size: 8pt; }
 .toc-item { display: flex; align-items: center; gap: 2mm; }
 .toc-item::before { content: ""; width: 1.5mm; height: 1.5mm; border-radius: 50%; background: var(--secondary, #1d4ed8); flex: 0 0 1.5mm; }
 .toc-item a { color: #17201e; flex: 1; }
-.toc-item span { color: #6a7c77; font-size: 8pt; white-space: nowrap; margin-left: auto; }
+.toc-item span { color: #6a7c77; font-family: var(--font-mono); font-size: 8pt; white-space: nowrap; margin-left: auto; }
 .toc-level-1 { padding-left: 0; }
 .toc-level-2 { padding-left: 4mm; }
 .toc-level-3 { padding-left: 8mm; }
 .puzzle-divider { break-after: page; padding-top: 40mm; }
-.puzzle-divider h1 { font-size: 30pt; margin: 0 0 2mm; color: var(--accent, #0d9488); }
+.puzzle-divider h1 { font-family: var(--font-display); font-size: 30pt; font-weight: 700; margin: 0 0 2mm; color: var(--accent, #0d9488); }
 .puzzle-divider div { color: #6a7c77; font-size: 11pt; }
 .volume-head { margin-bottom: 4mm; padding-bottom: 2mm; }
-.volume-head h2 { font-size: 21pt; margin: 0; color: var(--accent, #0d9488); }
+.volume-head h2 { font-family: var(--font-display); font-size: 21pt; font-weight: 700; margin: 0; color: var(--accent, #0d9488); }
 .volume-head div { color: #6a7c77; font-size: 8.5pt; margin-top: 1mm; }
 .section { margin-bottom: 7mm; }
 .section-break { break-after: page; height: 0; margin: 0; }
-.section-title { font-size: 15pt; margin: 0 0 2mm; padding: 2mm 3mm; border-radius: 2.5mm; background: var(--accent-soft, #e6fffb); line-height: 1.2; break-after: avoid; display: flex; align-items: center; gap: 2mm; color: #17201e; }
+.section-title { font-family: var(--font-display); font-size: 15pt; font-weight: 600; margin: 0 0 2mm; padding: 2mm 3mm; border-radius: 2.5mm; background: var(--accent-soft, #e6fffb); line-height: 1.2; break-after: avoid; display: flex; align-items: center; gap: 2mm; color: #17201e; }
 .section-no { display: inline-flex; align-items: center; justify-content: center; min-width: 7mm; height: 5mm; padding: 0 1.6mm; border-radius: 2mm; background: #fff; color: var(--accent, #0d9488); font-size: 8pt; font-weight: 800; }
 .section-no::after { content: attr(data-no); }
-.section-count { margin-left: auto; padding: 0.5mm 1.8mm; border-radius: 2mm; background: rgba(255,255,255,0.8); font-size: 7.5pt; color: #6a7c77; font-weight: 400; white-space: nowrap; }
+.section-count { margin-left: auto; padding: 0.5mm 1.8mm; border-radius: 2mm; background: rgba(255,255,255,0.8); font-family: var(--font-mono); font-size: 7.2pt; color: #6a7c77; font-weight: 400; white-space: nowrap; }
 .section-count::after { content: attr(data-count) " cases"; }
 .section-desc { margin: 0 0 1.5mm; color: #445a54; font-size: 8.8pt; }
-.section-meta { font-size: 7.2pt; color: #80938e; margin-bottom: 2.5mm; }
-.group-title { font-size: 10.5pt; margin: 5mm 0 1.5mm; color: var(--secondary, #1d4ed8); padding-bottom: 1mm; break-after: avoid; display: flex; align-items: center; gap: 2mm; }
+.section-meta { font-family: "Cascadia Mono", Consolas, monospace; font-size: 7pt; color: #80938e; margin-bottom: 2.5mm; }
+.group-title { font-family: var(--font-display); font-size: 10.5pt; font-weight: 600; margin: 5mm 0 1.5mm; color: var(--secondary, #1d4ed8); padding-bottom: 1mm; break-after: avoid; display: flex; align-items: center; gap: 2mm; }
 .group-title::before { content: ""; width: 2mm; height: 2mm; border-radius: 50%; background: var(--secondary, #1d4ed8); flex: 0 0 2mm; }
-.group-title span { margin-left: auto; font-size: 7.5pt; font-weight: 400; color: #80938e; }
+.group-title span { margin-left: auto; font-family: var(--font-mono); font-size: 7.2pt; font-weight: 400; color: #80938e; }
 .group-title span::after { content: attr(data-count); }
 .cases { display: flex; flex-direction: column; }
 .case-rows { display: flex; flex-direction: column; }
@@ -495,7 +498,7 @@ a { color: var(--accent, #0e6e64); text-decoration: none; }
 .case-header { display: grid; grid-template-columns: 18mm 1fr; gap: 2.5mm; }
 .orientation-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2mm 5mm; margin-top: 1mm; }
 .orientation-block { break-inside: avoid; padding-top: 0.8mm; }
-.ori-title { font-size: 6.9pt; color: var(--secondary, #1d4ed8); font-weight: 700; letter-spacing: 0.01em; margin-bottom: 0.2mm; }
+.ori-title { font-family: var(--font-mono); font-size: 6.6pt; color: var(--secondary, #1d4ed8); font-weight: 500; letter-spacing: 0.02em; margin-bottom: 0.2mm; }
 .orientation-block .formula-row { border-bottom: 0; padding: 0.28mm 0; }
 .orientation-block .formula-row code { font-size: 7.9pt; }
 .orientation-block .meta { font-size: 6.1pt; }
@@ -504,15 +507,15 @@ a { color: var(--accent, #0e6e64); text-decoration: none; }
 .diagram.placeholder span { font-size: 6pt; color: #9aaba6; text-align: center; padding: 1mm; }
 .case-body { min-width: 0; }
 .case-title { display: flex; align-items: baseline; gap: 2mm; margin-bottom: 0.3mm; }
-.case-name { font-weight: 700; font-size: 9.2pt; color: var(--ink, #17201e); }
+.case-name { font-family: var(--font-display); font-weight: 600; font-size: 9.2pt; color: var(--ink, #17201e); }
 .setup { display: flex; align-items: baseline; gap: 1.5mm; margin: 0.2mm 0 0.9mm; color: #5f746e; }
-.setup-label { flex: 0 0 auto; font-size: 6.1pt; color: var(--warm, #b45309); font-weight: 700; letter-spacing: 0.03em; }
-.setup code { font-size: 7.2pt; color: #6b5a45; overflow-wrap: anywhere; }
+.setup-label { flex: 0 0 auto; font-family: var(--font-mono); font-size: 6.1pt; color: var(--warm, #b45309); font-weight: 500; letter-spacing: 0.03em; }
+.setup code { font-family: "Cascadia Mono", Consolas, monospace; font-size: 7.1pt; color: #6b5a45; overflow-wrap: anywhere; }
 .formulas { display: flex; flex-direction: column; margin-top: 0.4mm; }
 .formula-row { display: flex; align-items: baseline; gap: 2mm; padding: 0.4mm 0; break-inside: avoid; }
 .formula-row code { flex: 1; min-width: 0; font-size: 8.1pt; color: var(--body-ink, #334155); }
-code { font-family: "Cascadia Mono", "Consolas", "DejaVu Sans Mono", monospace; font-size: 8.4pt; overflow-wrap: anywhere; }
-.meta { color: var(--muted, #6b7280); font-size: 6.2pt; white-space: nowrap; }
+code { font-family: "Cascadia Mono", Consolas, monospace; font-size: 8.4pt; overflow-wrap: anywhere; }
+.meta { font-family: var(--font-mono); color: var(--muted, #6b7280); font-size: 6.1pt; white-space: nowrap; }
 .empty { color: #80938e; font-size: 8pt; }
 .source { font-size: 7pt; color: #80938e; }
 `;
